@@ -1,0 +1,11 @@
+customer_id,customer_name,country,total_orders,lifetime_value,ltv_rank,percentile
+345,Erica Wilson,Thailand,4,275303.3,1,1.0
+452,Stephen Jones,Uzbekistan,5,270757.37,2,0.9976
+416,Amber Jackson,Netherlands Antilles,5,214967.84,3,0.9951
+151,Edward Jenkins,New Caledonia,5,205681.89,4,0.9927
+220,Angela Martinez,Central African Republic,4,188198.41,5,0.9903
+474,Maria Simpson,Saudi Arabia,4,187168.77,6,0.9878
+405,Ashley Smith,Guyana,4,186964.93,7,0.9854
+314,Jessica Jackson,Hong Kong,5,178551.0,8,0.983
+290,Marcus Merritt,Botswana,3,175236.69,9,0.9805
+90,Melinda Gregory,Burundi,3,172699.98,10,0.9781

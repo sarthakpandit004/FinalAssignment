@@ -1,0 +1,36 @@
+category,product_name,units_sold,revenue,rank_in_category
+Beauty,State Skincare 52,149,808865.87,1
+Beauty,Policy Haircare 55,158,649222.0,2
+Beauty,Design Skincare 57,116,648161.6,3
+Beauty,Expert Haircare 56,132,631488.0,4
+Beauty,Collection Makeup 60,121,500903.7,5
+Books,Same Academic 64,134,770902.0,1
+Books,Most Non-Fiction 71,126,630844.2,2
+Books,Street Non-Fiction 68,111,489135.93,3
+Books,Person Non-Fiction 63,100,474244.0,4
+Books,Owner Academic 61,97,445604.42,5
+Clothing,Whether Footwear 15,104,666227.12,1
+Clothing,Series Footwear 13,99,494454.51,2
+Clothing,Age Footwear 24,96,427986.24,3
+Clothing,Need Kids 20,69,413210.64,4
+Clothing,Most Women 22,138,362988.3,5
+Electronics,List Headphones 11,117,647679.24,1
+Electronics,Vote Laptops 1,111,591541.2,2
+Electronics,Song Laptops 3,150,578713.5,3
+Electronics,Tonight Accessories 4,147,316560.09,4
+Electronics,What Laptops 6,91,296806.51,5
+Grocery,Section Beverages 80,113,584060.84,1
+Grocery,Event Snacks 75,86,550690.68,2
+Grocery,Network Staples 74,138,285157.68,3
+Grocery,Congress Snacks 84,103,283944.22,4
+Grocery,Fine Snacks 79,59,234327.35,5
+Home & Kitchen,Eye Decor 27,146,649241.56,1
+Home & Kitchen,Compare Storage 25,83,493646.65,2
+Home & Kitchen,Customer Furniture 36,90,470672.1,3
+Home & Kitchen,Place Storage 26,93,381473.91,4
+Home & Kitchen,Carry Furniture 29,124,357867.72,5
+Sports,Miss Fitness 40,140,954024.4,1
+Sports,Must Team Sports 44,95,644668.1,2
+Sports,Bad Outdoor 45,95,551073.15,3
+Sports,Information Outdoor 39,107,429903.53,4
+Sports,Social Team Sports 48,115,390291.6,5

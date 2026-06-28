@@ -1,0 +1,83 @@
+product_id,product_name,category,subcategory,unit_price,cost_price,stock_quantity
+1,Vote Laptops 1,Electronics,Laptops,5329.2,3714.31,357
+2,Understand Cameras 2,Electronics,Cameras,944.09,529.63,311
+3,Song Laptops 3,Electronics,Laptops,3858.09,2853.64,7
+4,Tonight Accessories 4,Electronics,Accessories,2153.47,1661.56,430
+5,Throughout Mobiles 5,Electronics,Mobiles,2296.62,1872.72,426
+6,What Laptops 6,Electronics,Laptops,3261.61,2018.58,260
+7,Opportunity Headphones 7,Electronics,Headphones,2475.27,1691.19,241
+8,Hand Laptops 8,Electronics,Laptops,2306.79,1854.31,97
+9,Want Accessories 9,Electronics,Accessories,3542.2,2057.55,442
+10,History Mobiles 10,Electronics,Mobiles,1898.36,1141.18,212
+11,List Headphones 11,Electronics,Headphones,5535.72,3740.28,420
+12,Professional Mobiles 12,Electronics,Mobiles,1568.8,1167.21,300
+13,Series Footwear 13,Clothing,Footwear,4994.49,3467.78,247
+14,Buy Kids 14,Clothing,Kids,2243.55,1363.14,193
+15,Whether Footwear 15,Clothing,Footwear,6406.03,3734.77,357
+16,Least Women 16,Clothing,Women,3005.37,2308.6,397
+17,Author Footwear 17,Clothing,Footwear,363.43,222.41,361
+18,Meeting Footwear 18,Clothing,Footwear,2490.72,1575.01,420
+19,Kind Women 19,Clothing,Women,2355.82,2006.55,257
+20,Need Kids 20,Clothing,Kids,5988.56,3485.32,225
+21,Word Men 21,Clothing,Men,3078.51,2127.51,369
+22,Most Women 22,Clothing,Women,2630.35,1669.42,79
+23,Street Men 23,Clothing,Men,3389.96,1904.49,173
+24,Age Footwear 24,Clothing,Footwear,4458.19,2616.85,436
+25,Compare Storage 25,Home & Kitchen,Storage,5947.55,3818.85,454
+26,Place Storage 26,Home & Kitchen,Storage,4101.87,3495.91,35
+27,Eye Decor 27,Home & Kitchen,Decor,4446.86,2543.09,116
+28,Same Furniture 28,Home & Kitchen,Furniture,2141.71,1764.19,324
+29,Carry Furniture 29,Home & Kitchen,Furniture,2886.03,1802.53,462
+30,Figure Furniture 30,Home & Kitchen,Furniture,386.29,231.66,150
+31,Answer Appliances 31,Home & Kitchen,Appliances,1905.04,1530.62,271
+32,Others Storage 32,Home & Kitchen,Storage,3805.54,2285.42,87
+33,Ask Decor 33,Home & Kitchen,Decor,621.07,361.92,317
+34,Study Decor 34,Home & Kitchen,Decor,3082.25,2015.79,118
+35,Rule Storage 35,Home & Kitchen,Storage,3722.81,2569.72,341
+36,Customer Furniture 36,Home & Kitchen,Furniture,5229.69,3600.69,147
+37,Sit Team Sports 37,Sports,Team Sports,2646.48,2209.06,483
+39,Information Outdoor 39,Sports,Outdoor,4017.79,2776.74,154
+40,Miss Fitness 40,Sports,Fitness,6814.46,3997.53,54
+41,Reveal Fitness 41,Sports,Fitness,2152.99,1556.39,151
+42,No Team Sports 42,Sports,,2171.65,1216.16,337
+43,Truth Outdoor 43,Sports,Outdoor,1721.55,1134.2,351
+44,Must Team Sports 44,Sports,Team Sports,6785.98,3895.73,381
+45,Bad Outdoor 45,Sports,Outdoor,5800.77,3339.71,397
+46,Company Fitness 46,Sports,Fitness,3375.69,2447.91,325
+47,Left Fitness 47,Sports,Fitness,3980.38,8922.889719539158,369
+48,Social Team Sports 48,Sports,Team Sports,3393.84,2739.38,49
+49,Mr Makeup 49,Beauty,Makeup,3516.22,2603.05,225
+50,If Skincare 50,Beauty,Skincare,3803.81,2339.32,46
+51,Or Haircare 51,Beauty,Haircare,1903.67,1340.54,102
+52,State Skincare 52,Beauty,Skincare,5428.63,3156.73,187
+53,In Makeup 53,Beauty,Makeup,2696.87,2032.09,84
+55,Policy Haircare 55,Beauty,Haircare,4109.0,2998.91,58
+56,Expert Haircare 56,Beauty,Haircare,4784.0,3853.43,494
+57,Design Skincare 57,Beauty,Skincare,5587.6,3447.56,203
+58,Create Makeup 58,Beauty,Makeup,2487.28,1494.81,7
+59,About Haircare 59,Beauty,Haircare,3136.2,2169.46,344
+60,Collection Makeup 60,Beauty,Makeup,4139.7,2705.75,421
+61,Owner Academic 61,Books,Academic,4593.86,3764.15,119
+62,Discover Non-Fiction 62,Books,Non-Fiction,256.73,148.85,287
+63,Person Non-Fiction 63,Books,Non-Fiction,4742.44,3665.26,32
+64,Same Academic 64,Books,Academic,5753.0,3304.23,154
+65,Act Academic 65,Books,Academic,2063.26,1662.77,484
+66,Until Fiction 66,Books,Fiction,1841.05,1252.24,49
+67,Without Fiction 67,Books,Fiction,4401.33,3554.67,232
+68,Street Non-Fiction 68,Books,Non-Fiction,4406.63,2698.42,484
+69,Must Academic 69,Books,Academic,2784.27,1705.55,79
+70,Lose Non-Fiction 70,Books,Non-Fiction,4461.44,2636.94,315
+71,Most Non-Fiction 71,Books,Non-Fiction,5006.7,3759.26,353
+72,Second Non-Fiction 72,Books,Non-Fiction,1306.98,908.22,120
+73,Service Beverages 73,Grocery,Beverages,706.01,442.45,278
+74,Network Staples 74,Grocery,Staples,2066.36,1466.76,97
+75,Event Snacks 75,Grocery,Snacks,6403.38,3798.59,46
+76,Floor Staples 76,Grocery,Staples,1390.03,887.82,497
+77,Together Snacks 77,Grocery,Snacks,341.41,249.79,64
+78,Discussion Staples 78,Grocery,Staples,1453.81,860.56,283
+79,Fine Snacks 79,Grocery,Snacks,3971.65,2366.21,119
+80,Section Beverages 80,Grocery,Beverages,5168.68,3108.76,305
+81,Executive Snacks 81,Grocery,Snacks,2049.54,1145.24,66
+82,Old Staples 82,Grocery,Staples,1314.06,1040.08,338
+83,By Snacks 83,Grocery,Snacks,789.09,570.62,403
+84,Congress Snacks 84,Grocery,Snacks,2756.74,2375.97,135

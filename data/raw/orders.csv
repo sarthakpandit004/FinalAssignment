@@ -1,0 +1,4001 @@
+order_id,customer_id,order_date,order_status,payment_method,shipping_cost,discount_pct
+1,270,2023-08-21,Completed,Net Banking,67.24,0
+2,263,2026-04-30,Completed,Net Banking,75.58,10
+3,23,2025-12-03,Cancelled,Net Banking,96.5,0
+4,32,2025-09-07,Returned,Net Banking,102.91,5
+5,365,2025-06-27,Completed,Credit Card,48.32,0
+6,34,2023-09-16,Cancelled,Cash on Delivery,94.96,10
+7,365,2024-10-27,Returned,Cash on Delivery,79.58,5
+8,259,2026-05-24,Returned,Credit Card,118.96,0
+9,437,2026-02-03,Pending,Net Banking,67.73,0
+10,212,2024-11-25,Returned,Net Banking,62.4,0
+11,161,2025-05-24,Cancelled,Wallet,38.23,0
+12,352,2025-08-29,Completed,Credit Card,124.77,0
+13,222,2023-07-17,Cancelled,Debit Card,83.46,10
+14,490,2026-02-24,Refunded,UPI,100.5,5
+15,182,2025-05-16,Completed,UPI,90.06,0
+16,54,2026-03-29,Refunded,Debit Card,23.21,5
+17,115,2023-08-10,Cancelled,Cash on Delivery,55.13,20
+18,143,2026-03-21,Pending,Net Banking,-126.77,20
+19,420,2026-06-27,Refunded,Wallet,96.4,0
+20,312,2024-07-01,Completed,Debit Card,40.99,20
+21,159,2024-11-26,Cancelled,Credit Card,27.21,0
+22,290,2025-03-31,Completed,Debit Card,111.15,0
+23,47,2025-12-22,Pending,Net Banking,62.97,0
+24,81,2025-01-27,cancelled,Wallet,48.66,10
+25,306,2023-06-23,Completed,Debit Card,23.61,10
+26,26,2023-06-17,Cancelled,Net Banking,99.29,5
+27,311,2025-06-24,Returned,UPI,32.34,10
+28,59,2024-12-07,Returned,Credit Card,42.49,15
+29,304,2025-09-23,Refunded,Wallet,46.26,0
+30,203,2026-05-12,Completed,Credit Card,30.66,0
+31,393,2023-10-09,Cancelled,UPI,49.22,0
+32,255,2025-05-31,Pending,Debit Card,57.03,15
+33,118,2025-10-21,Refunded,Wallet,120.93,0
+34,204,2023-03-28,Returned,,68.96,0
+35,442,2024-10-03,Refunded,Net Banking,86.01,15
+36,328,2025-05-05,Cancelled,Credit Card,60.75,0
+37,88,2026-06-19,Returned,Wallet,137.97,0
+38,224,2023-08-05,Pending,Net Banking,88.33,10
+39,41,2025-03-21,Cancelled,Wallet,50.93,0
+40,399,2023-12-11,Completed,Cash on Delivery,94.98,10
+41,262,2024-02-02,Cancelled,UPI,109.11,20
+42,331,2023-10-30,Pending,Credit Card,21.97,0
+43,89,2026-05-18,Pending,Wallet,11.3,20
+44,322,2025-10-08,Returned,Cash on Delivery,113.98,5
+45,349,2026-03-02,Refunded,UPI,129.64,15
+46,162,2023-11-06,Returned,Credit Card,70.34,999
+47,156,2024-07-16,Refunded,Credit Card,52.79,0
+48,159,2025-08-03,Returned,Credit Card,8.53,20
+49,147,2023-06-07,Completed,Cash on Delivery,89.11,5
+50,237,2026-04-03,Refunded,Wallet,134.38,5
+51,466,2026-03-16,Pending,UPI,90.75,10
+52,78,2023-05-07,Returned,,121.65,20
+53,176,2023-06-22,Refunded,Wallet,25.88,0
+54,363,2025-06-15,Returned,Cash on Delivery,78.41,0
+55,187,2025-02-02,Cancelled,Net Banking,61.32,0
+56,348,2026-05-09,Completed,Wallet,97.1,0
+57,169,2023-07-13,Refunded,Wallet,57.98,0
+58,371,2026-05-19,Pending,UPI,12.23,15
+59,73,2024-12-17,Cancelled,Wallet,104.77,5
+60,67,2026-05-03,Completed,UPI,83.84,15
+61,406,2024-11-03,Pending,Wallet,105.42,15
+62,351,2025-12-14,Completed,Wallet,100.57,10
+63,186,2023-02-07,Cancelled,UPI,27.04,0
+64,175,2025-09-22,Pending,Debit Card,150.0,0
+65,40,2024-08-28,Completed,Cash on Delivery,115.63,20
+66,379,2025-12-14,Completed,Wallet,50.51,20
+67,317,2023-09-26,Refunded,Net Banking,23.14,0
+68,426,2023-12-06,Returned,Credit Card,61.63,15
+69,369,2024-05-01,Returned,Cash on Delivery,42.74,15
+70,402,2025-07-08,Pending,Cash on Delivery,35.88,20
+71,402,2025-08-18,Pending,UPI,101.75,10
+72,226,2025-08-03,Cancelled,Net Banking,75.44,5
+73,495,2023-11-28,Pending,Cash on Delivery,20.76,0
+74,27,2025-09-11,Cancelled,Cash on Delivery,140.14,15
+75,434,2025-11-22,Completed,UPI,12.58,0
+76,140,2025-07-09,Refunded,Debit Card,124.66,0
+77,485,2024-03-30,Returned,UPI,139.57,5
+78,28,2025-03-22,Refunded,UPI,35.37,0
+79,192,2024-04-04,Completed,UPI,139.62,20
+80,366,2024-11-17,Pending,Debit Card,5.75,20
+81,242,2023-10-12,Returned,Net Banking,92.3,0
+82,10,2024-06-08,Pending,Debit Card,82.32,15
+83,312,2025-12-16,Returned,Credit Card,116.43,0
+84,155,2023-09-07,Completed,Debit Card,62.97,20
+85,319,2025-07-25,Completed,Credit Card,125.5,5
+86,306,2026-01-02,Completed,Wallet,77.31,0
+87,368,2023-10-22,Cancelled,Net Banking,0.23,0
+88,124,2026-03-14,Returned,Debit Card,99.66,0
+89,269,2025-01-08,Completed,Cash on Delivery,81.61,20
+90,260,2026-02-08,Completed,Net Banking,131.0,0
+91,326,2025-03-03,Cancelled,UPI,112.1,0
+92,404,2023-05-19,Cancelled,Debit Card,109.94,15
+93,54,2026-04-06,Cancelled,Debit Card,6.65,10
+94,174,25/12/2023,Returned,Wallet,71.78,0
+95,416,2023-10-04,Completed,Wallet,116.43,5
+96,19,2024-08-23,Pending,Credit Card,118.67,0
+97,162,2024-09-27,Refunded,Net Banking,148.37,10
+98,243,2024-06-02,Completed,Wallet,28.67,0
+99,442,2023-04-08,Cancelled,UPI,18.67,0
+100,224,2025-03-30,Returned,Net Banking,50.86,0
+101,255,2025-10-15,Cancelled,Cash on Delivery,40.01,0
+102,373,2025-05-19,Completed,Net Banking,90.37,20
+103,93,2026-01-22,Cancelled,UPI,15.39,0
+104,339,2024-08-28,Cancelled,Net Banking,90.39,5
+105,86,2025-06-28,Cancelled,Net Banking,6.35,20
+106,467,2024-12-23,Refunded,Net Banking,41.18,20
+107,486,2023-04-28,Completed,Wallet,95.63,0
+108,263,2023-11-24,Completed,Debit Card,127.3,15
+109,401,2025-06-16,Completed,Debit Card,10.09,20
+110,331,2025-01-20,Cancelled,Net Banking,142.42,0
+111,310,2023-11-11,Returned,UPI,55.8,20
+112,40,2026-03-21,Pending,Cash on Delivery,55.04,0
+113,333,2024-07-24,Pending,Credit Card,3.89,0
+114,256,2025-11-26,Returned,Cash on Delivery,17.66,20
+115,134,2025-07-02,Pending,Cash on Delivery,42.84,999
+116,103,2023-09-09,Pending,Credit Card,67.81,15
+117,228,2023-06-29,Cancelled,Wallet,52.11,0
+118,282,2026-01-15,Cancelled,UPI,127.7,15
+119,364,2023-12-23,Cancelled,Cash on Delivery,33.64,0
+120,406,2023/10/12,Pending,Net Banking,3.94,10
+121,294,25-Jan-2025,Returned,Cash on Delivery,19.47,0
+122,34,2024-09-25,Returned,Wallet,107.83,10
+123,211,2025-04-18,Refunded,Credit Card,18.8,0
+124,329,2023-06-01,Returned,Net Banking,102.02,0
+125,66,2026-02-03,Refunded,Debit Card,115.17,0
+126,222,2025-10-26,Completed,Credit Card,77.72,0
+127,85,2023-11-28,Cancelled,Wallet,33.82,10
+128,459,2024-08-04,Completed,UPI,29.45,10
+129,141,2023-09-14,Cancelled,Cash on Delivery,80.02,10
+130,329,2023-12-12,Refunded,Cash on Delivery,23.13,15
+131,320,2026-05-24,Cancelled,Cash on Delivery,6.18,20
+132,15,2023-06-16,Completed,Wallet,115.65,0
+133,334,2024-03-07,shiped,Net Banking,92.72,0
+134,255,2026-01-22,Cancelled,Wallet,143.5,5
+135,126,2025-04-11,shiped,Net Banking,10.95,0
+136,81,2025-06-19,Returned,Net Banking,69.67,0
+137,311,2023-10-22,Cancelled,Wallet,47.9,20
+138,177,2025-03-27,Pending,UPI,77.25,0
+139,164,2024-05-10,Returned,Credit Card,40.12,0
+140,73,2023-07-18,Completed,UPI,141.81,20
+141,316,2025-05-06,Pending,Debit Card,122.02,10
+142,370,2024-10-02,Pending,Debit Card,74.74,10
+143,240,2025-10-18,Cancelled,Net Banking,3.48,5
+144,259,2025-07-25,Pending,Debit Card,87.5,0
+145,26,2024-07-30,Returned,Cash on Delivery,132.35,999
+146,345,2025-08-21,Cancelled,Cash on Delivery,1.23,0
+147,221,2023-10-02,Cancelled,Wallet,54.87,5
+148,188,2023-04-03,Returned,Credit Card,85.54,0
+149,186,2026-02-07,Cancelled,Credit Card,57.95,5
+150,392,2026-01-31,Cancelled,Cash on Delivery,-102.06,0
+151,66,2023-07-18,Returned,UPI,119.23,0
+152,286,2025-01-18,Pending,,90.37,5
+153,257,2023-03-24,Completed,Credit Card,20.56,0
+154,412,2025-08-28,Refunded,Net Banking,22.34,10
+155,72,2024-11-02,Refunded,UPI,24.38,10
+156,379,2024-09-04,Refunded,UPI,76.1,10
+157,273,2025-09-30,Refunded,UPI,71.23,0
+158,19898,2024-11-09,Completed,Net Banking,87.56,20
+159,461,2023-02-24,Refunded,Net Banking,39.83,15
+160,401,2026-03-30,Refunded,Debit Card,108.21,10
+161,246,2023-12-16,Refunded,Wallet,108.18,20
+162,431,2025-02-17,Pending,Wallet,36.33,10
+163,486,2023-08-14,Pending,Credit Card,66.16,5
+164,78,2025-04-25,Pending,Net Banking,75.27,10
+165,472,2025-08-23,Completed,Wallet,20.71,0
+166,288,2024-10-27,Returned,Cash on Delivery,56.52,0
+167,236,2025-12-27,Cancelled,Cash on Delivery,53.14,20
+168,445,2024-06-25,Refunded,Net Banking,28.84,0
+169,143,2026-02-16,Cancelled,Debit Card,141.22,0
+170,395,2024-08-14,Pending,Wallet,105.75,0
+171,246,2024-12-15,Refunded,Wallet,41.02,0
+172,294,2026-01-17,Returned,Net Banking,122.76,20
+173,412,2023-10-27,Cancelled,Credit Card,43.14,15
+174,41,2024-12-10,Returned,Wallet,38.47,5
+175,110,2024-02-18,Refunded,UPI,139.95,15
+176,140,2023-10-09,Completed,,111.13,0
+177,125,2023-04-14,Refunded,Debit Card,95.69,0
+178,52,2025-04-26,Cancelled,Wallet,70.86,15
+179,395,2023-10-09,Completed,Cash on Delivery,146.69,0
+180,209,2025-09-01,Returned,,29.92,0
+181,165,2024-08-07,Completed,Credit Card,97.84,0
+182,274,2023-03-18,Pending,Net Banking,132.34,0
+183,479,2023-03-16,Returned,Net Banking,27.95,15
+184,493,2024-08-15,Completed,Credit Card,44.76,10
+185,55,2024-11-17,Cancelled,Net Banking,148.36,10
+186,269,2025-10-08,Pending,Cash on Delivery,70.2,0
+187,415,2023-08-19,Cancelled,Debit Card,109.67,15
+188,132,2024-01-17,Completed,Wallet,50.57,0
+189,291,2024-01-31,Pending,Cash on Delivery,128.42,5
+190,424,2025-05-25,Refunded,UPI,13.01,15
+191,49,2024-01-14,Pending,Net Banking,48.54,0
+192,4,2024-06-18,Returned,Debit Card,67.01,0
+193,489,2024-11-06,Cancelled,Cash on Delivery,108.43,0
+194,134,2025-01-06,Pending,Credit Card,100.17,5
+195,158,2023-11-24,Returned,Wallet,75.38,15
+196,395,2024-09-28,Completed,Wallet,137.42,0
+197,189,2026-06-12,Pending,Debit Card,143.6,5
+198,79,2025-07-20,Refunded,UPI,62.38,10
+199,468,2025-08-22,Refunded,Wallet,123.84,20
+200,127,2026-05-05,Completed,,67.01,15
+201,186,2023-06-09,Refunded,Credit Card,9.26,10
+202,463,2025-11-01,Pending,Cash on Delivery,80.5,0
+203,168,2025-12-01,Returned,Credit Card,102.04,15
+204,299,2025-09-28,Completed,Cash on Delivery,66.82,0
+205,233,2023-09-28,Refunded,Net Banking,68.52,0
+206,287,2025-08-04,Cancelled,Wallet,3.27,0
+207,419,2023-01-07,Pending,Cash on Delivery,10.95,999
+208,177,2023-05-11,Refunded,Credit Card,140.19,0
+209,479,2025-08-24,Completed,UPI,61.33,20
+210,70,2025-05-10,Cancelled,Net Banking,67.28,5
+211,193,2023-06-14,Refunded,Debit Card,98.03,0
+212,61,2024-01-01,Refunded,Net Banking,79.33,15
+213,502,2024-04-01,Completed,Credit Card,146.77,5
+214,345,2026-01-20,Returned,Cash on Delivery,56.89,0
+215,127,2025-08-01,Cancelled,Debit Card,41.35,15
+216,392,2023-08-20,Completed,Wallet,62.89,20
+217,480,2023-02-02,Pending,Debit Card,10.09,10
+218,18,2025-07-03,Refunded,Wallet,105.49,0
+219,126,2023-04-01,Returned,Net Banking,35.15,0
+220,387,2023-04-26,Pending,Cash on Delivery,149.02,0
+221,418,2026-03-25,Cancelled,Cash on Delivery,89.69,15
+222,420,2024-10-18,Pending,UPI,131.44,15
+223,267,2024-03-28,Returned,UPI,41.27,10
+224,486,2026-04-26,Pending,Wallet,101.81,10
+225,254,2023-04-07,Cancelled,Wallet,100.7,20
+226,269,2024-10-14,Returned,Net Banking,22.38,5
+227,95,2026-01-06,Returned,Debit Card,127.4,0
+228,440,2023-10-23,Returned,Credit Card,84.36,5
+229,286,2025-12-21,Pending,Net Banking,36.43,0
+230,170,2023-06-11,Returned,UPI,13.87,15
+231,425,2024-01-26,Completed,UPI,56.58,10
+232,309,2023-03-22,Completed,Debit Card,120.7,10
+233,371,2026-02-18,Pending,Net Banking,31.33,0
+234,156,2023-02-01,Pending,Debit Card,144.31,0
+235,383,2025-09-07,Pending,Wallet,90.66,0
+236,204,2024-05-05,Refunded,UPI,116.33,5
+237,239,2025-12-28,Cancelled,UPI,39.23,10
+238,452,2025-10-15,Returned,Credit Card,120.42,15
+239,241,2024-10-17,Pending,UPI,46.94,0
+240,289,2024-03-29,Pending,Credit Card,39.12,10
+241,297,2025-05-05,Cancelled,Debit Card,29.43,0
+242,195,2026-03-12,Pending,Net Banking,82.6,15
+243,173,2024-06-11,Returned,Wallet,96.25,5
+244,236,2023-12-11,Cancelled,Debit Card,20.99,10
+245,251,2024-01-12,Refunded,Wallet,143.59,10
+246,18,2023-06-02,Completed,Credit Card,61.86,20
+247,323,2024-04-18,Completed,Wallet,22.65,0
+248,259,2025-07-22,Cancelled,Credit Card,92.68,15
+249,479,2026-06-16,Returned,Wallet,73.18,0
+250,273,2026-02-03,Returned,Credit Card,2.51,15
+251,141,2026-01-02,Cancelled,Credit Card,75.33,15
+252,346,2025-05-31,Pending,Credit Card,137.71,10
+253,77,2024-05-08,shiped,Cash on Delivery,78.97,20
+254,182,2024-07-01,Returned,Credit Card,55.96,5
+255,236,2026-03-03,Pending,Wallet,33.88,15
+256,424,2023-06-15,Completed,Credit Card,60.79,5
+257,283,2025-09-01,Completed,Wallet,1.42,0
+258,43,2025-10-20,Returned,Wallet,117.66,10
+259,501,2023-07-15,Refunded,Credit Card,34.46,20
+260,355,2026-03-06,Returned,UPI,6.98,0
+261,351,2024-07-28,Refunded,Cash on Delivery,98.72,0
+262,476,2024-10-06,Completed,Debit Card,88.06,20
+263,421,2025-03-26,Completed,UPI,24.37,0
+264,291,2025-03-07,Refunded,UPI,57.58,15
+265,72,2023-06-10,Refunded,Wallet,146.15,0
+266,51,2025-06-14,Pending,Credit Card,51.09,20
+267,315,2026-05-04,Returned,UPI,4.44,0
+268,402,2025-07-11,Returned,Debit Card,53.37,5
+269,222,2024-01-16,Refunded,Wallet,57.01,20
+270,317,2024-08-27,Pending,Wallet,11.03,0
+271,79,2025-02-17,Pending,Wallet,58.44,0
+272,55,2023-07-07,Completed,UPI,66.71,20
+273,139,2023-07-29,Pending,Credit Card,28.11,5
+274,286,2026-02-10,Refunded,Net Banking,15.49,0
+275,182,2026-02-09,Completed,,89.71,0
+276,443,2025-02-27,Completed,UPI,62.07,20
+277,44,2026-02-19,Pending,Cash on Delivery,78.17,15
+278,195,2023-12-14,Pending,UPI,45.17,5
+279,75,2023-05-10,Pending,Net Banking,41.39,0
+280,248,2023-06-07,Cancelled,UPI,141.63,15
+281,321,2025-10-12,Refunded,Cash on Delivery,29.33,0
+282,70,2024-09-15,Completed,Net Banking,49.83,10
+283,195,2024-11-05,Returned,UPI,64.59,20
+284,441,2026-05-02,Pending,UPI,48.1,15
+285,103,2025-09-08,Cancelled,Debit Card,144.69,0
+286,150,2025-10-02,Refunded,Debit Card,48.88,0
+287,419,2025-03-15,Cancelled,Credit Card,139.81,0
+288,304,2026-01-22,Pending,,115.14,0
+289,488,2025-08-03,Pending,Net Banking,119.65,20
+290,355,2023-05-22,Returned,Wallet,74.9,15
+291,156,2024-05-10,Cancelled,Wallet,23.12,5
+292,405,2025-02-11,Completed,Net Banking,148.61,5
+293,299,2025-03-31,Refunded,Cash on Delivery,138.52,20
+294,355,2025-05-06,Refunded,Credit Card,118.61,0
+295,360,2026-01-04,Refunded,Wallet,137.16,0
+296,394,2024-05-23,Cancelled,Debit Card,97.05,0
+297,289,2025-03-29,Cancelled,Net Banking,15.89,0
+298,4000,2024-03-30,Refunded,Wallet,77.82,10
+299,22786,2026-03-24,Pending,Net Banking,56.12,5
+300,396,2026-04-20,Refunded,Debit Card,51.75,0
+301,248,2023-08-03,Cancelled,Net Banking,138.08,0
+302,60,2023-10-18,Cancelled,UPI,51.46,20
+303,106,2025-12-03,Returned,UPI,71.42,5
+304,370,2025-07-15,Cancelled,Credit Card,45.04,20
+305,364,2023-08-24,Completed,UPI,97.2,15
+306,410,2023-12-03,Pending,Cash on Delivery,26.17,0
+307,170,2026-02-20,Returned,Net Banking,34.78,5
+308,323,2024-01-13,Pending,Wallet,98.6,5
+309,77686,2026-06-11,Pending,Net Banking,88.83,5
+310,3,2024-03-15,Pending,UPI,112.85,20
+311,408,2023-05-09,Refunded,Credit Card,119.93,10
+312,96,2025-01-19,Cancelled,Debit Card,68.63,0
+313,344,2025-09-29,Refunded,Wallet,47.01,5
+314,313,2025-03-14,Refunded,Credit Card,52.19,20
+315,235,2026-06-18,Pending,Wallet,105.9,0
+316,471,2026-06-12,Refunded,Credit Card,-100.82,0
+317,61,2024-05-03,Cancelled,Credit Card,27.46,15
+318,73,2025-11-12,Returned,Net Banking,89.46,10
+319,197,2025-05-16,Pending,,95.33,15
+320,471,2023-12-21,Refunded,Debit Card,73.45,0
+321,96,2024-10-06,Returned,Cash on Delivery,8.04,0
+322,488,2023-01-20,Returned,Debit Card,29.27,5
+323,494,2026-02-24,Refunded,,74.25,15
+324,252,2025-05-01,Returned,Net Banking,25.09,10
+325,16,2024-03-27,Cancelled,Credit Card,41.23,10
+326,148,2023-12-11,Returned,Cash on Delivery,111.38,20
+327,254,2026-01-30,Refunded,Credit Card,85.91,0
+328,397,2026-01-17,Cancelled,Cash on Delivery,123.39,0
+329,390,2025-06-22,Refunded,Debit Card,148.47,0
+330,377,2024-05-21,Cancelled,Credit Card,67.46,0
+331,442,2023-06-28,Returned,Credit Card,116.34,0
+332,108,2026-04-19,Cancelled,Wallet,91.54,5
+333,85,2026-06-15,Pending,Debit Card,122.03,20
+334,31,2026-03-13,Cancelled,Cash on Delivery,42.16,10
+335,87,2024-10-24,Cancelled,UPI,85.91,20
+336,264,2023-07-15,Pending,Net Banking,137.82,0
+337,444,2023-09-17,Pending,Debit Card,21.94,0
+338,425,2024-05-21,Returned,Net Banking,21.33,15
+339,138,2025-04-28,Returned,Net Banking,11.33,20
+340,451,2023-07-10,Returned,Cash on Delivery,112.47,15
+341,480,2025-01-25,Returned,Net Banking,49.09,0
+342,445,2023-07-10,Returned,Wallet,99.62,0
+343,436,2023-05-10,Refunded,Net Banking,32.67,5
+344,423,2024-03-09,Returned,UPI,48.43,0
+345,173,2026-01-25,Refunded,Debit Card,84.92,5
+346,404,2024-12-04,Completed,Credit Card,14.94,20
+347,429,2025-07-30,Completed,Credit Card,139.41,0
+348,226,2025-07-23,Completed,Net Banking,30.35,15
+349,466,2023-09-28,Cancelled,Debit Card,131.16,0
+350,48,2025-01-08,Cancelled,Credit Card,55.78,15
+351,85,2023-04-17,Returned,Wallet,45.83,15
+352,387,2024-04-24,Returned,Wallet,13.68,0
+353,1,2024-03-13,Returned,Credit Card,19.9,0
+354,266,2025-06-30,Completed,Credit Card,104.34,20
+355,62,2025-05-14,Pending,Net Banking,10.62,5
+356,46,2023-07-29,Completed,UPI,55.13,0
+357,71,2025-02-22,Pending,Wallet,148.94,0
+358,36,2025-12-22,Refunded,Credit Card,91.55,0
+359,226,2024-12-20,Pending,Wallet,112.24,5
+360,316,2025-06-25,Pending,Credit Card,134.49,0
+361,386,2023-09-10,Refunded,Wallet,57.6,5
+362,162,2023-10-14,Pending,UPI,96.69,0
+363,284,2026-05-15,Refunded,Wallet,91.14,20
+364,482,2023-02-24,Cancelled,Debit Card,77.66,10
+365,97,2025-03-13,Cancelled,Wallet,8.19,20
+366,489,2024-05-05,Returned,Net Banking,16.91,5
+367,327,2026-05-01,Completed,Cash on Delivery,133.31,0
+368,185,2024-10-10,Pending,Net Banking,129.12,10
+369,216,2025-01-18,Refunded,Wallet,25.92,5
+370,489,2023-05-30,Completed,Cash on Delivery,10.13,0
+371,111,2023-03-23,Completed,Net Banking,75.99,15
+372,365,2025-10-23,Returned,Net Banking,105.27,0
+373,328,2026-01-03,Refunded,Cash on Delivery,22.9,0
+374,159,2023-06-11,Refunded,Debit Card,146.15,0
+375,275,2024-10-31,Returned,Cash on Delivery,95.14,20
+376,333,2023-05-16,Cancelled,Wallet,65.62,20
+377,123,2023-04-29,Pending,Credit Card,138.69,0
+378,233,2026-06-07,Refunded,Credit Card,46.39,15
+379,337,2023-12-26,Completed,Credit Card,106.19,15
+380,6,2023-12-02,Returned,UPI,78.45,20
+381,422,2024-06-14,Pending,UPI,19.04,20
+382,448,2024-07-04,Completed,Credit Card,50.25,5
+383,140,2025-12-08,Completed,UPI,106.85,10
+384,322,2023-06-07,Returned,Net Banking,76.62,0
+385,256,2026-03-06,Pending,UPI,23.6,20
+386,53,2026-03-21,Completed,Debit Card,111.12,0
+387,23,2023-01-26,Pending,Credit Card,70.76,5
+388,472,2023/11/04,Pending,Credit Card,82.93,15
+389,380,2025-05-08,Pending,UPI,37.24,15
+390,164,2024-07-09,Completed,Cash on Delivery,55.92,10
+391,345,2023-04-18,Pending,Debit Card,120.65,0
+392,489,2025-04-01,Completed,Net Banking,129.9,20
+393,433,2024-09-28,Cancelled,Credit Card,82.96,0
+394,189,2024-02-15,Cancelled,Cash on Delivery,117.68,15
+395,319,2024-05-11,Returned,UPI,88.75,5
+396,396,2024-02-05,Refunded,Debit Card,22.58,5
+397,13,2024-04-22,Refunded,UPI,95.39,15
+398,450,2023-01-20,Cancelled,Credit Card,113.84,5
+399,435,2024-09-21,Completed,Debit Card,79.47,0
+400,215,2025-10-04,Completed,Debit Card,106.75,0
+401,23,2024-04-19,Refunded,Net Banking,105.13,0
+402,235,2023-06-23,Refunded,Credit Card,75.81,15
+403,420,2025-03-18,Completed,Cash on Delivery,85.17,5
+404,340,2023-09-25,Pending,UPI,39.15,0
+405,475,2025-03-15,Cancelled,UPI,67.91,0
+406,39,2024-02-20,Pending,Cash on Delivery,16.35,0
+407,85,2025-07-09,Returned,UPI,60.98,10
+408,184,2024-03-01,Returned,UPI,69.5,20
+409,62,2023-07-05,Pending,Wallet,45.63,15
+410,357,2026-05-20,Completed,Debit Card,125.39,0
+411,76,2023-07-06,Pending,UPI,59.44,0
+412,347,2024-09-04,Cancelled,Debit Card,4.66,5
+413,438,2025-07-15,Refunded,Wallet,82.52,0
+414,237,2023-07-28,Pending,Credit Card,1.79,20
+415,400,31-Mar-2024,Pending,Debit Card,123.55,0
+416,352,2023-06-22,Refunded,Cash on Delivery,38.82,20
+417,39,2024-09-23,Completed,Debit Card,135.37,5
+418,415,2023-09-21,Completed,UPI,18.38,5
+419,26,2023-12-11,Refunded,Net Banking,123.25,5
+420,255,2023-03-02,Returned,Wallet,64.0,0
+421,110,2024-01-19,Cancelled,UPI,66.9,0
+422,18,2026-06-11,Refunded,Cash on Delivery,36.87,0
+423,256,2025-04-23,Refunded,Net Banking,9.15,0
+424,197,2023-10-09,Returned,Debit Card,96.4,20
+425,270,2024-05-25,Refunded,Credit Card,148.41,20
+426,366,2025-01-05,Returned,Cash on Delivery,117.22,0
+427,468,2026-03-04,Refunded,UPI,58.26,0
+428,14,2024-10-15,Refunded,Debit Card,4.4,20
+429,399,2024-07-29,Completed,Net Banking,79.41,20
+430,300,2024/04/21,Pending,Credit Card,37.18,0
+431,137,2025-12-28,Completed,Debit Card,86.35,20
+432,199,2024-12-27,Pending,Debit Card,35.48,0
+433,413,2025-01-04,Refunded,Credit Card,105.52,0
+434,486,2026-03-08,Refunded,Debit Card,84.47,0
+435,429,2025-10-05,Refunded,UPI,26.33,0
+436,47,2023-04-26,Pending,Cash on Delivery,32.82,10
+437,245,2023-01-02,Cancelled,Cash on Delivery,30.22,0
+438,175,2023-12-30,Cancelled,Credit Card,3.29,10
+439,361,2023-10-18,Completed,,129.1,0
+440,192,2025-03-21,Refunded,Credit Card,50.48,0
+441,70,2023-11-19,Returned,Wallet,144.1,15
+442,163,2023-12-23,Refunded,Wallet,133.44,10
+443,403,2024-12-31,Pending,Wallet,88.34,0
+444,194,2024-09-20,CANCELLED,Debit Card,26.66,0
+445,486,2026-03-19,Returned,Cash on Delivery,4.86,10
+446,163,2026-06-06,Pending,Wallet,84.83,5
+447,73,2024-11-09,Completed,Debit Card,52.02,0
+448,86,2023-07-01,Cancelled,Net Banking,1.71,0
+449,128,2023-05-19,Cancelled,UPI,118.05,15
+450,1,2023-04-09,Returned,Net Banking,109.89,0
+451,453,2025-04-27,Returned,Net Banking,52.68,5
+452,52,2025-09-08,Refunded,Wallet,113.74,0
+453,84,2025-07-13,Completed,Credit Card,44.24,0
+454,134,2023-08-03,Completed,UPI,25.52,5
+455,83,2023-06-03,Refunded,Credit Card,50.69,10
+456,458,2025-09-15,Completed,Net Banking,141.37,0
+457,311,2025-06-08,Pending,Credit Card,15.19,0
+458,499,2024-01-25,Returned,Wallet,83.12,15
+459,277,2024-06-27,Cancelled,UPI,35.63,0
+460,202,2026-03-16,Refunded,Net Banking,23.04,0
+461,2,2025-05-25,Completed,UPI,123.58,15
+462,308,2025-09-10,Pending,Credit Card,3.86,0
+463,327,2024-08-20,Completed,Net Banking,126.57,0
+464,402,2025-03-25,Returned,Net Banking,134.23,0
+465,47,2026-01-19,Returned,Debit Card,55.65,5
+466,190,2024-01-18,Returned,Credit Card,39.49,5
+467,135,2024-04-08,CANCELLED,Cash on Delivery,9.25,20
+468,357,2023-07-18,Completed,Wallet,51.57,10
+469,212,2026/04/22,Pending,Cash on Delivery,9.15,5
+470,420,2025-12-06,Returned,Cash on Delivery,103.06,5
+471,294,2024-04-27,Returned,UPI,11.84,20
+472,366,2023-03-13,refunded,Cash on Delivery,135.07,20
+473,293,2026-06-24,Pending,Credit Card,142.39,5
+474,89,2023-12-09,Pending,Debit Card,18.93,5
+475,41,2025-06-10,Pending,Wallet,22.18,10
+476,133,2024-10-16,Completed,Credit Card,58.21,5
+477,283,2024-10-29,Cancelled,Cash on Delivery,68.72,20
+478,7,2026-04-18,Refunded,Net Banking,16.88,0
+479,76,2026-03-06,Refunded,Cash on Delivery,113.76,0
+480,474,2023-08-05,Refunded,Credit Card,117.86,20
+481,275,2024-12-05,Returned,UPI,57.46,5
+482,293,2026-06-01,Returned,Credit Card,25.83,5
+483,74,2026-06-20,Refunded,Wallet,104.05,0
+484,203,2024-11-09,Pending,Credit Card,111.86,0
+485,460,2025-02-01,Completed,UPI,122.61,0
+486,160,2024-07-28,Returned,Wallet,102.73,20
+487,117,2023-10-03,Cancelled,Wallet,66.47,150
+488,165,2024-07-05,Returned,Cash on Delivery,96.83,0
+489,227,2024-03-08,Returned,Wallet,72.67,10
+490,445,2025-02-04,Completed,Cash on Delivery,118.72,0
+491,160,2025-11-03,Returned,Debit Card,117.08,10
+492,451,2026-03-10,Completed,Debit Card,28.91,20
+493,103,2023-04-29,Pending,Credit Card,68.47,0
+494,361,2024-02-12,Cancelled,UPI,123.53,10
+495,204,2023-09-11,Completed,Debit Card,55.87,10
+496,229,2023-12-30,Returned,Cash on Delivery,82.7,0
+497,84,2024-06-13,Completed,UPI,4.12,0
+498,84,2026-03-17,Pending,Debit Card,97.11,999
+499,106,2024-07-05,Returned,Cash on Delivery,3.01,20
+500,496,2023-01-19,Returned,Debit Card,97.11,10
+501,411,2023-01-18,Pending,UPI,91.25,0
+502,365,2024-07-17,Returned,Net Banking,127.74,5
+503,130,2024-03-22,Returned,UPI,101.58,20
+504,320,2025-03-24,Refunded,Credit Card,1.1,15
+505,495,2025-02-05,Refunded,Wallet,89.07,0
+506,153,2023-08-10,Returned,Credit Card,50.44,-10
+507,328,2024-10-27,Cancelled,UPI,98.42,15
+508,153,2024-01-21,Pending,Cash on Delivery,114.82,0
+509,413,2026-05-13,Returned,Wallet,47.94,0
+510,370,2023-02-22,Returned,UPI,38.91,5
+511,208,2025-03-06,Completed,Cash on Delivery,106.21,10
+512,418,2024-01-24,Cancelled,Wallet,107.01,15
+513,274,2025-09-01,Cancelled,Cash on Delivery,45.03,0
+514,431,2026-02-17,Pending,UPI,14.64,0
+515,380,2024-06-13,Refunded,Debit Card,142.04,0
+516,336,2023-07-02,Pending,UPI,33.5,20
+517,158,2025-05-11,Cancelled,UPI,39.08,0
+518,238,2023-08-30,Returned,Credit Card,129.96,10
+519,298,2026-06-25,Completed,Net Banking,133.41,10
+520,62,2025-02-20,Refunded,UPI,61.97,20
+521,438,2023-11-05,Pending,Debit Card,51.4,10
+522,458,2025-07-26,Pending,UPI,129.36,0
+523,399,2023-06-15,Returned,UPI,94.65,0
+524,161,2023-04-29,Completed,Net Banking,41.03,20
+525,397,2023-12-12,Refunded,Debit Card,73.44,20
+526,400,2023-06-30,Pending,Cash on Delivery,65.06,5
+527,207,2025-05-28,Returned,Net Banking,0.7,10
+528,103,2025-02-03,Completed,UPI,113.53,10
+529,98,2023-02-06,Completed,Wallet,110.04,0
+530,356,2024-12-06,Cancelled,Debit Card,15.41,10
+531,302,2024-09-18,Pending,Credit Card,123.58,0
+532,486,2024-08-18,Returned,Wallet,78.04,10
+533,173,2025-06-07,Pending,UPI,149.42,5
+534,184,2024-01-21,Pending,Net Banking,2.87,0
+535,373,2023-09-26,Pending,Wallet,3.29,10
+536,87,2023-09-10,Cancelled,Wallet,97.58,0
+537,193,2024-06-07,Refunded,Cash on Delivery,7.29,0
+538,339,2023-08-10,Completed,Credit Card,103.46,5
+539,228,17/02/2025,Completed,Cash on Delivery,37.91,15
+540,79,2024-02-25,Completed,UPI,63.13,0
+541,340,2025-12-01,Cancelled,Cash on Delivery,90.85,0
+542,215,2023-08-03,Refunded,Wallet,92.65,0
+543,59,2023-08-06,Returned,Debit Card,91.35,20
+544,135,2025-12-07,Pending,UPI,105.52,0
+545,83,2023-03-22,Refunded,Net Banking,136.55,15
+546,478,2025-09-11,Cancelled,Debit Card,0.41,15
+547,46,2023-08-15,Refunded,Wallet,74.12,0
+548,400,2025-11-13,Completed,Wallet,108.54,0
+549,330,2024-04-18,Returned,UPI,39.62,0
+550,52,2023-12-24,Completed,UPI,54.03,15
+551,161,2025-05-22,Completed,Credit Card,127.69,0
+552,85249,2023-10-11,Pending,UPI,53.63,5
+553,490,2026-06-27,Cancelled,Wallet,13.94,20
+554,176,2024-01-10,Completed,Net Banking,60.04,5
+555,140,2025-02-28,Returned,Net Banking,97.33,20
+556,86,2023-08-20,Pending,Wallet,-108.96,20
+557,82,2023-08-01,Returned,Cash on Delivery,72.4,10
+558,348,2025-06-16,Pending,Cash on Delivery,56.96,0
+559,314,2023-03-01,Pending,Net Banking,138.06,0
+560,455,2025-04-22,Returned,Credit Card,9.5,15
+561,161,2023-01-26,Refunded,Wallet,86.5,10
+562,115,2024-11-23,Refunded,Cash on Delivery,103.24,10
+563,49,2025-06-05,Pending,Net Banking,51.86,15
+564,329,2025-02-27,Pending,Cash on Delivery,133.81,10
+565,28,2023-01-24,Pending,Cash on Delivery,127.33,20
+566,254,2023-12-05,Completed,Net Banking,48.1,0
+567,497,2024-07-23,Completed,Cash on Delivery,33.41,15
+568,194,2025-04-05,Pending,Credit Card,68.86,20
+569,294,2025-07-06,Completed,Net Banking,67.06,0
+570,503,2025-10-15,Completed,Credit Card,60.52,0
+571,286,2026-01-29,Completed,Credit Card,118.77,10
+572,327,2024-09-15,Refunded,Cash on Delivery,31.03,15
+573,234,2024-11-29,Cancelled,Credit Card,122.49,20
+574,233,2024-11-10,Refunded,Cash on Delivery,89.99,15
+575,337,2025-01-14,Returned,Credit Card,14.62,15
+576,114,2023-01-05,Cancelled,UPI,124.48,20
+577,150,2026-01-26,Refunded,UPI,105.31,0
+578,460,2023-12-03,Returned,Debit Card,123.28,15
+579,370,2025-04-18,Completed,UPI,91.63,0
+580,62,2025-03-15,Pending,Net Banking,123.68,0
+581,367,2024-11-23,Completed,Net Banking,6.98,15
+582,429,2026-04-20,Completed,Net Banking,68.61,10
+583,490,2025-10-29,Pending,Net Banking,0.65,15
+584,25,2026-02-07,Returned,Cash on Delivery,72.44,10
+585,400,2023-12-29,Refunded,Debit Card,109.57,0
+586,54,2025-03-04,Refunded,Cash on Delivery,132.4,10
+587,452,2025-02-26,Returned,Cash on Delivery,137.39,20
+588,128,2024-07-14,Returned,UPI,145.57,5
+589,413,2023-10-01,Pending,Net Banking,90.38,15
+590,263,2024-09-04,Refunded,UPI,106.78,10
+591,324,2024-03-21,Pending,Debit Card,93.63,0
+592,352,2024-12-08,Pending,Wallet,97.51,0
+593,258,2026-01-16,Cancelled,Wallet,17.31,0
+594,288,2025-09-10,Refunded,Cash on Delivery,141.4,15
+595,214,2025-12-29,Cancelled,Net Banking,121.25,10
+596,55,2023-02-21,Returned,Debit Card,7.96,0
+597,103,2024-06-30,Pending,UPI,102.51,0
+598,430,2023-05-08,Cancelled,Debit Card,113.04,0
+599,184,2025-07-15,Completed,Cash on Delivery,130.21,-10
+600,288,2024-04-04,Refunded,Net Banking,35.64,20
+601,408,2024-08-12,Completed,Net Banking,58.13,20
+602,500,2024-10-02,Refunded,Credit Card,1.94,0
+603,104,2026-06-24,Returned,Debit Card,136.72,15
+604,364,2025-01-23,Refunded,Cash on Delivery,110.77,0
+605,398,2024-02-01,Cancelled,Net Banking,26.61,15
+606,39,2024-01-18,Pending,Wallet,77.08,5
+607,21,2025-05-27,Cancelled,Cash on Delivery,39.64,0
+608,300,2024-06-06,Completed,UPI,69.95,0
+609,21,2023-11-11,Cancelled,Cash on Delivery,7.63,15
+610,316,2024-09-08,Returned,Cash on Delivery,82.52,0
+611,402,2024-10-12,Refunded,Debit Card,143.55,10
+612,35,2025-10-31,Pending,Net Banking,81.46,5
+613,48,2024-12-16,Pending,Debit Card,99.5,0
+614,185,2024-08-24,Pending,Cash on Delivery,79.57,10
+615,422,2023-01-19,Completed,Wallet,51.9,0
+616,464,2026-06-10,Refunded,Debit Card,143.83,15
+617,454,2024-10-19,Returned,,57.88,10
+618,371,2024-08-02,Completed,Cash on Delivery,123.32,0
+619,264,2025-11-07,Returned,Net Banking,6.58,15
+620,99,2024-10-18,Refunded,Credit Card,142.23,0
+621,498,2026-01-06,Refunded,Credit Card,94.04,0
+622,344,2024-03-12,Returned,Credit Card,30.84,-10
+623,360,2025-06-10,Completed,Wallet,102.91,0
+624,236,2024-11-10,Completed,Credit Card,10.99,0
+625,407,2024-05-30,Refunded,Credit Card,86.24,0
+626,467,2024-06-13,Returned,Net Banking,67.67,5
+627,222,2024-10-09,Completed,Net Banking,100.99,999
+628,4,2026-06-20,Completed,Wallet,87.84,15
+629,435,2023-05-29,Cancelled,Cash on Delivery,15.92,20
+630,352,2024-09-09,Refunded,Credit Card,42.23,5
+631,196,2025-03-20,Completed,Net Banking,23.45,0
+632,70,2025-03-11,Refunded,UPI,144.02,0
+633,153,2025-02-03,Completed,Cash on Delivery,131.22,0
+634,64,2023-03-27,Completed,Cash on Delivery,89.5,10
+635,281,2023-06-24,Cancelled,Debit Card,112.24,15
+636,177,2024-03-09,Returned,Wallet,127.72,0
+637,83,2024-01-12,Pending,Cash on Delivery,125.21,0
+638,59,2024-01-07,Refunded,Credit Card,127.71,10
+639,237,2026-01-30,Completed,UPI,100.75,0
+640,51,2024-02-09,Refunded,Net Banking,142.73,0
+641,66,2024-04-25,Completed,UPI,92.93,0
+642,163,2025-09-22,Returned,UPI,92.45,0
+643,356,2026-04-11,Pending,Cash on Delivery,85.03,20
+644,162,2025-05-27,Pending,Credit Card,46.98,20
+645,114,2025-06-12,Cancelled,UPI,20.15,15
+646,170,2025-09-09,Returned,Net Banking,53.81,0
+647,250,2026-02-03,Completed,Debit Card,96.83,0
+648,431,2024-07-28,Pending,Cash on Delivery,29.46,15
+649,454,2023-06-06,Completed,Credit Card,127.44,15
+650,16,2026-04-06,Refunded,Net Banking,115.38,0
+651,465,2023-03-17,Refunded,UPI,81.52,10
+652,242,2023-11-01,Cancelled,Net Banking,33.5,20
+653,302,2024-08-18,Pending,Net Banking,75.17,0
+654,204,2025-01-15,Refunded,Credit Card,99.4,20
+655,494,2026-06-11,Pending,Cash on Delivery,21.06,0
+656,92,2026-03-05,Refunded,Wallet,130.83,0
+657,377,2025-09-17,Cancelled,Credit Card,32.82,5
+658,119,2023-05-09,Cancelled,UPI,35.1,15
+659,106,2025-11-26,Cancelled,Net Banking,70.45,5
+660,452,2023-04-06,Completed,Wallet,48.61,15
+661,496,2025-12-03,Cancelled,Wallet,39.5,10
+662,292,2023-12-23,Returned,Wallet,56.78,10
+663,335,2023-06-09,Refunded,UPI,56.45,0
+664,265,2025-04-11,Cancelled,UPI,73.03,5
+665,455,2026-05-22,Completed,Cash on Delivery,132.31,5
+666,85,2024-04-16,Completed,Cash on Delivery,96.52,0
+667,77,2024-01-18,Pending,UPI,90.3,20
+668,61,2024-04-16,Returned,UPI,108.04,5
+669,346,2025-09-07,Returned,,88.62,15
+670,427,2025-04-21,Completed,Debit Card,6.47,10
+671,304,2023-11-26,Pending,Wallet,76.9,10
+672,76,2023-04-25,Pending,UPI,138.37,10
+673,491,2025-04-10,Refunded,Cash on Delivery,95.64,15
+674,373,2024-08-03,Completed,Debit Card,67.38,5
+675,445,2025-09-13,Pending,Debit Card,124.55,10
+676,74,2026-04-08,Pending,Cash on Delivery,98.95,0
+677,86,2024-12-02,Returned,Cash on Delivery,88.59,0
+678,194,2025-02-28,pending,Credit Card,2.48,10
+679,441,2025-10-29,Returned,Debit Card,90.83,0
+680,244,2026-06-13,Refunded,Credit Card,131.66,10
+681,68208,2023-08-29,Completed,Net Banking,98.91,10
+682,277,2023-01-03,Returned,Cash on Delivery,63.1,20
+683,23,2025-12-21,Returned,Debit Card,140.76,5
+684,405,2025-02-19,Cancelled,Cash on Delivery,120.69,20
+685,429,2026-03-25,Completed,Net Banking,20.08,5
+686,393,2024-04-21,Completed,UPI,89.74,10
+687,210,2024-06-11,Pending,Credit Card,106.37,20
+688,4,2026-03-29,Refunded,Credit Card,77.96,5
+689,336,2024-02-25,Cancelled,Net Banking,54.34,0
+690,219,2026-04-13,Cancelled,UPI,128.25,5
+691,290,2025-01-18,Refunded,UPI,148.77,5
+692,387,2024-02-22,Returned,Cash on Delivery,117.57,5
+693,92,2025-01-28,Refunded,Cash on Delivery,72.56,0
+694,296,2024-12-06,Returned,Wallet,20.71,20
+695,338,2023-09-01,Pending,Net Banking,117.47,0
+696,52,2024-03-15,Refunded,Net Banking,117.91,20
+697,282,2026-06-11,Completed,Debit Card,58.37,15
+698,3,2023-07-06,Pending,Net Banking,138.88,5
+699,46,2023-05-12,Cancelled,Debit Card,55.63,10
+700,20,2025-02-26,Returned,Cash on Delivery,98.43,0
+701,365,2026-05-08,Completed,Debit Card,96.04,5
+702,6,2024-02-18,Refunded,UPI,29.21,20
+703,307,2025-11-11,Refunded,Wallet,34.75,0
+704,346,2023-03-15,Cancelled,Debit Card,98.25,0
+705,45,2024-07-19,Returned,UPI,100.45,5
+706,301,2024-02-15,Refunded,Credit Card,110.54,0
+707,471,2023-07-04,Refunded,UPI,108.92,10
+708,469,2026-04-08,Cancelled,UPI,144.49,0
+709,116,2026-05-26,Pending,Net Banking,139.46,10
+710,3,2024-06-18,Pending,Net Banking,75.94,10
+711,38,2025-10-27,Cancelled,UPI,142.05,20
+712,263,2024-06-11,Refunded,Cash on Delivery,37.52,5
+713,495,2025-02-11,Refunded,Net Banking,115.5,20
+714,174,2025-07-28,Returned,Cash on Delivery,129.3,5
+715,60,2024-06-12,Completed,Net Banking,95.05,0
+716,347,2024-04-15,Cancelled,Net Banking,143.32,10
+717,275,2023-01-20,Cancelled,Debit Card,43.09,5
+718,345,2024-12-01,Completed,Cash on Delivery,139.71,5
+719,161,2024-12-25,Pending,Cash on Delivery,40.36,15
+720,350,2024-01-25,Returned,Wallet,29.95,15
+721,124,2024-06-27,Pending,Debit Card,30.41,0
+722,429,2026-06-20,Cancelled,Debit Card,116.84,0
+723,472,2023-06-10,Returned,Cash on Delivery,0.99,20
+724,278,2023-03-28,Returned,UPI,93.1,5
+725,460,2026-03-22,Cancelled,Net Banking,27.43,20
+726,469,2025-11-12,Cancelled,Net Banking,33.31,10
+727,66,2023-04-21,Refunded,Net Banking,71.75,10
+728,17,2025-10-26,Cancelled,Net Banking,129.06,20
+729,90,2025-07-25,Completed,Wallet,77.73,0
+730,353,2023-01-18,Completed,Wallet,31.61,10
+731,52,2024-10-28,Cancelled,Cash on Delivery,129.28,0
+732,281,2024-06-22,Pending,UPI,70.7,-10
+733,176,2025-01-19,Pending,Net Banking,63.59,5
+734,359,2025-02-01,Cancelled,Net Banking,41.94,0
+735,293,2023-09-26,Refunded,Wallet,34.29,0
+736,370,2024-07-06,Pending,Cash on Delivery,64.83,5
+737,101,2023-10-26,Pending,Net Banking,120.85,0
+738,216,2025-10-20,Pending,Wallet,77.55,15
+739,162,2025-09-23,Cancelled,UPI,84.32,10
+740,25,2025-03-26,Completed,Wallet,24.5,0
+741,417,2024-06-04,Returned,Wallet,14.45,15
+742,172,2024-06-16,Cancelled,UPI,84.05,20
+743,132,2024-12-05,Completed,Net Banking,18.19,20
+744,348,2026-05-25,Pending,Cash on Delivery,86.38,15
+745,276,2023-12-24,Cancelled,UPI,48.76,10
+746,250,2025-07-04,Completed,Net Banking,92.05,5
+747,324,2023-10-24,Pending,Wallet,121.16,0
+748,216,2026-06-08,Refunded,Net Banking,127.34,0
+749,41,2023-11-28,Cancelled,Debit Card,47.02,15
+750,150,2024-07-01,Refunded,Wallet,59.32,5
+751,400,2025-01-13,Refunded,Cash on Delivery,144.83,5
+752,86,2024-01-12,Completed,Debit Card,109.17,15
+753,129,2023-06-13,Pending,Debit Card,59.56,0
+754,33,2025-08-27,Refunded,Credit Card,3.95,5
+755,269,2023-06-20,Completed,UPI,92.72,0
+756,336,2025-03-09,Cancelled,Debit Card,37.11,0
+757,227,2023-09-16,Pending,Cash on Delivery,125.78,0
+758,18,2024-12-31,Cancelled,Net Banking,70.08,20
+759,277,2024-07-11,Refunded,Net Banking,20.27,15
+760,277,2023-12-29,Refunded,Cash on Delivery,68.48,15
+761,326,2026-03-01,Returned,Cash on Delivery,95.97,10
+762,159,2024-12-12,Returned,Cash on Delivery,34.07,0
+763,227,2024-09-22,Cancelled,Net Banking,38.97,0
+764,6,2023-01-01,Refunded,Debit Card,51.58,5
+765,274,2023-01-18,Returned,Net Banking,44.94,20
+766,221,2024-08-22,Refunded,Debit Card,119.52,10
+767,192,2024-01-22,Returned,Cash on Delivery,65.57,0
+768,84,2025-03-09,Returned,Debit Card,39.45,5
+769,321,2024-05-05,Refunded,Cash on Delivery,121.14,15
+770,140,2024-08-06,Refunded,UPI,61.94,20
+771,36,2024-01-09,Pending,UPI,16.55,5
+772,317,2025-07-16,Cancelled,Wallet,93.41,0
+773,165,2023-02-09,Pending,Credit Card,145.46,0
+774,96,2023-07-29,Cancelled,UPI,18.76,5
+775,373,2023-01-17,Pending,Credit Card,22.6,5
+776,112,2024-12-01,Returned,UPI,117.86,5
+777,191,2025-08-07,Completed,UPI,-12.03,20
+778,488,2023-10-27,Completed,UPI,116.35,0
+779,279,2025-08-20,Pending,Debit Card,134.35,0
+780,419,2025-02-20,Completed,Credit Card,146.19,15
+781,128,2025-02-27,Returned,Debit Card,110.64,0
+782,102,2025-08-01,Completed,Cash on Delivery,99.9,0
+783,243,2025-03-07,Cancelled,UPI,23.79,15
+784,22,2026-01-30,Refunded,,38.0,15
+785,153,2024-02-11,Cancelled,Credit Card,129.55,0
+786,499,2023-08-20,Pending,Wallet,65.12,0
+787,86,2024-07-19,Refunded,Credit Card,59.37,0
+788,5,2023-03-28,Refunded,Wallet,71.29,10
+789,80,2025-01-30,Completed,Debit Card,23.65,0
+790,352,2026-06-20,Cancelled,Wallet,9.01,0
+791,331,2023-11-12,shiped,Credit Card,18.87,0
+792,163,2026-02-17,Cancelled,Net Banking,109.98,0
+793,353,2025-02-12,Cancelled,Wallet,20.21,0
+794,249,2025-06-15,Refunded,UPI,81.41,5
+795,14185,2026-03-06,Pending,Cash on Delivery,52.15,15
+796,240,2024-07-17,Refunded,Cash on Delivery,24.05,10
+797,80,2025-07-09,Cancelled,UPI,81.24,5
+798,1,2025-11-02,Returned,Wallet,27.83,0
+799,318,2025-01-15,Refunded,Debit Card,48.1,999
+800,338,2026-01-08,Returned,Debit Card,78.61,5
+801,88714,2026-02-03,Pending,Cash on Delivery,42.47,5
+802,329,2024-10-21,Completed,Credit Card,78.48,0
+803,23,2023-09-23,Pending,Credit Card,30.31,5
+804,99,2023-07-22,Completed,Cash on Delivery,96.26,5
+805,337,2025-09-30,Refunded,Cash on Delivery,105.2,0
+806,26,2025-01-20,Completd,Cash on Delivery,107.68,0
+807,477,2024-03-03,Returned,Credit Card,70.21,15
+808,32,2025-01-09,Refunded,Wallet,140.74,5
+809,421,2025-01-25,Completed,Cash on Delivery,39.87,0
+810,376,2023-05-25,Cancelled,Credit Card,141.69,10
+811,50,2023-07-27,Pending,Cash on Delivery,57.8,999
+812,270,2024-05-24,Refunded,Wallet,142.13,10
+813,384,2026-02-17,Returned,Wallet,15.83,15
+814,296,2025-01-03,Returned,Wallet,99.79,0
+815,86,2024-01-05,Refunded,Net Banking,75.7,15
+816,81,2025-12-29,Refunded,Net Banking,140.03,0
+817,282,2024-10-26,Cancelled,Net Banking,114.63,5
+818,423,2024-10-24,Refunded,Debit Card,84.47,0
+819,193,2026-01-31,Cancelled,UPI,144.25,5
+820,492,2025-03-24,Completed,Wallet,5.2,0
+821,306,2023-02-03,Refunded,Debit Card,149.01,0
+822,4,2024-09-07,Pending,Debit Card,128.36,0
+823,396,2024-07-19,Refunded,Cash on Delivery,83.45,10
+824,80,2023-07-13,Completed,Net Banking,53.35,0
+825,136,2025-01-21,Refunded,Debit Card,34.95,20
+826,154,2023-07-08,Refunded,Net Banking,85.36,0
+827,376,2023-06-08,Cancelled,Net Banking,25.94,20
+828,461,2026-03-26,Completed,Cash on Delivery,96.34,0
+829,375,2026-03-26,Returned,Credit Card,117.02,20
+830,172,2024/12/13,Returned,Net Banking,139.54,0
+831,446,2024-04-09,Refunded,Credit Card,95.08,15
+832,196,2023-04-21,Cancelled,Cash on Delivery,6.18,10
+833,290,2023-11-03,Cancelled,Cash on Delivery,104.67,0
+834,26,2025-03-15,shiped,Cash on Delivery,86.29,0
+835,114,2025-06-03,Cancelled,Net Banking,22.2,0
+836,43,2025-09-01,Refunded,Wallet,7.4,5
+837,135,2023-06-24,Returned,Cash on Delivery,65.17,15
+838,67,2023-10-04,Returned,Cash on Delivery,29.72,5
+839,334,2026-03-16,Pending,Cash on Delivery,92.4,15
+840,269,2024-05-19,Pending,Credit Card,39.94,5
+841,166,2026-03-25,Completed,Credit Card,100.76,5
+842,188,2024-12-14,Pending,UPI,51.68,15
+843,13,16-Sep-2024,Pending,UPI,92.43,20
+844,227,2023-10-26,Returned,Credit Card,138.63,0
+845,103,2025-02-04,Pending,Wallet,127.91,0
+846,379,2023-04-22,Pending,Cash on Delivery,139.01,20
+847,427,2024-08-12,Completed,UPI,104.07,0
+848,157,2025-07-10,Returned,Credit Card,49.78,15
+849,276,2024-03-09,Pending,Cash on Delivery,78.49,0
+850,281,2025-09-16,Refunded,Wallet,148.85,15
+851,358,2023-02-07,Returned,Cash on Delivery,135.91,10
+852,23,2024-06-07,Pending,Credit Card,42.6,20
+853,357,2026-06-19,Cancelled,Credit Card,69.74,0
+854,35,2025-03-06,Cancelled,Wallet,127.81,15
+855,185,2023-08-09,Completed,UPI,130.11,15
+856,198,2024-04-18,Returned,Cash on Delivery,146.49,0
+857,463,2024-10-08,Returned,Cash on Delivery,79.73,0
+858,102,2025-10-22,Returned,,138.95,0
+859,21,2024-05-21,Refunded,UPI,50.04,5
+860,382,2023-11-18,Completed,UPI,102.65,0
+861,321,2024-09-11,Pending,Cash on Delivery,41.38,0
+862,321,2024-06-11,Returned,Credit Card,141.62,0
+863,116,2023-11-07,Cancelled,Net Banking,98.54,0
+864,374,2025-02-21,Refunded,Wallet,91.87,15
+865,352,2024-04-10,Returned,Debit Card,85.93,5
+866,497,2024-10-01,Refunded,UPI,67.38,0
+867,106,2023-10-11,Refunded,Cash on Delivery,102.61,0
+868,442,2023-10-10,Cancelled,Wallet,105.77,10
+869,466,2023-10-04,Returned,Debit Card,98.43,10
+870,470,2023-11-20,Cancelled,Credit Card,83.6,15
+871,61,2024-01-13,Cancelled,Debit Card,109.06,20
+872,164,2025-04-27,Returned,UPI,66.45,20
+873,458,2024-07-14,Pending,Debit Card,16.02,0
+874,14,2026-06-07,Refunded,UPI,90.84,10
+875,119,2026-05-06,Pending,Debit Card,103.11,0
+876,41,2025-09-03,Pending,Cash on Delivery,126.92,5
+877,365,2025-02-04,Pending,Net Banking,73.72,0
+878,84,2024-01-31,Pending,Credit Card,61.29,0
+879,474,2024-07-06,Returned,Debit Card,111.35,0
+880,388,2024-02-23,Completed,Debit Card,139.07,5
+881,444,2026-06-17,Returned,Wallet,48.73,5
+882,455,2024-05-20,Returned,Net Banking,116.43,10
+883,377,2025-02-18,Cancelled,Net Banking,91.73,15
+884,293,2026-05-01,Refunded,Cash on Delivery,96.21,15
+885,403,2023-03-20,Refunded,Credit Card,67.74,20
+886,450,2023-03-28,Pending,Cash on Delivery,80.68,15
+887,21,2026-02-16,Returned,Cash on Delivery,114.77,0
+888,98,2024-08-19,Returned,Net Banking,132.66,20
+889,424,2024-08-08,Returned,Debit Card,63.37,10
+890,471,2023-04-22,Refunded,Debit Card,69.54,15
+891,232,2023-07-05,Refunded,Credit Card,26.97,10
+892,481,2026-01-24,Pending,Net Banking,62.03,5
+893,13,2024-01-02,Returned,Cash on Delivery,134.49,0
+894,452,2025-07-20,Completed,UPI,48.61,15
+895,465,2023-12-02,Completed,Credit Card,17.12,5
+896,325,2025-01-13,Completed,Cash on Delivery,106.09,15
+897,406,2025-11-13,Refunded,Debit Card,56.8,5
+898,23,2023-12-16,Cancelled,Cash on Delivery,130.7,20
+899,77,2023-11-29,Pending,Debit Card,115.37,0
+900,215,2024-09-22,Cancelled,Wallet,115.29,5
+901,148,2024-01-06,Completed,Debit Card,144.07,0
+902,319,2024-06-02,Completed,Net Banking,74.64,5
+903,279,2023-01-12,Refunded,Net Banking,35.68,10
+904,338,2025-09-01,Returned,Net Banking,66.28,10
+905,308,2023-01-14,Pending,Cash on Delivery,41.72,15
+906,286,2024-03-01,Completed,Debit Card,22.24,15
+907,179,2023-03-17,Pending,Credit Card,100.05,20
+908,309,2024-09-03,CANCELLED,Credit Card,7.35,5
+909,92,2023-11-27,Cancelled,Cash on Delivery,99.14,15
+910,305,2026-03-18,Refunded,Debit Card,144.94,15
+911,297,2025-01-07,Completed,Credit Card,115.28,0
+912,189,2025-02-15,Completed,Net Banking,126.5,0
+913,150,2025-08-22,Pending,Credit Card,104.19,0
+914,169,2025-12-15,Returned,Cash on Delivery,31.48,0
+915,314,2023-04-30,Completed,Cash on Delivery,109.46,15
+916,271,06-29-2023,Returned,Wallet,103.3,20
+917,362,2024-08-11,Returned,Cash on Delivery,127.17,0
+918,270,2026-03-23,Refunded,UPI,139.07,10
+919,289,2025-10-13,Refunded,Wallet,94.78,5
+920,414,2024-01-04,Refunded,Debit Card,106.29,0
+921,1,2023-08-31,Completed,Net Banking,93.82,0
+922,378,2024-02-29,Refunded,Net Banking,62.11,0
+923,180,2026-02-21,Pending,Credit Card,96.09,15
+924,145,2024-06-05,Completed,UPI,45.04,10
+925,166,2023-01-13,Completed,Wallet,49.99,5
+926,371,2026-03-11,Refunded,Credit Card,124.81,0
+927,170,2024-11-23,Returned,Net Banking,119.59,15
+928,70,2025-09-13,Pending,Wallet,69.09,20
+929,275,2024-11-17,Returned,Net Banking,139.17,0
+930,428,2025-12-03,Cancelled,Cash on Delivery,108.74,0
+931,285,2026-01-02,Completed,Debit Card,86.61,0
+932,410,2024-12-25,Completed,Debit Card,42.07,0
+933,174,2025-02-07,Refunded,Debit Card,85.65,5
+934,96,2026-05-03,Completed,UPI,105.79,0
+935,364,2023-03-06,Cancelled,Net Banking,13.02,0
+936,191,2025-07-14,Cancelled,Debit Card,78.77,0
+937,58,2025-02-05,Completed,Debit Card,137.0,5
+938,53027,2023-02-21,Returned,Cash on Delivery,23.11,0
+939,473,2025-09-17,Refunded,UPI,116.33,0
+940,394,2023-07-21,Refunded,Wallet,148.91,0
+941,371,2023-03-16,Returned,Net Banking,107.05,10
+942,60,2023-01-09,Cancelled,Credit Card,103.06,10
+943,447,2023-06-28,Cancelled,Net Banking,133.38,0
+944,267,2024-10-01,Completed,Cash on Delivery,113.77,15
+945,457,2024-03-05,Cancelled,Debit Card,28.88,0
+946,273,2024-10-15,Returned,Wallet,17.65,0
+947,81,2024-07-14,Completed,Credit Card,143.74,10
+948,264,2023-07-29,Pending,Cash on Delivery,52.55,0
+949,139,2023-10-17,Cancelled,Cash on Delivery,36.72,0
+950,160,2026-06-09,Cancelled,Cash on Delivery,66.55,0
+951,15,2025-08-22,Completed,Credit Card,57.54,0
+952,219,2025-03-13,Pending,Wallet,89.42,10
+953,323,2025-07-02,Refunded,UPI,46.87,20
+954,102,2025-12-28,Completed,Net Banking,85.17,0
+955,417,2025-08-17,Completed,Net Banking,46.56,15
+956,364,2025-08-11,Returned,Debit Card,142.12,0
+957,441,2026-06-17,Cancelled,UPI,58.81,15
+958,470,2024-11-07,Cancelled,Net Banking,73.13,0
+959,244,2023-08-20,Cancelled,Net Banking,69.19,0
+960,145,2024-12-14,Refunded,Cash on Delivery,19.11,0
+961,208,2023-08-08,Cancelled,Cash on Delivery,97.42,20
+962,155,2025-12-27,Returned,Net Banking,88.58,0
+963,318,2024-05-14,Refunded,Debit Card,146.08,5
+964,34,2024-11-28,Pending,Wallet,88.65,20
+965,502,2025-06-10,Refunded,UPI,81.68,0
+966,89,2023-06-09,Refunded,Net Banking,17.15,10
+967,238,2024-10-28,Refunded,Credit Card,123.3,0
+968,158,2025-04-11,Completed,Cash on Delivery,16.31,20
+969,306,2025-02-15,Cancelled,Net Banking,96.75,0
+970,47,21-Mar-2024,Pending,Cash on Delivery,135.49,15
+971,415,2023-01-01,Pending,Wallet,22.38,10
+972,150,2025-03-09,Refunded,Cash on Delivery,67.07,0
+973,349,2024-10-10,Cancelled,Cash on Delivery,119.15,15
+974,156,2025-06-09,Cancelled,Credit Card,87.41,10
+975,262,2025-04-07,Pending,UPI,9.36,10
+976,496,2023-04-19,Completed,Wallet,84.0,0
+977,57,2024-07-31,Completed,Debit Card,64.76,10
+978,202,2024-10-13,Returned,Net Banking,57.23,10
+979,109,2023-12-22,Returned,Debit Card,28.23,5
+980,432,2025-01-07,Returned,Debit Card,43.27,20
+981,344,2023-09-15,Pending,Credit Card,10.76,0
+982,74,2025-09-23,Returned,Debit Card,12.7,15
+983,413,2025-05-01,Returned,Wallet,90.66,5
+984,320,2024-01-04,Returned,Cash on Delivery,63.62,20
+985,231,2025-02-26,Cancelled,Debit Card,27.87,10
+986,4,2026-03-29,Returned,Wallet,35.51,10
+987,138,2025-04-21,Refunded,Cash on Delivery,55.05,0
+988,291,2025-09-16,Cancelled,Credit Card,87.04,15
+989,41,2023-10-18,Refunded,UPI,69.74,0
+990,268,2026-06-03,Completed,Debit Card,70.87,15
+991,340,2023-06-09,Refunded,Cash on Delivery,46.87,0
+992,463,2024-12-04,Refunded,Credit Card,70.33,10
+993,464,2025-08-18,Refunded,Wallet,49.73,0
+994,492,2024-08-26,Cancelled,Debit Card,5.3,10
+995,384,2024-09-14,compelte,UPI,9.21,5
+996,297,2023-12-13,Refunded,Credit Card,98.45,0
+997,415,2023-02-25,Cancelled,Net Banking,12.38,150
+998,40,2024-07-23,Cancelled,Debit Card,92.37,0
+999,440,2024-06-10,Completed,Wallet,16.73,0
+1000,466,2026-04-26,Pending,Wallet,67.0,20
+1001,90,2024-06-19,Pending,Net Banking,27.12,10
+1002,442,2023-03-09,Completd,Credit Card,145.1,10
+1003,479,2023-11-12,Returned,Net Banking,115.56,0
+1004,339,2025-06-20,Pending,Debit Card,86.66,20
+1005,177,2023-04-22,Cancelled,Credit Card,7.88,5
+1006,205,2025-09-02,Cancelled,Net Banking,111.92,20
+1007,473,2025-12-26,Pending,Net Banking,102.53,5
+1008,243,2024-06-21,Pending,Cash on Delivery,130.54,0
+1009,148,2025-07-08,Returned,Wallet,47.35,10
+1010,350,2023-03-26,Completed,Cash on Delivery,95.61,20
+1011,222,2026-06-04,Cancelled,UPI,-40.55,20
+1012,51,2024-06-06,Refunded,Net Banking,69.17,15
+1013,384,2024-05-10,Refunded,Debit Card,77.99,15
+1014,354,2024-01-04,Cancelled,Cash on Delivery,1.59,0
+1015,426,2023-05-20,Completed,Net Banking,14.65,0
+1016,351,2025-07-02,Cancelled,Debit Card,108.79,0
+1017,99,2023-03-11,Completed,Cash on Delivery,13.79,10
+1018,337,2024-03-20,Refunded,Wallet,18.27,0
+1019,45,2026-05-23,Pending,Net Banking,98.46,15
+1020,290,2024-01-14,Completed,Wallet,27.64,0
+1021,240,2023-06-05,Returned,UPI,115.4,15
+1022,463,2024-10-24,Cancelled,Debit Card,117.11,0
+1023,398,2023-05-08,Returned,Net Banking,49.9,0
+1024,133,2024-06-26,Pending,Net Banking,10.41,0
+1025,313,2025-03-15,Pending,Wallet,73.81,0
+1026,277,2025-06-02,Pending,Cash on Delivery,-96.5,5
+1027,367,2024-06-14,Completed,Credit Card,10.94,10
+1028,373,2024-05-28,Returned,Credit Card,134.48,0
+1029,335,2023-01-02,Completed,Wallet,58.57,0
+1030,359,2024-11-06,Returned,Cash on Delivery,0.56,15
+1031,482,2025-10-01,Returned,Net Banking,60.59,15
+1032,400,2023-05-24,Refunded,Debit Card,0.5,15
+1033,419,2025-09-14,Completed,Cash on Delivery,80.3,150
+1034,171,2024-09-12,Returned,Credit Card,94.84,15
+1035,47,2025-01-18,Refunded,UPI,12.07,5
+1036,390,2024-08-16,Pending,Debit Card,83.17,5
+1037,339,2024-01-27,Cancelled,Wallet,58.52,0
+1038,323,2025-01-05,Returned,Credit Card,132.78,5
+1039,377,2024-01-24,Pending,Credit Card,28.96,15
+1040,304,2024-05-03,Returned,Net Banking,9.45,10
+1041,330,2024-09-22,Returned,Cash on Delivery,144.74,20
+1042,231,2023-02-03,Completed,UPI,8.41,20
+1043,370,2023-03-29,Returned,Credit Card,31.75,15
+1044,342,2025-12-07,Returned,Wallet,130.53,10
+1045,77,2026-04-01,Pending,Credit Card,5.53,0
+1046,251,2023-02-09,Completd,Cash on Delivery,6.87,15
+1047,333,2023-09-25,Completed,Debit Card,94.9,0
+1048,421,2023-07-19,Returned,Cash on Delivery,25.6,10
+1049,33,2023-08-06,Completed,Net Banking,89.25,10
+1050,113,2023-05-10,Pending,Net Banking,50.6,20
+1051,503,2025-04-03,Cancelled,Credit Card,146.38,10
+1052,280,2023-10-09,Cancelled,Debit Card,114.63,10
+1053,89,2024-11-18,Completed,Credit Card,41.08,20
+1054,213,2023-12-11,Cancelled,Cash on Delivery,24.75,0
+1055,474,2026-04-06,Completed,Debit Card,15.0,20
+1056,324,2026-06-08,Returned,Debit Card,2.34,5
+1057,42,2023-01-14,Completed,Debit Card,138.92,999
+1058,334,2026-04-30,Cancelled,Net Banking,104.03,20
+1059,396,2025-09-01,Pending,Debit Card,21.46,0
+1060,268,2025-07-11,Returned,Debit Card,140.71,10
+1061,355,2023-03-19,Refunded,Debit Card,107.58,10
+1062,487,2023-06-30,Cancelled,UPI,62.82,150
+1063,121,2024-01-29,Completed,Cash on Delivery,146.52,10
+1064,186,2026-01-10,Refunded,Debit Card,69.63,15
+1065,338,2024-03-02,Cancelled,Credit Card,29.06,20
+1066,77,2025-08-29,Returned,Debit Card,23.96,0
+1067,28,2025-01-15,Cancelled,Debit Card,65.2,0
+1068,316,2025-07-17,Completed,Credit Card,111.06,10
+1069,91,2023-11-20,Completed,Net Banking,77.24,0
+1070,459,2024-04-26,Returned,Cash on Delivery,86.96,5
+1071,102,2024-10-29,Pending,Credit Card,48.92,0
+1072,122,2025-04-24,Pending,Net Banking,-133.7,0
+1073,242,2026-04-13,Returned,Credit Card,133.57,0
+1074,111,2026-06-02,Returned,Debit Card,58.1,999
+1075,235,02-Feb-2024,Cancelled,UPI,30.33,0
+1076,17,2026-03-10,Completed,UPI,20.48,20
+1077,239,2025-07-28,Returned,Debit Card,114.05,0
+1078,454,2024-08-27,Refunded,Debit Card,118.43,15
+1079,488,2026-06-06,Pending,Cash on Delivery,145.52,20
+1080,118,2023-06-27,Returned,Cash on Delivery,73.38,0
+1081,303,2025-08-27,Returned,UPI,2.18,5
+1082,377,2024-05-20,Pending,UPI,65.14,0
+1083,457,2026-04-26,Pending,Cash on Delivery,134.74,5
+1084,502,2023-04-01,Completed,Net Banking,110.02,10
+1085,18,2025-05-21,Refunded,Net Banking,71.89,20
+1086,357,2023-07-20,Returned,Net Banking,36.08,10
+1087,386,2023-01-26,Returned,Debit Card,19.91,0
+1088,123,2023-07-05,Completed,Net Banking,100.36,0
+1089,361,2025-07-29,Refunded,Wallet,87.55,5
+1090,238,2023-10-11,Returned,Debit Card,118.48,0
+1091,71100,2025-08-08,Completed,Wallet,10.6,15
+1092,171,2025-12-23,Completed,UPI,63.89,0
+1093,358,2026-06-08,Refunded,Cash on Delivery,119.17,20
+1094,351,2023-06-15,Refunded,UPI,110.36,0
+1095,264,2025-01-15,Completed,Credit Card,57.44,5
+1096,317,2023-03-25,Cancelled,UPI,26.29,10
+1097,361,2023-05-18,Refunded,Wallet,116.04,0
+1098,503,2024-11-16,Pending,Cash on Delivery,17.03,5
+1099,378,2026-04-03,Pending,Wallet,114.13,0
+1100,181,2024-07-01,Refunded,Wallet,63.44,0
+1101,33,2025-02-02,Cancelled,Net Banking,72.93,10
+1102,425,2023-09-09,Returned,Wallet,79.79,20
+1103,273,2024-08-21,Returned,Cash on Delivery,55.22,15
+1104,485,2023-05-15,Pending,Net Banking,13.1,5
+1105,460,2024-01-02,Cancelled,Credit Card,16.4,0
+1106,58,2023-10-31,Returned,Debit Card,131.25,10
+1107,488,2023-02-16,Cancelled,Net Banking,145.44,10
+1108,478,2023-09-28,Returned,UPI,63.02,15
+1109,331,2023-02-13,Cancelled,Debit Card,9.44,20
+1110,411,2024-04-20,Refunded,Wallet,50.38,10
+1111,176,2024-10-30,Returned,Cash on Delivery,99.88,10
+1112,432,2026-01-28,Returned,Net Banking,45.61,0
+1113,460,2024-09-19,Pending,UPI,34.02,0
+1114,498,2024-08-13,Completed,Debit Card,52.97,5
+1115,490,2023-12-07,Refunded,Debit Card,106.77,0
+1116,94,2023-12-26,Pending,Debit Card,35.69,0
+1117,163,2026-03-22,Pending,Net Banking,39.06,0
+1118,106,2026-02-25,Completed,Wallet,47.54,0
+1119,76,2025-02-02,Returned,Cash on Delivery,146.32,10
+1120,105478,2023-09-06,Completed,Net Banking,139.66,20
+1121,75,2025-07-27,Cancelled,Debit Card,0.64,15
+1122,280,2025-11-05,Cancelled,Wallet,105.82,5
+1123,459,2024-08-16,Refunded,Wallet,22.06,10
+1124,374,2025/06/24,Cancelled,Wallet,16.85,5
+1125,461,2023-03-24,Pending,Wallet,82.64,0
+1126,13,2025-04-02,Refunded,Debit Card,66.9,0
+1127,168,2023-04-23,Refunded,Wallet,29.27,10
+1128,114,2024-07-23,Pending,Credit Card,12.54,20
+1129,229,2023-06-28,Refunded,Net Banking,29.17,0
+1130,309,2026-05-24,Refunded,Credit Card,136.27,0
+1131,204,2023-10-30,Returned,UPI,57.92,0
+1132,146,2024-12-07,Cancelled,UPI,146.63,20
+1133,288,2023-06-29,Pending,Wallet,133.17,15
+1134,213,2025-06-25,Cancelled,Debit Card,120.85,5
+1135,374,2025-04-28,Pending,Cash on Delivery,89.69,0
+1136,107,2024-09-13,Returned,Cash on Delivery,148.0,0
+1137,478,2026-04-24,Returned,Credit Card,0.99,15
+1138,469,2024-07-13,Returned,Debit Card,83.37,15
+1139,291,2023-10-08,Pending,Debit Card,124.84,0
+1140,284,2025-10-01,Completed,UPI,125.19,0
+1141,253,2026-02-19,Returned,Debit Card,4.03,0
+1142,79,2024-06-21,Cancelled,Wallet,125.14,5
+1143,64,2024-08-12,Returned,Debit Card,73.78,15
+1144,331,2024-05-16,Completed,Credit Card,114.71,5
+1145,497,2023-05-17,Refunded,Wallet,54.26,5
+1146,290,2025-06-12,Cancelled,Wallet,102.89,15
+1147,419,2023-09-02,Cancelled,Cash on Delivery,109.94,0
+1148,433,2024-06-15,Pending,Cash on Delivery,8.78,0
+1149,237,2023-10-05,Cancelled,,7.93,0
+1150,215,2024-12-30,Completed,UPI,43.75,15
+1151,480,2023-06-07,Refunded,Debit Card,114.97,0
+1152,392,2023-07-13,Refunded,Debit Card,81.56,20
+1153,162,2024-09-08,Cancelled,Wallet,104.7,0
+1154,50,2025-12-30,Refunded,UPI,123.5,0
+1155,71,2025-11-27,Cancelled,UPI,116.82,5
+1156,175,2023-11-30,Completed,Debit Card,23.18,0
+1157,426,2024-01-21,Refunded,Cash on Delivery,103.45,10
+1158,434,2025-12-25,Refunded,Wallet,113.45,0
+1159,214,2025-08-01,Completed,Credit Card,122.83,0
+1160,246,2024-12-14,Cancelled,Wallet,54.39,20
+1161,227,2026-05-08,Refunded,UPI,25.83,0
+1162,110592,2023-08-31,Pending,Debit Card,128.52,0
+1163,353,2024-04-09,Cancelled,Debit Card,31.48,0
+1164,218,2023-08-17,Completed,Credit Card,116.2,999
+1165,221,2023-03-29,Pending,Credit Card,4.92,15
+1166,263,2026-04-29,Completed,Net Banking,17.84,0
+1167,23,2023-05-16,Cancelled,Wallet,1.54,0
+1168,401,2023-09-11,Refunded,Debit Card,88.14,0
+1169,95,2024-12-20,Completed,Credit Card,21.83,15
+1170,483,2024-07-22,Refunded,UPI,52.83,20
+1171,257,2026-06-09,Pending,Cash on Delivery,85.54,0
+1172,420,2026-03-30,Completed,Cash on Delivery,32.55,0
+1173,494,2024-07-31,Pending,Cash on Delivery,0.65,15
+1174,51,2024-03-14,Refunded,Wallet,71.21,15
+1175,302,2024-01-15,Returned,Wallet,143.66,0
+1176,428,2024-12-27,Returned,Net Banking,32.14,0
+1177,209,2023-08-20,Cancelled,Credit Card,69.89,10
+1178,70,2025-10-12,Cancelled,Wallet,43.24,15
+1179,21,2023-06-18,Cancelled,Net Banking,17.36,0
+1180,234,2026-05-14,Cancelled,Wallet,146.43,5
+1181,116,2026-02-08,Returned,UPI,147.74,5
+1182,97,2023-05-23,Returned,Wallet,55.12,0
+1183,346,2025-10-03,Completed,Net Banking,65.71,15
+1184,347,2023-06-24,Completed,Debit Card,59.22,15
+1185,303,2023-07-28,Pending,Credit Card,54.56,0
+1186,174,2024-02-15,Refunded,Net Banking,18.41,20
+1187,218,2025/10/19,Cancelled,Wallet,114.9,10
+1188,140,2025-03-30,Cancelled,Net Banking,100.0,5
+1189,249,2025-11-13,Cancelled,Debit Card,115.2,0
+1190,63,2024-05-28,Returned,Net Banking,34.62,0
+1191,16,2023-07-23,Completed,Credit Card,74.72,0
+1192,498,2024-01-02,Returned,Cash on Delivery,101.88,0
+1193,156,2026-06-27,Refunded,Credit Card,114.03,15
+1194,385,2025-11-30,Returned,Net Banking,30.29,15
+1195,255,2025-10-01,Refunded,UPI,81.37,20
+1196,441,2026-01-12,Refunded,Credit Card,142.89,0
+1197,221,2023-09-01,Returned,Net Banking,47.18,5
+1198,227,2025-07-30,Completed,Credit Card,26.53,15
+1199,441,2024-09-12,Pending,Net Banking,64.6,0
+1200,367,2025-03-07,Returned,Credit Card,85.33,5
+1201,338,2026-02-08,Refunded,Cash on Delivery,70.47,10
+1202,438,2023-11-17,Refunded,Credit Card,58.71,5
+1203,303,2025-02-12,Refunded,Wallet,52.91,0
+1204,165,2023-05-06,Completed,Cash on Delivery,6.77,20
+1205,188,2024-12-15,Refunded,,114.78,15
+1206,175,2025-02-18,Completed,Net Banking,51.77,0
+1207,211,2024-12-20,Completed,Wallet,36.63,0
+1208,332,2024-10-01,Refunded,Credit Card,136.56,0
+1209,445,2024-09-16,Completed,UPI,25.47,10
+1210,167,2023-03-18,Returned,Wallet,129.51,10
+1211,264,2025-05-12,Cancelled,Credit Card,104.39,10
+1212,12,2024-10-10,Returned,Cash on Delivery,58.55,10
+1213,51,2025-09-27,Completed,Wallet,101.27,0
+1214,255,2025-10-26,Cancelled,Debit Card,92.22,0
+1215,497,2025-06-11,Pending,Net Banking,95.32,20
+1216,39,2026-01-02,Pending,UPI,39.77,0
+1217,294,2025-04-03,Pending,Cash on Delivery,111.43,999
+1218,368,2026-03-30,Completed,Cash on Delivery,50.53,0
+1219,291,2025-12-23,Returned,Net Banking,31.46,20
+1220,40,2024-09-10,Refunded,UPI,64.94,10
+1221,161,2024-02-14,Returned,Net Banking,37.69,-10
+1222,233,2026-01-26,pending,Credit Card,94.18,10
+1223,442,2024-01-18,Refunded,Net Banking,31.94,20
+1224,381,2025-08-15,Cancelled,Wallet,79.91,10
+1225,437,2025-06-07,Refunded,Wallet,94.01,10
+1226,103,2025-01-16,Returned,Debit Card,36.06,15
+1227,351,2024-09-06,Returned,Net Banking,47.8,20
+1228,467,2023-05-12,Pending,Net Banking,40.04,0
+1229,331,2023-11-25,Cancelled,Wallet,90.18,5
+1230,123,2023-08-21,Pending,Debit Card,4.16,20
+1231,424,2024-09-27,Returned,Net Banking,83.97,5
+1232,217,2023-03-17,Pending,Debit Card,40.91,0
+1233,133,2024-07-22,Refunded,Debit Card,96.64,0
+1234,494,2025-09-22,Completed,Credit Card,128.94,0
+1235,161,2026-05-17,Cancelled,Credit Card,135.09,5
+1236,460,2025-01-14,Completed,Net Banking,141.47,15
+1237,432,2023-10-15,Pending,Credit Card,85.65,10
+1238,478,2023-09-05,Refunded,Wallet,124.35,20
+1239,477,2025-12-11,Cancelled,Net Banking,132.68,0
+1240,308,2023-09-08,Cancelled,UPI,124.85,15
+1241,200,2024-04-28,Returned,Debit Card,21.64,0
+1242,110,2024-07-16,Returned,Net Banking,38.15,10
+1243,29,2025-10-01,Refunded,UPI,104.94,0
+1244,163,2026-01-22,Returned,Net Banking,102.41,0
+1245,451,2023-10-24,Cancelled,Net Banking,107.35,20
+1246,158,2023-02-13,Refunded,Credit Card,126.22,15
+1247,410,2023-04-22,Pending,UPI,82.91,0
+1248,328,2025-01-13,Completed,Cash on Delivery,130.04,20
+1249,227,2025-03-06,Completed,Net Banking,139.13,0
+1250,155,2023-07-04,Pending,UPI,31.56,0
+1251,469,2025-06-17,Cancelled,Wallet,60.94,0
+1252,141,2023-06-14,Returned,Net Banking,110.54,20
+1253,171,2025-05-15,Completed,Debit Card,104.77,10
+1254,34,2024-12-21,Returned,Cash on Delivery,109.38,10
+1255,378,2024-10-31,Returned,Wallet,4.1,0
+1256,329,2024-01-12,Returned,Wallet,20.41,5
+1257,103,2024-09-17,Cancelled,Cash on Delivery,12.33,0
+1258,128,2025-11-23,Pending,Cash on Delivery,102.86,20
+1259,481,2024-10-16,Returned,Net Banking,131.03,0
+1260,134,2023-12-22,Refunded,UPI,119.93,0
+1261,44,2025-04-28,Cancelled,Debit Card,59.02,5
+1262,484,2026-03-14,Pending,Credit Card,142.22,10
+1263,332,2026-06-07,Pending,Credit Card,146.12,0
+1264,135,2023-12-12,Completed,Net Banking,92.7,10
+1265,134,2023-11-02,completed,UPI,25.52,10
+1266,61,2023-01-29,Refunded,Net Banking,116.0,5
+1267,424,2025-10-09,Completed,Debit Card,107.03,0
+1268,485,2024-06-29,Cancelled,Wallet,74.13,0
+1269,221,2024-02-28,Refunded,Debit Card,149.28,0
+1270,373,2024-01-23,Returned,Debit Card,61.28,0
+1271,15,2024-08-17,Cancelled,Debit Card,92.65,0
+1272,190,2026-04-08,Returned,Credit Card,1.55,0
+1273,447,2024-10-24,Returned,Wallet,31.83,5
+1274,363,2025-05-16,Refunded,UPI,10.96,10
+1275,31,2023-04-17,Cancelled,Debit Card,70.64,0
+1276,311,2026-05-10,Completed,Credit Card,38.05,10
+1277,196,2024-09-11,Returned,Wallet,55.64,10
+1278,22,2026-04-03,Pending,UPI,25.48,5
+1279,477,2024-11-25,Returned,Debit Card,13.45,15
+1280,272,2025-06-05,Pending,UPI,17.53,0
+1281,502,2023-09-19,Returned,UPI,112.17,5
+1282,145,2024-06-23,Refunded,UPI,77.55,5
+1283,458,2023-12-04,Cancelled,Wallet,149.18,20
+1284,487,2023-11-06,Refunded,Wallet,95.5,5
+1285,28,2024-01-22,Pending,Credit Card,34.48,0
+1286,241,2024-06-16,Pending,Wallet,70.07,0
+1287,459,2025-10-10,Completed,Net Banking,53.48,15
+1288,288,2025-09-20,Returned,Net Banking,16.87,15
+1289,444,2023-10-31,Completed,UPI,14.04,20
+1290,146,2024-01-05,Pending,Wallet,76.31,0
+1291,289,2026-04-14,Pending,Cash on Delivery,149.7,0
+1292,270,2026-03-14,Pending,Net Banking,138.06,0
+1293,394,2025-10-17,Completed,UPI,3.89,15
+1294,503,2023-09-07,Returned,,88.55,0
+1295,429,2024-10-24,Pending,Credit Card,12.16,20
+1296,363,2025-09-09,Returned,,143.28,10
+1297,337,2023-01-12,Cancelled,Credit Card,98.43,5
+1298,167,2026-03-11,Pending,Debit Card,129.49,20
+1299,330,2024-08-02,Cancelled,Credit Card,111.57,10
+1300,488,2026-05-18,Returned,Credit Card,59.83,0
+1301,123,2025-03-27,Completed,Credit Card,127.85,0
+1302,199,2025-04-04,Cancelled,Wallet,112.88,15
+1303,79,2023-09-04,Cancelled,Net Banking,120.17,15
+1304,413,2024-09-27,Refunded,Debit Card,53.86,0
+1305,427,2025-01-22,Refunded,Debit Card,73.44,5
+1306,244,2024-07-03,Refunded,Cash on Delivery,63.46,20
+1307,217,2025-01-24,Refunded,Debit Card,65.12,5
+1308,48,2023-03-24,Refunded,UPI,145.99,15
+1309,115,2023-11-14,Returned,Cash on Delivery,94.43,10
+1310,43,2024-08-18,Returned,Net Banking,11.88,20
+1311,245,2024-09-07,Pending,Debit Card,102.65,0
+1312,431,2024-05-24,Refunded,Net Banking,44.32,0
+1313,283,2023-06-06,Completed,Cash on Delivery,16.14,5
+1314,212,2023-07-13,Returned,Wallet,108.05,20
+1315,130,2024-12-28,Cancelled,Cash on Delivery,12.27,10
+1316,9,2023-08-22,Returned,Debit Card,117.93,20
+1317,202,2023-04-03,Completed,Net Banking,131.51,0
+1318,161,2026-04-17,Returned,Wallet,67.49,20
+1319,136,2024-11-30,Pending,Debit Card,27.76,15
+1320,503,2026-05-22,Cancelled,Wallet,15.95,10
+1321,10,2023-01-12,Returned,Credit Card,2.0,15
+1322,245,2025-07-31,Returned,Wallet,-144.87,10
+1323,372,2025-09-23,Cancelled,Cash on Delivery,121.97,-10
+1324,93128,2025-03-19,Cancelled,Credit Card,18.76,0
+1325,98,2023-08-18,Completed,Wallet,145.58,20
+1326,14,2024-03-04,Returned,Wallet,21.77,0
+1327,224,2026-01-08,Pending,Credit Card,45.14,5
+1328,76,2025-08-28,Returned,Credit Card,17.47,0
+1329,379,2025-06-30,Returned,Net Banking,2.94,5
+1330,300,2024-05-11,Pending,UPI,85.41,20
+1331,201,2023-04-15,Cancelled,Credit Card,15.4,20
+1332,366,2025-06-03,Returned,Net Banking,110.56,10
+1333,375,2026-02-09,Cancelled,Credit Card,73.12,5
+1334,263,2026-04-25,Refunded,Wallet,135.76,20
+1335,250,2024-04-19,Completed,Cash on Delivery,-2.85,10
+1336,162,2026-02-07,Completed,UPI,133.93,5
+1337,456,2025-08-27,Completed,Net Banking,93.4,15
+1338,178,2025-07-07,Returned,Credit Card,24.2,15
+1339,99,2025-08-19,Cancelled,Net Banking,34.82,0
+1340,301,2024-11-25,Refunded,Wallet,98.54,0
+1341,453,2024-08-23,Returned,Net Banking,124.96,15
+1342,335,2025-01-07,Returned,Debit Card,93.28,0
+1343,354,2023-06-26,Returned,Debit Card,25.99,0
+1344,311,2025-10-04,Completed,Net Banking,141.46,5
+1345,156,2024-04-25,Pending,Cash on Delivery,-7.06,0
+1346,184,2024-06-18,Cancelled,Wallet,23.79,20
+1347,441,2025-10-28,Completed,Credit Card,50.66,0
+1348,317,2024-04-09,Completed,Cash on Delivery,33.61,0
+1349,175,2024-12-28,Completed,Cash on Delivery,40.12,0
+1350,437,2025-11-21,Refunded,Wallet,15.62,0
+1351,475,2025-06-15,Returned,Credit Card,146.2,20
+1352,313,2026-06-02,Completed,Cash on Delivery,6.3,0
+1353,86,2023-08-30,Pending,UPI,23.55,0
+1354,363,2025-06-23,Refunded,Net Banking,109.88,0
+1355,79,2025-01-14,Cancelled,Debit Card,18.45,0
+1356,225,2025-05-01,Completed,Debit Card,125.22,5
+1357,175,2024-08-10,Refunded,Debit Card,12.79,0
+1358,367,2025-04-29,Cancelled,Wallet,99.75,0
+1359,386,2025-12-20,Returned,Debit Card,20.7,5
+1360,212,2025-04-18,Returned,Cash on Delivery,119.19,0
+1361,484,2023-03-02,Returned,Debit Card,115.52,15
+1362,413,2025-11-25,Completed,Credit Card,50.75,5
+1363,503,2023-12-03,Returned,,58.99,0
+1364,339,2023-11-06,Refunded,Credit Card,146.66,15
+1365,410,2025-11-30,Cancelled,Net Banking,60.3,15
+1366,359,2026-02-07,Cancelled,Wallet,111.4,0
+1367,37335,2024-07-26,Refunded,Cash on Delivery,138.07,15
+1368,207,2025-07-02,Pending,Cash on Delivery,93.65,10
+1369,334,2025-06-24,Cancelled,Wallet,60.68,0
+1370,452,2024-09-09,Completed,Credit Card,80.62,5
+1371,372,2023-09-16,Refunded,Cash on Delivery,42.59,0
+1372,262,2026-02-04,Cancelled,Cash on Delivery,51.11,15
+1373,82,2023-02-17,Completed,Cash on Delivery,88.88,0
+1374,427,2024-09-14,Returned,Cash on Delivery,16.57,0
+1375,431,2025-02-02,Cancelled,Wallet,76.12,0
+1376,25,2023-09-13,Returned,UPI,85.87,0
+1377,233,2024-11-25,Pending,Wallet,148.35,10
+1378,366,2025-12-28,Refunded,Debit Card,52.55,0
+1379,342,2026-03-19,Pending,Wallet,56.65,15
+1380,127,2023-08-04,Cancelled,Cash on Delivery,87.36,20
+1381,399,2025-01-09,Returned,Credit Card,21.98,5
+1382,425,2025-04-23,Completed,Credit Card,9.33,0
+1383,244,2024-03-15,Returned,Credit Card,55.39,10
+1384,207,2026-04-19,Refunded,Cash on Delivery,116.82,20
+1385,136,2026-04-11,Returned,Wallet,63.51,5
+1386,353,2025-09-29,Returned,Debit Card,21.65,0
+1387,249,2025-07-26,Pending,Wallet,76.98,10
+1388,61,2024-03-11,Returned,Net Banking,4.89,0
+1389,484,2026-02-18,Cancelled,Credit Card,90.24,5
+1390,57,2023-09-05,Cancelled,Cash on Delivery,43.44,10
+1391,79,2023-08-30,Cancelled,UPI,148.65,0
+1392,151,2025-09-22,Completed,Debit Card,21.32,10
+1393,216,2023-04-10,Cancelled,UPI,32.34,20
+1394,379,2025-09-28,Completed,Credit Card,82.13,0
+1395,446,2023-04-02,Returned,Net Banking,85.96,10
+1396,232,2024-11-22,Returned,Net Banking,125.17,20
+1397,311,2023-09-29,Pending,Cash on Delivery,95.47,20
+1398,231,2025-07-08,Pending,Wallet,48.78,20
+1399,320,2025-04-18,Returned,Debit Card,135.04,0
+1400,277,2023-04-04,Returned,Wallet,41.61,0
+1401,444,2023-12-06,Completed,Cash on Delivery,94.52,20
+1402,363,2024-09-24,Refunded,Wallet,18.57,10
+1403,44,2024-01-30,Refunded,Cash on Delivery,86.53,0
+1404,491,2026-03-13,Refunded,Debit Card,112.58,10
+1405,460,2023-02-08,Completed,Wallet,140.43,0
+1406,493,2023-02-08,Cancelled,Debit Card,36.79,15
+1407,430,2026-04-01,Returned,Credit Card,121.04,10
+1408,165,2025-04-02,Refunded,Credit Card,73.72,0
+1409,175,2025-06-14,Pending,Net Banking,3.61,10
+1410,163,2025-02-21,Cancelled,Credit Card,17.2,0
+1411,278,2023-12-11,Cancelled,Debit Card,27.4,20
+1412,46,2023-11-12,Cancelled,Net Banking,101.79,0
+1413,315,2024-10-28,Pending,Credit Card,107.0,0
+1414,200,2023-07-22,Cancelled,Debit Card,61.92,0
+1415,133,2025-02-08,Completed,Credit Card,30.38,20
+1416,306,2026-04-15,Pending,Net Banking,76.29,10
+1417,198,2023-08-24,Cancelled,Credit Card,47.75,10
+1418,209,2023-05-15,Returned,Credit Card,61.12,0
+1419,468,2023-02-08,Cancelled,Cash on Delivery,144.52,15
+1420,52,2024-05-19,Refunded,Wallet,117.78,0
+1421,291,2025-04-13,Returned,Credit Card,126.94,10
+1422,105,2023-10-19,Cancelled,Cash on Delivery,147.8,20
+1423,126,2026-01-05,Returned,Cash on Delivery,67.76,0
+1424,417,2025-08-09,Refunded,UPI,97.96,0
+1425,1,2023-05-04,Returned,UPI,89.68,20
+1426,349,2025-02-17,Cancelled,Wallet,31.91,20
+1427,262,2024-07-30,Completed,Debit Card,110.88,10
+1428,36,2024-09-07,completed,Net Banking,104.76,20
+1429,72,2026-02-13,Cancelled,Net Banking,31.63,10
+1430,491,2024-10-13,Cancelled,Wallet,39.2,20
+1431,363,2025-07-16,Cancelled,Debit Card,99.34,0
+1432,175,2024-03-07,Returned,Cash on Delivery,49.27,15
+1433,69,2023-01-05,Refunded,Net Banking,0.64,0
+1434,345,2023-12-22,Returned,Cash on Delivery,134.29,15
+1435,251,2025-03-15,Refunded,Credit Card,118.1,15
+1436,334,2023-06-08,Refunded,Credit Card,133.89,20
+1437,344,2025-06-30,Completed,UPI,145.81,5
+1438,424,2026-05-16,Cancelled,Net Banking,26.58,20
+1439,416,2023-01-18,Completed,Net Banking,55.57,0
+1440,228,2023-01-20,Pending,Wallet,2.97,0
+1441,349,2025-01-02,Pending,Credit Card,122.44,15
+1442,156,2024-03-28,Pending,Net Banking,145.09,0
+1443,144,2025-10-06,Refunded,Debit Card,1.07,20
+1444,327,2025-03-22,Completed,UPI,85.37,5
+1445,88,2026-02-04,Pending,Wallet,110.82,15
+1446,350,2026-05-19,Refunded,Debit Card,9.8,0
+1447,382,2023-05-14,Pending,UPI,140.03,20
+1448,117,2025-12-07,Cancelled,Debit Card,127.15,0
+1449,497,2025-12-27,Refunded,UPI,102.1,5
+1450,2,2025-05-24,Completed,UPI,64.88,5
+1451,141,2023-09-07,Refunded,Net Banking,74.34,10
+1452,389,2023-03-31,Pending,Credit Card,41.69,5
+1453,273,2025-07-08,Cancelled,Credit Card,58.78,0
+1454,42,2026-03-17,Completed,Wallet,33.84,15
+1455,217,2023-06-02,compelte,Debit Card,24.67,0
+1456,33,2023-07-18,Completed,Net Banking,64.79,0
+1457,304,2024-11-15,Cancelled,Debit Card,16.18,0
+1458,491,2024-11-28,Completed,UPI,77.95,0
+1459,484,2023-05-30,Refunded,Cash on Delivery,65.78,0
+1460,321,2025-07-03,Refunded,Credit Card,12.83,0
+1461,470,2023-03-10,Returned,UPI,133.51,15
+1462,34,2023-09-19,Completed,Net Banking,8.22,10
+1463,321,2025-06-03,Completed,Credit Card,101.63,10
+1464,27,2024-08-26,Returned,Net Banking,14.37,20
+1465,211,2024-04-22,Refunded,Wallet,93.6,5
+1466,197,2025-08-08,Returned,Cash on Delivery,92.88,0
+1467,334,2023-02-23,Returned,Cash on Delivery,49.23,0
+1468,56,2023-07-30,Completed,Cash on Delivery,106.99,10
+1469,405,2024-02-01,Refunded,Debit Card,95.6,0
+1470,182,2025-05-12,Returned,Wallet,93.13,0
+1471,125,2023/10/09,Completed,Credit Card,19.15,10
+1472,224,2025-11-16,Cancelled,UPI,87.55,10
+1473,398,2023-10-26,Pending,Net Banking,46.3,0
+1474,150,2025-01-25,Completed,Cash on Delivery,87.97,15
+1475,75,2023-04-28,Pending,Cash on Delivery,122.88,10
+1476,440,2023-04-22,Returned,UPI,29.31,0
+1477,328,2024-02-17,Completed,,28.4,5
+1478,356,2025-08-15,Refunded,Wallet,49.67,10
+1479,290,2024-11-18,Refunded,UPI,62.8,0
+1480,54,2025-07-19,Completed,Net Banking,32.91,0
+1481,328,2024-04-01,Pending,Net Banking,93.59,0
+1482,247,2024-11-09,Returned,Debit Card,60.05,20
+1483,4,2025-01-13,Completed,Credit Card,53.68,10
+1484,59,2023-10-19,Cancelled,Net Banking,29.16,10
+1485,468,2025-01-07,Completed,Credit Card,29.87,0
+1486,90,2024-03-24,Cancelled,Wallet,26.14,20
+1487,284,2024-05-18,Pending,Debit Card,3.22,20
+1488,135,2023-07-27,Completed,Wallet,20.59,15
+1489,404,2023-08-16,Cancelled,Debit Card,45.76,0
+1490,190,2025-02-01,Pending,Cash on Delivery,146.57,10
+1491,452,2025-06-07,Completed,Credit Card,21.66,0
+1492,407,2024-01-24,Pending,Cash on Delivery,56.73,0
+1493,163,2026-05-12,Returned,Wallet,36.68,0
+1494,391,2026-06-15,Refunded,Debit Card,128.17,0
+1495,405,2023-11-01,Cancelled,Debit Card,7.99,20
+1496,144,2023-09-16,Refunded,Cash on Delivery,132.88,0
+1497,373,2023-06-16,Returned,Wallet,92.23,0
+1498,261,2025-03-05,Refunded,UPI,-74.79,5
+1499,92,2024-10-21,Cancelled,Cash on Delivery,104.18,15
+1500,490,2025-10-10,Returned,UPI,87.18,15
+1501,472,2026-04-10,Completed,Debit Card,32.93,0
+1502,232,2024-04-25,Returned,Debit Card,45.9,5
+1503,293,2023-11-18,Cancelled,UPI,82.58,0
+1504,385,2023-06-22,Cancelled,Net Banking,77.82,0
+1505,299,2023-03-26,Returned,Cash on Delivery,93.17,5
+1506,231,2025-08-15,Returned,Net Banking,55.13,5
+1507,163,2024-07-13,Returned,Credit Card,26.93,0
+1508,136,2023-06-05,Cancelled,Credit Card,44.18,10
+1509,263,2026-01-24,Completed,UPI,138.99,0
+1510,61,2023-05-27,Cancelled,Credit Card,81.9,0
+1511,101,2024-11-05,Cancelled,UPI,111.78,20
+1512,350,2024-07-16,Pending,Wallet,90.61,0
+1513,438,2026-01-17,Cancelled,Credit Card,115.51,0
+1514,422,2024-12-10,shiped,Net Banking,123.28,20
+1515,336,2023-01-25,Returned,Wallet,76.9,20
+1516,488,2023-11-02,Returned,Debit Card,34.04,15
+1517,108,2025-08-29,Pending,Cash on Delivery,88.05,10
+1518,388,2025-08-17,Returned,UPI,118.79,0
+1519,434,2024-01-20,Returned,Wallet,62.65,5
+1520,231,2026-02-17,Completed,UPI,20.84,20
+1521,66,2024-09-17,Completed,Net Banking,121.56,20
+1522,182,2024-11-26,Pending,Net Banking,63.86,20
+1523,207,2026-01-06,Cancelled,UPI,88.04,10
+1524,403,2023-03-07,Pending,Debit Card,146.59,0
+1525,291,2026-05-19,Refunded,Cash on Delivery,130.04,5
+1526,105,2025-03-11,Completed,Cash on Delivery,57.97,5
+1527,56,2024-11-04,Refunded,Net Banking,95.85,0
+1528,48,2023-12-18,Completed,Wallet,82.94,0
+1529,424,2026-05-20,Returned,Credit Card,28.0,0
+1530,467,01-Mar-2025,Cancelled,Debit Card,34.96,15
+1531,269,2023-05-24,Returned,Credit Card,55.3,0
+1532,88,2024-10-31,Returned,Net Banking,23.56,0
+1533,67,2026-01-03,Returned,Net Banking,111.47,5
+1534,490,27-Feb-2024,Pending,Debit Card,46.46,20
+1535,364,2025/08/30,Pending,Cash on Delivery,86.26,0
+1536,301,2024-02-20,Refunded,Wallet,102.73,0
+1537,104,2023-01-16,Pending,Net Banking,9.6,5
+1538,310,2024-05-20,Refunded,UPI,136.55,5
+1539,236,2025-08-05,Refunded,Credit Card,110.59,0
+1540,331,2025-07-23,shiped,Wallet,126.4,20
+1541,153,2025-03-11,Refunded,Debit Card,62.26,0
+1542,461,2026-06-19,Returned,Net Banking,57.7,15
+1543,94,2026-03-10,Completed,Net Banking,104.8,0
+1544,123,2023-11-20,Cancelled,Wallet,80.66,15
+1545,470,2023-05-17,Pending,Net Banking,61.69,20
+1546,284,2023-09-06,Cancelled,Credit Card,113.31,10
+1547,393,2024-10-29,Returned,Net Banking,24.73,0
+1548,260,2023-04-02,Returned,Credit Card,10.98,15
+1549,346,2025-08-03,Returned,UPI,111.89,20
+1550,100,2025-03-23,Completed,Credit Card,37.59,15
+1551,470,2023-10-07,Cancelled,Wallet,112.3,5
+1552,237,2023-05-20,Completed,Cash on Delivery,98.55,15
+1553,487,2025-06-15,Pending,Net Banking,123.06,20
+1554,83,2023-12-16,Completed,Cash on Delivery,15.08,0
+1555,64,2025-12-30,Returned,Debit Card,11.64,20
+1556,6,2024-07-13,Pending,Net Banking,53.71,0
+1557,366,2023-03-12,Refunded,Debit Card,66.31,0
+1558,429,2025-12-06,Completed,Net Banking,103.55,5
+1559,27,2026-05-10,Completed,Credit Card,115.86,20
+1560,104,2024-05-26,Cancelled,Debit Card,30.0,0
+1561,216,2023-02-27,Completed,UPI,123.08,15
+1562,343,2023-05-10,Pending,Credit Card,119.54,20
+1563,341,2023-12-10,Pending,Credit Card,62.35,0
+1564,418,2024-10-31,Cancelled,Cash on Delivery,94.02,10
+1565,107,2026-01-14,Returned,Net Banking,18.12,0
+1566,55,2024-12-31,Cancelled,Debit Card,2.25,15
+1567,162,2023-01-25,Returned,Debit Card,68.82,0
+1568,337,2024-07-24,Refunded,UPI,6.59,0
+1569,211,2024-09-09,Refunded,Net Banking,147.47,0
+1570,365,2026-01-03,Refunded,Debit Card,37.79,0
+1571,308,2024-10-26,Returned,Wallet,138.68,20
+1572,356,2023-09-30,Cancelled,Debit Card,95.3,15
+1573,163,2025-09-14,Completed,UPI,2.65,10
+1574,230,2025-02-22,Refunded,Wallet,111.27,10
+1575,301,2023-01-28,Pending,Credit Card,92.45,0
+1576,159,2024-04-29,Returned,Debit Card,92.96,0
+1577,71,2025-02-06,Returned,UPI,30.3,5
+1578,105,2023-03-19,Pending,Wallet,89.71,5
+1579,379,04/11/2024,Pending,UPI,47.63,20
+1580,390,2023-03-23,Refunded,Net Banking,97.21,0
+1581,385,2023-02-18,Pending,Wallet,49.69,0
+1582,106,2026-01-09,Completed,Wallet,148.26,20
+1583,352,2024-03-31,Refunded,Net Banking,78.22,0
+1584,227,2023-01-13,Completed,Net Banking,10.5,0
+1585,27,2023-10-17,Pending,Debit Card,13.76,10
+1586,282,2024-02-23,Pending,Cash on Delivery,11.72,15
+1587,240,2024-09-29,Pending,Wallet,29.63,5
+1588,91,2026-05-25,Pending,UPI,42.8,5
+1589,496,2024-02-17,Cancelled,Net Banking,12.0,0
+1590,204,2025-02-12,pending,Net Banking,66.21,10
+1591,313,2025-06-06,Pending,Net Banking,2.97,5
+1592,219,2023-06-20,Cancelled,Cash on Delivery,80.58,10
+1593,373,2023-12-26,Cancelled,Net Banking,69.55,5
+1594,146,2025-02-07,Refunded,Cash on Delivery,72.13,0
+1595,70,2025-08-19,Pending,Debit Card,137.42,0
+1596,7,2025-10-22,Cancelled,Net Banking,60.68,5
+1597,482,2025-03-19,Cancelled,Net Banking,73.43,15
+1598,302,2023-05-26,Returned,Credit Card,148.87,0
+1599,198,2026-03-04,Pending,Debit Card,114.44,0
+1600,395,2024-12-14,Refunded,Wallet,73.29,15
+1601,189,2023-04-29,Returned,Net Banking,110.35,0
+1602,245,2023-03-12,Cancelled,Wallet,105.98,0
+1603,358,2023-10-30,Cancelled,Cash on Delivery,68.32,15
+1604,76,2024-06-04,Pending,Cash on Delivery,86.75,15
+1605,431,2023-11-27,Completed,Credit Card,115.65,15
+1606,365,2025-02-26,Returned,Wallet,87.92,0
+1607,266,2024-01-22,Returned,Debit Card,124.46,0
+1608,355,2024-09-10,Refunded,Cash on Delivery,98.77,5
+1609,301,2024-09-22,Returned,Wallet,130.41,0
+1610,326,2026-03-18,Cancelled,Debit Card,40.35,0
+1611,477,2025-03-26,Completd,Credit Card,148.05,20
+1612,252,2023-01-04,Completed,Credit Card,116.06,5
+1613,269,2025-05-03,Cancelled,Wallet,64.64,0
+1614,192,2024-01-17,Pending,Debit Card,72.97,10
+1615,486,2023-08-14,Returned,Cash on Delivery,122.16,-10
+1616,103,2023-05-01,Pending,Debit Card,38.9,20
+1617,210,2025-06-21,Refunded,Credit Card,130.25,999
+1618,41,2024-08-23,Completed,Net Banking,18.7,0
+1619,176,2023-03-02,Refunded,Debit Card,71.68,15
+1620,390,2023-07-26,Completed,Credit Card,39.91,0
+1621,341,2026-04-07,Completed,Credit Card,31.66,20
+1622,4,2025-02-08,Refunded,Cash on Delivery,148.03,20
+1623,137,2025-09-22,Returned,UPI,90.66,0
+1624,190,2024-12-03,Cancelled,Debit Card,141.15,15
+1625,205,2025-02-14,Refunded,Credit Card,146.3,20
+1626,170,2023-07-25,Completed,Net Banking,130.58,5
+1627,372,2023-10-12,Completed,Cash on Delivery,18.43,10
+1628,144,2024-05-24,Cancelled,Net Banking,92.75,15
+1629,446,2025-08-31,Refunded,Net Banking,99.03,0
+1630,327,2024-10-21,Completed,Wallet,54.03,0
+1631,497,2024-10-28,Returned,Debit Card,91.01,5
+1632,379,2026-06-08,Completed,UPI,64.19,5
+1633,338,2023-07-25,Returned,UPI,91.08,15
+1634,74,2025-12-01,Refunded,Wallet,75.7,0
+1635,255,2023-06-28,Cancelled,Wallet,149.45,20
+1636,240,2023-12-11,Returned,Credit Card,72.33,10
+1637,124,2024-05-13,Pending,Debit Card,112.99,15
+1638,359,2023-07-03,Completed,Net Banking,149.0,0
+1639,83,2024-10-30,Returned,UPI,33.06,0
+1640,341,2025-09-02,Completed,Wallet,20.36,10
+1641,325,2025-10-04,Completed,Wallet,49.92,0
+1642,478,2026-03-25,Refunded,Credit Card,96.6,5
+1643,467,2025-02-20,Refunded,Net Banking,121.27,0
+1644,133,2023-08-25,Cancelled,Credit Card,16.71,0
+1645,380,2026-04-27,Pending,Wallet,141.3,10
+1646,189,2023-09-18,Cancelled,Net Banking,86.54,0
+1647,160,2023-05-07,Refunded,Cash on Delivery,28.48,5
+1648,502,2025-05-17,Cancelled,UPI,119.63,20
+1649,65,2025-11-30,Refunded,Cash on Delivery,33.32,5
+1650,5,2026-01-07,Returned,UPI,21.71,0
+1651,429,2024-03-24,Returned,Wallet,68.37,10
+1652,146,2023-10-26,Completed,Cash on Delivery,48.02,10
+1653,353,2023-09-10,Cancelled,Wallet,86.1,15
+1654,425,2024-03-17,Returned,UPI,105.62,5
+1655,31,2024-11-13,Pending,Wallet,31.59,15
+1656,479,2024-04-05,Completed,Debit Card,128.52,15
+1657,201,2024-09-04,Pending,Credit Card,82.19,0
+1658,217,2025-08-27,Cancelled,Net Banking,58.66,10
+1659,373,2024-08-02,Cancelled,Wallet,138.46,15
+1660,439,2026-01-27,Returned,Credit Card,19.64,20
+1661,406,2026-04-03,Completed,Wallet,45.61,15
+1662,84,2026-03-28,Pending,Net Banking,104.39,0
+1663,460,2023-10-24,Pending,Debit Card,120.65,0
+1664,377,2023-01-19,Cancelled,,128.42,0
+1665,348,2023-10-30,Returned,Net Banking,101.92,0
+1666,475,2023-04-26,Completed,UPI,146.12,0
+1667,484,2023-04-18,Completed,Cash on Delivery,97.51,10
+1668,223,2023-11-01,Returned,Debit Card,5.1,0
+1669,204,2025-09-27,Cancelled,Wallet,89.42,0
+1670,335,2025-02-07,Completed,Net Banking,129.73,15
+1671,196,2024-07-17,Returned,UPI,1.74,-10
+1672,43,2023-09-07,Returned,Wallet,100.32,10
+1673,116,2023-02-17,Refunded,Cash on Delivery,148.1,5
+1674,141,2023-07-13,Refunded,Debit Card,57.59,15
+1675,360,2025-06-07,Cancelled,Cash on Delivery,18.79,0
+1676,33,2026-01-05,Pending,Net Banking,121.93,0
+1677,202,2026-02-12,Refunded,Cash on Delivery,73.28,10
+1678,429,2026-04-12,Refunded,Wallet,122.82,15
+1679,64,29/02/2024,Completed,Debit Card,129.3,15
+1680,93,2023-01-11,Refunded,Net Banking,120.08,0
+1681,21,2023-09-21,Refunded,Debit Card,97.9,0
+1682,288,2024-06-09,Completed,Credit Card,146.99,10
+1683,153,2025-01-14,Refunded,Debit Card,63.46,15
+1684,1,2024-05-23,Cancelled,Credit Card,141.93,10
+1685,464,2024-08-23,Refunded,Net Banking,20.98,5
+1686,356,2024-10-02,Refunded,UPI,90.93,10
+1687,108,2023-07-22,Completed,Debit Card,5.51,0
+1688,154,2024-03-16,Pending,Cash on Delivery,82.81,10
+1689,184,2024-07-22,Pending,Wallet,93.35,0
+1690,282,2024-06-06,Cancelled,Net Banking,97.47,0
+1691,205,2025-07-23,Completed,UPI,101.48,15
+1692,74,2026-01-02,Pending,Credit Card,94.44,0
+1693,325,2024-01-30,Cancelled,Cash on Delivery,98.6,20
+1694,262,2026-05-23,Pending,Net Banking,123.24,0
+1695,404,2025-06-07,Returned,Credit Card,144.6,0
+1696,40,2024-07-07,Completed,Cash on Delivery,16.5,10
+1697,209,2023-05-16,Cancelled,Wallet,13.35,0
+1698,399,2024-07-13,Pending,Debit Card,41.05,0
+1699,194,2024-03-31,Returned,Credit Card,117.41,0
+1700,90,2025-12-14,Cancelled,Cash on Delivery,123.2,5
+1701,49,2025-12-19,Cancelled,Wallet,85.82,0
+1702,283,2024-07-09,Refunded,Credit Card,134.49,0
+1703,163,2025-03-08,Pending,UPI,120.91,15
+1704,496,2025-12-24,Refunded,Cash on Delivery,132.3,5
+1705,245,2026-04-28,Pending,UPI,1.42,10
+1706,366,2023-11-15,Pending,Debit Card,56.82,15
+1707,137,2023-04-19,Cancelled,Wallet,116.63,15
+1708,312,2025-05-06,Returned,Debit Card,65.84,0
+1709,409,2025-08-17,Refunded,UPI,41.37,5
+1710,267,2024-04-13,Cancelled,Wallet,128.69,0
+1711,209,2024-10-02,Completed,Wallet,11.92,15
+1712,123,2023-07-11,Pending,Cash on Delivery,8.61,15
+1713,147,2026-02-08,Returned,Credit Card,144.32,5
+1714,347,2025-11-07,Pending,Net Banking,74.67,15
+1715,347,2025-12-26,Completed,Net Banking,2.09,0
+1716,467,2023-01-15,Returned,Wallet,80.15,0
+1717,126,2025-12-17,Refunded,Credit Card,91.11,0
+1718,346,2025-12-08,Pending,Debit Card,11.27,20
+1719,69,2025-11-18,Cancelled,Credit Card,63.41,5
+1720,88,2025-02-03,Completed,UPI,137.11,0
+1721,426,2026-01-09,Completed,UPI,44.88,0
+1722,136,2024-03-12,Completed,Wallet,94.68,5
+1723,112,2024-09-16,Refunded,Credit Card,140.31,10
+1724,435,2025-09-26,Completed,UPI,0.88,5
+1725,169,2024-09-03,Cancelled,Credit Card,0.77,15
+1726,96,2025-04-03,Cancelled,Credit Card,15.2,5
+1727,102,2023-06-23,Refunded,Cash on Delivery,134.78,5
+1728,64,2025-09-25,Completed,Debit Card,115.42,0
+1729,116,2025-08-21,Returned,UPI,44.89,5
+1730,457,2024-01-09,Refunded,UPI,16.3,5
+1731,337,2025-06-18,Pending,Debit Card,-53.06,5
+1732,3,2025-01-05,Pending,Credit Card,28.44,0
+1733,69,2025-03-19,Returned,Wallet,49.68,0
+1734,83,2024-02-12,Returned,Wallet,147.44,0
+1735,216,2025-09-28,Refunded,Net Banking,119.97,15
+1736,66,2024-10-27,Returned,Cash on Delivery,108.9,15
+1737,432,2025-03-07,Pending,Credit Card,143.65,20
+1738,11,2023-09-16,Pending,UPI,75.0,20
+1739,351,2024-04-29,Completed,Wallet,-124.48,5
+1740,500,2026-05-07,Completed,Net Banking,-72.03,0
+1741,249,2023-06-19,Returned,Debit Card,92.64,15
+1742,262,2024-01-18,compelte,UPI,115.01,20
+1743,135,2024-05-21,Returned,Debit Card,71.08,20
+1744,415,2023-07-31,Refunded,Cash on Delivery,27.18,20
+1745,303,2023-11-01,Pending,Credit Card,19.84,0
+1746,141,2024-01-29,Pending,Net Banking,2.65,0
+1747,47,2023-04-15,Returned,Net Banking,78.75,15
+1748,11408,2024-04-18,Pending,UPI,63.91,0
+1749,262,2025-05-24,Completed,UPI,16.51,0
+1750,144,2024-12-19,Returned,Debit Card,47.98,0
+1751,94,2023-03-25,Completed,Credit Card,99.06,0
+1752,109,2024-08-07,Returned,UPI,136.27,0
+1753,221,2024-01-14,Cancelled,Net Banking,54.54,0
+1754,58,2023-07-18,Completed,Wallet,82.77,20
+1755,67,2024-11-09,Cancelled,Wallet,121.51,15
+1756,399,2026-04-21,Refunded,Cash on Delivery,55.74,15
+1757,142,2024-03-06,Refunded,Net Banking,13.08,0
+1758,67,2026-05-17,Completed,Credit Card,87.98,15
+1759,419,2024-01-26,Pending,Wallet,66.87,0
+1760,39,2026-01-24,Refunded,UPI,45.22,5
+1761,390,2024-02-18,Refunded,Wallet,23.05,0
+1762,99,2025-05-06,Refunded,Wallet,37.88,20
+1763,437,2026-02-21,Cancelled,UPI,67.27,15
+1764,61,2025-06-12,Completed,Net Banking,62.85,10
+1765,405,2023-02-14,Pending,Cash on Delivery,41.12,0
+1766,149,2023-04-04,Refunded,Credit Card,119.16,15
+1767,98,2025-03-25,Returned,Wallet,79.87,10
+1768,498,2023-06-03,Pending,Net Banking,112.61,5
+1769,288,2025-03-10,Returned,Cash on Delivery,40.72,0
+1770,2,2023-11-24,Refunded,Debit Card,88.82,0
+1771,451,2025-11-16,Returned,Cash on Delivery,106.16,10
+1772,133,2024-09-13,Pending,UPI,106.24,10
+1773,61,2023-12-17,Pending,Credit Card,80.03,0
+1774,21,2023-10-31,Cancelled,Debit Card,40.57,20
+1775,27,2024-05-24,Pending,Cash on Delivery,17.43,15
+1776,178,2026-05-24,Cancelled,UPI,12.49,15
+1777,453,2026-01-29,Cancelled,Wallet,20.04,10
+1778,151,2024-10-26,Completed,Wallet,122.39,20
+1779,183,2024-03-25,Cancelled,Debit Card,38.4,0
+1780,276,2026-04-09,Completed,Wallet,111.87,5
+1781,485,2024-06-11,Refunded,Cash on Delivery,30.92,5
+1782,113,2024-10-26,Cancelled,Debit Card,87.25,20
+1783,440,2025-03-20,Pending,Net Banking,34.76,15
+1784,223,2025-01-24,Pending,Net Banking,14.05,0
+1785,236,2024-01-14,Pending,Debit Card,85.45,15
+1786,93,2024-07-31,Completed,UPI,24.44,0
+1787,419,2025-03-18,Refunded,Debit Card,10.42,-10
+1788,219,2024-05-17,Returned,Wallet,145.56,0
+1789,371,2025-12-14,Pending,Wallet,112.57,0
+1790,309,2023-07-24,Returned,Net Banking,3.11,20
+1791,7,2023-03-31,Pending,Debit Card,115.52,0
+1792,74,2026-05-13,Completed,Credit Card,143.64,0
+1793,278,2024-11-24,Completed,Debit Card,20.88,20
+1794,289,2025-06-28,Pending,UPI,49.76,0
+1795,125,2023-04-25,Refunded,Wallet,40.12,10
+1796,64,2023-02-13,Completed,Credit Card,81.7,0
+1797,262,2025-04-30,Pending,Credit Card,136.83,0
+1798,117,2025-05-24,Returned,Debit Card,53.0,0
+1799,116,2025-02-26,Completed,Net Banking,25.43,0
+1800,115,2023-07-28,Cancelled,UPI,11.44,0
+1801,61,2025-01-08,Completed,Credit Card,90.68,150
+1802,220,2025-12-22,Cancelled,Cash on Delivery,27.2,5
+1803,77,2024-09-09,Refunded,UPI,52.26,0
+1804,139,2025-10-19,Cancelled,UPI,121.61,15
+1805,409,2023-06-06,Completed,Debit Card,116.67,0
+1806,164,2023-10-30,Returned,Net Banking,108.2,20
+1807,500,2025-09-06,Completed,Credit Card,86.68,15
+1808,143,2023-10-24,Completed,UPI,149.22,0
+1809,393,2025-02-27,Cancelled,UPI,74.13,5
+1810,356,2025-04-27,Refunded,Wallet,50.02,20
+1811,484,2024-05-18,Returned,Net Banking,82.4,10
+1812,274,2025-10-05,Refunded,Cash on Delivery,123.21,5
+1813,43,2026-04-04,Returned,Cash on Delivery,86.68,15
+1814,416,2024-03-25,Completed,Debit Card,54.26,0
+1815,436,2023-02-05,Cancelled,Cash on Delivery,71.09,0
+1816,472,2023-08-14,Completed,UPI,54.13,20
+1817,444,2023-10-13,Cancelled,Net Banking,21.62,20
+1818,283,2025-05-12,Pending,Debit Card,124.17,0
+1819,383,2023-10-10,Completed,Wallet,-105.59,5
+1820,376,2023-02-23,Returned,UPI,8.11,0
+1821,340,2026-04-06,Completed,Net Banking,125.62,20
+1822,81,2023-03-03,Pending,UPI,21.19,0
+1823,40,2023-01-26,Refunded,Net Banking,22.46,0
+1824,241,2023-10-14,Refunded,Wallet,142.31,5
+1825,211,2024-11-21,Returned,Wallet,104.29,0
+1826,57,2023-11-16,Completed,Wallet,4.82,20
+1827,89,2025-10-27,Pending,Credit Card,59.46,5
+1828,349,2025-07-19,Refunded,Wallet,124.43,10
+1829,257,2024-09-18,Pending,Net Banking,139.72,0
+1830,499,2023-07-08,Refunded,Net Banking,146.69,0
+1831,381,2024-03-09,Returned,Cash on Delivery,8.4,5
+1832,95,2026-02-19,Refunded,Credit Card,122.48,5
+1833,245,2024-10-03,Returned,Net Banking,24.72,20
+1834,191,2025-05-18,Pending,UPI,16.26,0
+1835,186,2026-05-20,Cancelled,Credit Card,35.93,0
+1836,278,2023-08-07,Completed,Debit Card,89.57,20
+1837,466,2024-09-25,Pending,Cash on Delivery,30.26,0
+1838,31076,2024-07-05,Completed,Cash on Delivery,84.72,10
+1839,405,2025-09-17,Completed,Credit Card,47.19,0
+1840,5,2024-12-31,Cancelled,Net Banking,75.03,0
+1841,385,2025-03-11,Cancelled,Debit Card,105.4,150
+1842,170,2025-04-14,Refunded,Credit Card,75.33,20
+1843,77,2023-02-18,Completd,Net Banking,71.54,20
+1844,437,2023-03-18,Cancelled,Debit Card,22.73,5
+1845,41,2023-07-11,Pending,Debit Card,121.12,15
+1846,73,2023-11-26,Refunded,Cash on Delivery,148.84,10
+1847,334,07-Dec-2025,Cancelled,Net Banking,117.8,0
+1848,149,2025-01-07,Refunded,Net Banking,6.0,15
+1849,397,2025-03-04,Pending,Debit Card,149.55,10
+1850,39,2023-11-09,Refunded,Wallet,149.16,0
+1851,413,2023-01-31,Pending,UPI,82.07,20
+1852,401,2023-06-28,Returned,Credit Card,68.22,0
+1853,479,2024-08-28,Pending,Credit Card,42.02,0
+1854,181,2023-07-02,Completed,Debit Card,106.6,5
+1855,133,2025-08-27,Cancelled,Net Banking,97.54,0
+1856,482,2023-09-11,Refunded,Net Banking,5.94,20
+1857,147,2025-04-01,Returned,Cash on Delivery,137.57,0
+1858,226,2025-01-21,Refunded,Cash on Delivery,142.81,0
+1859,43,2025-04-26,Refunded,Net Banking,39.42,15
+1860,22,2026-06-25,Completed,Wallet,118.59,15
+1861,64459,2026-02-22,Completed,Debit Card,127.96,0
+1862,193,2023-11-21,Refunded,Net Banking,128.07,0
+1863,199,2025-08-04,Completed,UPI,69.88,15
+1864,274,2025-08-10,Completed,Credit Card,27.04,0
+1865,470,2025-03-23,Returned,Debit Card,60.23,999
+1866,163,2024-12-02,Refunded,Net Banking,31.9,15
+1867,244,2023-08-23,Cancelled,Net Banking,5.74,0
+1868,486,2025-08-20,Pending,Wallet,32.02,10
+1869,17,2026-05-16,Returned,Credit Card,140.47,0
+1870,405,2025-05-30,Returned,Debit Card,8.11,20
+1871,12,2025-05-16,Cancelled,UPI,95.35,0
+1872,73,2023-05-22,Cancelled,Net Banking,12.26,20
+1873,365,2025-07-13,Returned,Cash on Delivery,32.12,0
+1874,95,2023-04-21,Completed,Net Banking,51.3,20
+1875,153,2023-12-03,Pending,UPI,141.29,5
+1876,244,2026-01-01,Pending,Wallet,65.52,15
+1877,293,2025-03-07,Completed,Cash on Delivery,117.46,10
+1878,102,2023-06-09,Refunded,Cash on Delivery,21.69,15
+1879,422,2024-10-10,Completed,Debit Card,-134.48,0
+1880,256,2024-10-10,Completed,Wallet,60.96,10
+1881,370,2023-01-08,Returned,Debit Card,95.14,15
+1882,497,2026-03-30,Completed,Credit Card,32.79,0
+1883,216,2026-01-23,Pending,Cash on Delivery,56.63,0
+1884,108,2024-01-27,Refunded,Credit Card,55.54,0
+1885,9,2024-09-10,Cancelled,Cash on Delivery,122.86,0
+1886,359,2025-10-19,Returned,Net Banking,61.56,0
+1887,425,2026-01-15,Returned,Cash on Delivery,146.11,999
+1888,59,2023-12-27,Returned,Net Banking,55.97,10
+1889,305,2023-11-30,Refunded,Net Banking,57.23,20
+1890,338,2025-06-14,Cancelled,Wallet,93.06,20
+1891,51,2023-06-29,Completed,Credit Card,97.44,10
+1892,478,2025-04-22,Completed,Net Banking,112.49,10
+1893,475,2026-01-20,Completed,Wallet,66.62,10
+1894,413,2023-03-08,Cancelled,Net Banking,31.78,20
+1895,26507,2026-02-03,Returned,Credit Card,29.33,5
+1896,487,2023-09-12,Cancelled,Net Banking,61.94,20
+1897,331,2025-03-21,Completed,UPI,117.33,10
+1898,146,2024-07-02,Cancelled,UPI,125.77,20
+1899,466,2025-04-29,Pending,Credit Card,135.03,5
+1900,17,2023-02-01,Completed,Debit Card,118.58,20
+1901,419,2025-11-28,Refunded,UPI,50.26,10
+1902,221,2024-05-10,Refunded,Net Banking,28.9,15
+1903,202,2023-04-16,Refunded,Net Banking,19.33,15
+1904,6669,2023-12-22,Returned,UPI,77.59,5
+1905,119,2023-07-23,Pending,Cash on Delivery,17.76,10
+1906,402,2025-03-13,Cancelled,Cash on Delivery,23.86,0
+1907,105,2023-07-10,Completed,Credit Card,65.61,15
+1908,395,2026-04-30,Pending,Credit Card,92.71,10
+1909,472,2023-06-11,Refunded,Net Banking,3.79,15
+1910,67,2025-07-18,Cancelled,Debit Card,35.96,0
+1911,153,2024-02-01,Refunded,Debit Card,108.95,20
+1912,403,2025-02-13,Cancelled,Wallet,7.76,0
+1913,479,2023-10-22,Completed,Wallet,147.72,20
+1914,53,2023-08-16,Returned,Cash on Delivery,18.4,0
+1915,145,2024-06-20,Pending,Credit Card,11.61,20
+1916,186,2024-03-01,Returned,Credit Card,73.66,0
+1917,212,2023-05-31,Returned,Wallet,11.45,15
+1918,215,2025-02-07,Cancelled,Wallet,136.25,20
+1919,83,2024-01-04,Cancelled,Credit Card,135.55,15
+1920,291,2026-05-27,Completed,Credit Card,146.39,0
+1921,248,2026-06-11,Refunded,Cash on Delivery,0.75,10
+1922,380,2024-06-05,Completed,Debit Card,90.92,10
+1923,12,2025-11-26,Refunded,Debit Card,32.45,0
+1924,59,2024-03-20,Completed,UPI,20.78,0
+1925,373,2023-09-17,Cancelled,UPI,72.24,0
+1926,179,2026-02-03,Cancelled,Net Banking,111.78,5
+1927,224,2025-11-15,Returned,Debit Card,37.51,0
+1928,352,2024-07-29,Returned,Credit Card,87.55,20
+1929,301,2024-09-30,Pending,Debit Card,143.06,5
+1930,222,2025-07-02,Returned,Cash on Delivery,112.06,20
+1931,164,2023-08-09,Refunded,Net Banking,64.4,10
+1932,181,2025-02-04,Completed,Net Banking,25.09,0
+1933,491,2025-11-13,Cancelled,Cash on Delivery,61.47,10
+1934,424,2025-12-22,Cancelled,Net Banking,4.49,0
+1935,415,2024-10-22,Returned,Debit Card,53.66,0
+1936,111,2025-01-31,Cancelled,Debit Card,116.93,0
+1937,5,2024-10-14,Completed,Wallet,49.33,5
+1938,291,2024-10-20,Pending,Cash on Delivery,9.94,0
+1939,25118,2024-03-10,Refunded,Debit Card,15.44,0
+1940,367,2026-05-29,Completed,Cash on Delivery,133.9,5
+1941,350,2025-06-10,Cancelled,UPI,29.72,0
+1942,411,2025-10-08,Returned,Credit Card,148.54,5
+1943,62,2023-09-12,Returned,Debit Card,90.21,10
+1944,197,2024-04-29,Refunded,Credit Card,42.76,15
+1945,402,2026-03-25,Completed,Net Banking,42.65,20
+1946,496,2025-04-04,Completed,Cash on Delivery,137.71,0
+1947,173,2023-02-03,Completed,Net Banking,14.27,20
+1948,213,2024-09-08,Cancelled,UPI,113.05,5
+1949,41,2026-02-13,Cancelled,Net Banking,91.85,5
+1950,153,2025-07-19,Returned,Wallet,145.07,0
+1951,432,2025-02-04,Refunded,Credit Card,4.39,0
+1952,423,2023-01-22,Pending,Credit Card,149.03,20
+1953,353,2025-06-11,Pending,Debit Card,13.2,15
+1954,462,2025-01-25,Refunded,Credit Card,140.12,20
+1955,27,06-15-2024,Completed,Credit Card,7.2,0
+1956,39,2024-06-24,Cancelled,Wallet,91.91,20
+1957,195,2024-07-06,Pending,Debit Card,87.52,0
+1958,65,2024-10-15,Pending,Cash on Delivery,133.17,5
+1959,327,2025-07-04,Completed,Cash on Delivery,79.14,10
+1960,245,2025-09-30,Cancelled,UPI,115.9,5
+1961,116,2023-07-08,Cancelled,UPI,106.71,0
+1962,286,2024-05-11,Pending,Wallet,11.7,5
+1963,31,2024-03-11,Completed,Wallet,32.42,20
+1964,198,2024-01-20,Returned,Credit Card,51.07,20
+1965,303,2025-12-16,Refunded,UPI,114.07,0
+1966,363,2025-07-18,Pending,Cash on Delivery,15.85,0
+1967,113,2025-01-14,Returned,Net Banking,130.18,10
+1968,104,2025-03-30,shiped,Credit Card,41.68,0
+1969,352,2024-09-21,Refunded,Wallet,15.31,5
+1970,449,2023-08-08,Completed,Debit Card,2.49,5
+1971,96,2024-06-30,Completed,Net Banking,99.28,5
+1972,181,2024-06-27,Completed,Cash on Delivery,12.61,5
+1973,109,2023-11-05,Returned,Cash on Delivery,64.63,0
+1974,28,2025-06-22,Cancelled,UPI,14.67,15
+1975,196,2025-05-15,Pending,UPI,28.42,0
+1976,305,2024-07-19,Refunded,Cash on Delivery,74.04,5
+1977,56,2023-04-13,Pending,Credit Card,32.94,0
+1978,459,2023-03-15,Refunded,UPI,35.82,10
+1979,52,2024-07-18,Pending,Cash on Delivery,104.93,5
+1980,201,2025-03-15,Completed,Debit Card,110.09,15
+1981,138,2025-10-11,Pending,Debit Card,117.86,0
+1982,327,2024-08-12,Refunded,UPI,110.08,0
+1983,95,2025-10-27,Refunded,Net Banking,110.86,20
+1984,465,2024-05-03,Pending,UPI,102.22,0
+1985,96,2024-11-11,Returned,Debit Card,144.34,15
+1986,243,2025-05-26,Cancelled,Credit Card,26.63,0
+1987,452,2023-06-07,Pending,Wallet,114.04,0
+1988,305,2024-12-22,Returned,Cash on Delivery,0.15,20
+1989,127,2025-08-25,Completed,Credit Card,122.84,10
+1990,349,2024-08-18,Pending,Cash on Delivery,75.47,20
+1991,76,2023-07-12,Completed,UPI,120.58,0
+1992,232,2025-10-01,CANCELLED,Cash on Delivery,38.6,5
+1993,130,2025-01-16,Returned,Credit Card,124.16,0
+1994,364,2024-11-14,Refunded,Wallet,128.54,20
+1995,306,2025-09-18,Completed,UPI,102.87,15
+1996,328,2023-02-12,Pending,Net Banking,128.44,15
+1997,73,2025-01-01,Returned,Credit Card,36.66,15
+1998,357,2025-06-01,Cancelled,Debit Card,111.65,0
+1999,472,2025-02-12,Completed,UPI,131.57,15
+2000,279,2025-07-09,Refunded,Debit Card,39.8,15
+2001,179,2024-11-09,Returned,Cash on Delivery,62.59,0
+2002,159,2024-01-26,Completed,Cash on Delivery,78.01,0
+2003,428,2026-06-08,Completed,Net Banking,119.3,10
+2004,496,2024-12-11,Cancelled,Credit Card,145.42,5
+2005,475,2023-10-29,Returned,Wallet,-22.53,0
+2006,320,2026-02-17,Pending,UPI,73.02,0
+2007,410,2024-08-26,Completed,Net Banking,6.14,0
+2008,423,2026-04-29,Completed,Credit Card,73.25,0
+2009,221,2024-12-22,Completed,Credit Card,37.72,0
+2010,450,2024-08-03,Refunded,Wallet,143.78,10
+2011,80,2023-06-26,Cancelled,Debit Card,149.39,0
+2012,222,2026-04-13,Completed,UPI,32.83,5
+2013,478,2024-12-27,Pending,Wallet,95.56,5
+2014,205,2023-07-20,Cancelled,UPI,89.56,0
+2015,289,2025-06-11,Cancelled,Cash on Delivery,20.88,20
+2016,103,2024-05-27,Pending,Net Banking,83.14,-10
+2017,157,2023-06-25,Cancelled,Cash on Delivery,139.07,5
+2018,280,2024-01-11,Returned,Net Banking,14.41,10
+2019,227,2024-10-03,Refunded,Wallet,106.89,5
+2020,182,2025-05-25,Returned,Net Banking,144.22,5
+2021,15,2026-02-18,Completed,Net Banking,13.26,0
+2022,315,2024-09-11,Pending,Cash on Delivery,76.83,0
+2023,318,2026-01-17,Refunded,UPI,8.03,20
+2024,202,2023-09-15,Returned,Wallet,0.89,20
+2025,391,2025-11-26,Returned,Credit Card,12.7,0
+2026,425,2023-08-08,Cancelled,Cash on Delivery,14.61,0
+2027,290,2025-09-13,Cancelled,Credit Card,18.22,10
+2028,346,2025-11-12,Completed,Wallet,30.76,0
+2029,288,2025-10-11,Pending,Debit Card,134.26,15
+2030,437,2023-11-13,Cancelled,Wallet,46.63,0
+2031,413,2025-09-20,Refunded,Wallet,30.1,0
+2032,1,2023-11-10,Refunded,Credit Card,77.97,0
+2033,105,2023-08-01,Returned,Credit Card,124.91,5
+2034,201,2023-04-24,Completed,UPI,60.68,0
+2035,420,2024-04-26,Refunded,UPI,123.25,15
+2036,225,2026-06-17,Completed,Net Banking,21.94,0
+2037,95,2023-10-18,Pending,Debit Card,76.73,15
+2038,280,2024-02-15,Returned,Net Banking,43.51,15
+2039,52,2026-04-20,Returned,UPI,100.15,5
+2040,198,2023-08-08,Returned,Net Banking,122.02,0
+2041,15,2024-08-03,Returned,Credit Card,84.63,0
+2042,298,2024-09-12,Completed,Wallet,97.56,15
+2043,318,2025-06-29,Completed,UPI,144.42,5
+2044,452,2025-07-27,Cancelled,Credit Card,147.26,0
+2045,257,2025-10-27,Pending,UPI,135.38,10
+2046,200,2025-11-16,Completed,Debit Card,98.39,0
+2047,336,2026-02-27,Cancelled,Net Banking,107.28,20
+2048,72,2024-07-24,Cancelled,Net Banking,10.23,20
+2049,331,2025-09-17,Returned,Net Banking,90.88,0
+2050,295,2025-11-04,Refunded,UPI,19.41,0
+2051,302,2026-04-04,Cancelled,Cash on Delivery,92.62,5
+2052,35,2023-04-03,Completed,Wallet,23.88,0
+2053,341,2023-08-06,Returned,Wallet,71.46,20
+2054,119,2024-04-29,Completed,Debit Card,109.22,5
+2055,387,2025-05-10,Completed,Credit Card,91.79,0
+2056,20,2023-05-30,Returned,UPI,90.98,20
+2057,16,2023-12-23,Cancelled,Credit Card,104.81,5
+2058,69,2026-03-21,Refunded,Debit Card,29.36,5
+2059,225,2024-08-08,Pending,Debit Card,111.32,5
+2060,417,2025-12-18,Pending,Credit Card,87.32,15
+2061,492,2023-07-17,Pending,Credit Card,121.5,0
+2062,185,2025-04-15,Refunded,Cash on Delivery,129.67,0
+2063,95,2025-12-17,Returned,Debit Card,124.86,10
+2064,424,2025-08-28,Refunded,UPI,53.47,10
+2065,437,2023-10-10,Completed,Net Banking,64.13,5
+2066,448,2023-05-26,Refunded,Credit Card,19.08,10
+2067,153,2023-07-26,Completed,Net Banking,34.59,10
+2068,277,2024-11-08,Completed,Debit Card,123.2,0
+2069,473,2024-05-29,Returned,Wallet,53.69,20
+2070,447,2023-11-20,Cancelled,Credit Card,80.16,0
+2071,437,2025-11-26,Refunded,Cash on Delivery,46.84,10
+2072,30,2026-01-23,Completed,Cash on Delivery,70.65,0
+2073,335,2023-03-03,Completed,UPI,63.21,0
+2074,172,2023-05-02,Pending,Debit Card,82.06,15
+2075,169,2023-05-08,Pending,Net Banking,10.94,10
+2076,464,2026-06-03,Completed,UPI,147.16,5
+2077,307,2026-06-08,Completed,Cash on Delivery,71.82,0
+2078,139,2023-03-27,Completed,Credit Card,74.49,0
+2079,333,2024-12-18,Returned,Net Banking,45.51,20
+2080,449,2024-04-11,Completed,Credit Card,3.95,20
+2081,416,2024-02-06,Refunded,Cash on Delivery,129.04,15
+2082,351,2023-02-07,Refunded,Net Banking,7.82,20
+2083,194,2023-09-14,Returned,Wallet,64.03,0
+2084,60,2025-06-15,Completed,Cash on Delivery,147.38,0
+2085,181,2024-02-01,Cancelled,Net Banking,137.71,0
+2086,119,2023-07-08,Refunded,Credit Card,34.07,15
+2087,386,2026-01-03,Refunded,Credit Card,148.64,0
+2088,448,2024-05-26,Completed,Credit Card,8.5,5
+2089,93,2024-08-01,Completed,UPI,52.45,15
+2090,456,2024-05-15,Cancelled,Debit Card,90.92,5
+2091,337,2023-09-08,Completed,Credit Card,37.53,10
+2092,106,2025-10-10,Cancelled,Debit Card,66.53,0
+2093,483,2025-01-21,Refunded,UPI,130.35,0
+2094,270,2024-07-01,Cancelled,Wallet,81.21,0
+2095,28,2024-12-10,Returned,Wallet,142.58,5
+2096,144,2023-06-10,Pending,Debit Card,126.21,10
+2097,119,2024-09-16,Refunded,Debit Card,18.41,15
+2098,418,2023-10-18,Completed,Debit Card,104.75,15
+2099,392,2025-07-18,Completed,Credit Card,74.84,0
+2100,139,2024-07-23,Refunded,Net Banking,45.06,0
+2101,31,2024-07-25,Refunded,Net Banking,74.3,20
+2102,196,2025-02-26,Returned,Credit Card,33.67,5
+2103,95,2025-06-01,Refunded,Credit Card,99.06,0
+2104,278,2024-12-13,Completed,Cash on Delivery,113.17,0
+2105,473,2024-06-21,Refunded,Debit Card,113.59,0
+2106,372,2026-06-26,Returned,Net Banking,117.39,15
+2107,386,2023-04-27,Completed,Cash on Delivery,58.22,15
+2108,478,2024-08-11,Refunded,Net Banking,63.58,15
+2109,291,2025-11-28,Cancelled,Debit Card,144.05,5
+2110,382,2024-05-02,Pending,Credit Card,42.11,15
+2111,487,2024-07-15,Completed,Debit Card,115.7,0
+2112,173,2026-03-15,Returned,Credit Card,92.33,0
+2113,138,2024-05-28,Refunded,Credit Card,18.65,10
+2114,339,2024-10-19,Cancelled,Debit Card,66.57,0
+2115,226,2023-01-19,Returned,Credit Card,144.88,5
+2116,327,2026-02-13,Pending,Net Banking,8.79,0
+2117,142,2026-06-03,Refunded,UPI,142.99,5
+2118,93,2024-06-12,Cancelled,UPI,130.36,0
+2119,117,2023-12-24,Completd,Cash on Delivery,98.4,0
+2120,59,2023-03-20,Pending,Wallet,76.01,5
+2121,297,2024-10-11,Completed,Cash on Delivery,107.6,0
+2122,488,2024-06-14,Cancelled,Credit Card,-101.76,20
+2123,435,2024-12-24,Refunded,Wallet,6.71,0
+2124,180,2023-08-12,Completed,Cash on Delivery,66.57,10
+2125,40,2024-04-30,Pending,UPI,85.55,20
+2126,422,2025-05-01,Completed,Wallet,63.97,0
+2127,74,2023-02-20,Cancelled,Cash on Delivery,118.22,0
+2128,500,2025-04-15,Cancelled,Net Banking,141.37,0
+2129,319,2023-03-05,Pending,UPI,6.69,0
+2130,467,2026-04-25,Completed,Credit Card,91.36,20
+2131,161,2025-11-12,Refunded,Cash on Delivery,106.93,0
+2132,194,2026-04-08,Completed,Wallet,108.94,5
+2133,391,2023-06-10,Completed,Debit Card,84.81,10
+2134,323,2026-01-27,Returned,Cash on Delivery,109.96,20
+2135,450,2025-12-16,Completed,Cash on Delivery,70.85,10
+2136,267,2025-06-22,Cancelled,UPI,29.25,10
+2137,151,2024-05-14,Cancelled,Debit Card,119.85,0
+2138,119,2025-07-22,Cancelled,Wallet,145.86,15
+2139,124,2025-06-30,Returned,UPI,11.95,10
+2140,259,2023-06-06,Cancelled,Wallet,72.62,0
+2141,230,2025-05-07,Pending,Cash on Delivery,124.17,0
+2142,474,2026-01-06,Pending,Net Banking,101.12,15
+2143,71,2026-05-25,Cancelled,UPI,51.24,0
+2144,42,2025-04-16,Returned,Cash on Delivery,147.49,10
+2145,254,2024-02-10,Pending,Net Banking,2.33,0
+2146,215,2024-06-23,Refunded,Wallet,139.52,15
+2147,52,2023-09-16,Completed,Net Banking,3.59,0
+2148,38,2023-09-29,Refunded,Cash on Delivery,137.79,5
+2149,182,2023-09-19,Returned,Wallet,-83.54,15
+2150,151,2023-09-01,Cancelled,UPI,88.72,10
+2151,56,2023-04-03,Completed,Wallet,138.11,5
+2152,467,2025-04-17,Returned,Wallet,125.22,0
+2153,388,2025-09-04,Pending,Wallet,27.52,20
+2154,106480,2025-11-09,Completed,Debit Card,134.34,10
+2155,304,2025-01-27,Returned,,48.07,0
+2156,261,2026-04-19,Cancelled,Credit Card,34.84,5
+2157,175,2023-04-09,Refunded,Cash on Delivery,134.6,10
+2158,261,2025-05-23,Cancelled,UPI,57.61,20
+2159,92,2023-10-21,Completed,Wallet,132.36,15
+2160,108,2025-05-31,Refunded,UPI,86.27,10
+2161,161,2023-07-23,Cancelled,UPI,24.84,0
+2162,141,2025-09-23,Returned,Debit Card,132.8,0
+2163,481,2024-06-15,Refunded,Credit Card,138.68,15
+2164,143,2023-10-16,Completed,Debit Card,82.82,10
+2165,387,2023-12-12,Completed,Cash on Delivery,135.38,10
+2166,276,2024-02-04,Completed,Net Banking,124.88,0
+2167,190,2024-02-21,Cancelled,Cash on Delivery,63.98,5
+2168,267,2023-09-16,Returned,UPI,137.7,15
+2169,362,2023-09-03,Returned,Net Banking,73.99,0
+2170,443,2023-10-08,Cancelled,Wallet,100.31,0
+2171,412,2023-06-11,Pending,,11.15,0
+2172,260,2024-11-17,Cancelled,Net Banking,94.59,10
+2173,345,2023-06-01,Cancelled,Credit Card,65.01,15
+2174,407,2025-12-03,Cancelled,Debit Card,126.21,15
+2175,429,2023-03-14,Completed,,20.53,5
+2176,447,2024-03-26,Pending,UPI,70.52,5
+2177,417,2024-01-19,Returned,UPI,19.77,15
+2178,449,2023-07-01,Refunded,Wallet,112.42,0
+2179,223,2023-05-18,Returned,Cash on Delivery,91.68,15
+2180,92,2023-03-21,Returned,Wallet,39.46,5
+2181,324,2026-04-10,Pending,Wallet,52.31,10
+2182,337,2024-01-04,Cancelled,Debit Card,131.26,15
+2183,249,2025-09-30,Returned,Cash on Delivery,53.57,5
+2184,152,2023-07-17,Pending,Credit Card,144.44,20
+2185,392,2024-08-11,compelte,Net Banking,48.81,15
+2186,218,2023-08-26,Pending,Net Banking,143.45,15
+2187,59,2024-12-12,Returned,Wallet,19.21,5
+2188,431,2025-09-28,Refunded,Net Banking,103.08,0
+2189,149,2024-07-02,Refunded,Debit Card,133.47,20
+2190,210,2023-05-05,Refunded,UPI,39.24,0
+2191,211,2025-03-12,Returned,Net Banking,59.8,0
+2192,138,2025-09-21,Pending,UPI,95.44,0
+2193,158,2025-07-05,Returned,Debit Card,85.88,0
+2194,275,2024-02-27,Completed,Cash on Delivery,91.61,0
+2195,310,2026-01-10,Completed,Wallet,3.17,5
+2196,47,2024-11-13,Cancelled,Cash on Delivery,9.52,0
+2197,266,2024-03-07,Cancelled,Cash on Delivery,29.77,0
+2198,430,2026-01-02,Returned,Wallet,34.4,20
+2199,83,2025-02-04,Cancelled,Net Banking,32.34,15
+2200,128,2023-01-28,Completed,Credit Card,113.27,10
+2201,53,2025-10-24,Returned,Net Banking,6.34,0
+2202,155,2023-02-19,Pending,Wallet,115.86,0
+2203,18,2024-07-11,Completed,Net Banking,98.29,0
+2204,419,2024-07-06,Completed,Credit Card,11.08,15
+2205,361,2025-04-30,Completed,Credit Card,111.4,10
+2206,310,2023-11-07,Completed,Wallet,88.23,5
+2207,100,2026-05-25,Cancelled,UPI,63.77,15
+2208,12,2024-09-10,Cancelled,Net Banking,30.4,0
+2209,497,2026-03-26,Returned,Net Banking,43.69,0
+2210,114,2025-04-12,Refunded,UPI,72.5,15
+2211,274,2025-11-03,Pending,Net Banking,2.58,5
+2212,373,2025-03-17,Cancelled,Cash on Delivery,107.19,5
+2213,115,2026-03-29,Completed,Net Banking,115.68,5
+2214,190,2025-09-03,refunded,Credit Card,96.42,0
+2215,74,2023-06-21,Completed,Cash on Delivery,25.39,20
+2216,483,2025-09-30,Refunded,Debit Card,12.58,5
+2217,316,2025-08-27,Refunded,Wallet,125.95,20
+2218,120,2023-05-01,Returned,UPI,61.78,15
+2219,173,2023-11-05,Completed,UPI,103.35,10
+2220,209,2023-01-12,Cancelled,Wallet,31.38,10
+2221,407,2025-09-27,Refunded,Net Banking,46.95,15
+2222,121,2024-10-21,Returned,Wallet,72.45,10
+2223,440,2023-06-16,Completed,Net Banking,104.89,5
+2224,66,2023-01-28,Pending,Cash on Delivery,112.22,0
+2225,102,2025-06-15,Completed,Credit Card,132.83,5
+2226,88,2025-12-10,Returned,Debit Card,112.35,10
+2227,215,2025-03-28,Completed,UPI,17.64,0
+2228,369,2024-07-09,Refunded,UPI,92.27,0
+2229,289,2023-12-06,Pending,UPI,78.49,0
+2230,412,2026-06-11,Cancelled,Cash on Delivery,90.68,5
+2231,237,2024-03-07,Cancelled,Wallet,108.02,20
+2232,476,2023-10-05,Pending,Cash on Delivery,107.26,5
+2233,6,2024-10-12,Returned,Debit Card,22.55,0
+2234,501,2023-01-12,Cancelled,Wallet,28.15,15
+2235,49,2026-01-06,Returned,UPI,14.21,10
+2236,240,2026-05-02,Pending,Credit Card,52.57,10
+2237,453,2024-04-07,Cancelled,Wallet,2.12,0
+2238,141,2024-08-05,Returned,Cash on Delivery,109.4,0
+2239,320,2025-04-05,Cancelled,,81.15,15
+2240,104,2023-06-08,Refunded,Debit Card,15.45,0
+2241,144,2024-01-01,Cancelled,Cash on Delivery,15.35,20
+2242,268,2026-04-17,Returned,UPI,86.35,20
+2243,304,2026-05-23,Cancelled,Wallet,130.7,15
+2244,466,2025-08-27,Pending,Debit Card,0.4,0
+2245,111,2023-07-07,Refunded,Debit Card,21.5,5
+2246,448,2023-01-01,Cancelled,Credit Card,134.39,0
+2247,71,2025-11-13,Returned,Net Banking,99.73,0
+2248,155,2025-10-21,Completed,Debit Card,84.02,5
+2249,397,2025-02-28,Returned,UPI,46.76,10
+2250,163,2025-12-22,Completed,Cash on Delivery,126.33,0
+2251,485,2024-07-22,Pending,Net Banking,84.07,5
+2252,356,2024-05-28,Completed,Cash on Delivery,134.96,15
+2253,179,2023-12-31,Completed,UPI,128.31,20
+2254,344,2024-12-09,Returned,Debit Card,92.55,0
+2255,196,2025-02-05,Pending,Wallet,149.32,999
+2256,227,2025-01-09,Refunded,Debit Card,0.84,0
+2257,169,2023-07-12,Cancelled,,75.42,0
+2258,311,2024-07-13,Completed,Wallet,41.24,5
+2259,204,2023-03-31,Cancelled,UPI,93.79,10
+2260,422,2023-03-04,Returned,Cash on Delivery,94.84,5
+2261,89,2025-08-27,Refunded,Credit Card,5.73,0
+2262,314,2023-11-10,Pending,Debit Card,12.42,20
+2263,434,2023-09-02,Completed,Net Banking,95.62,0
+2264,161,2023-07-19,Refunded,UPI,147.51,0
+2265,336,2026-06-11,Completed,UPI,125.59,20
+2266,461,2024-10-10,Pending,Cash on Delivery,108.32,0
+2267,265,2023-01-30,Returned,Net Banking,125.66,15
+2268,32,2023-05-14,Pending,Cash on Delivery,22.13,0
+2269,43,2023-12-20,Returned,Credit Card,41.33,0
+2270,353,2025-11-01,Returned,Debit Card,95.29,20
+2271,429,2023-01-07,Cancelled,UPI,84.08,0
+2272,175,2025-08-12,Refunded,Wallet,12.91,5
+2273,46,2023-08-27,Completed,Debit Card,109.43,0
+2274,163,2026-04-25,Completed,Debit Card,118.31,0
+2275,327,2025-02-06,Returned,Credit Card,131.58,0
+2276,158,2024-01-27,Pending,UPI,8.0,15
+2277,147,2023-12-31,Cancelled,Debit Card,84.76,5
+2278,116,2024-01-21,Cancelled,Debit Card,26.57,0
+2279,133,2025-06-19,Cancelled,Credit Card,73.48,10
+2280,187,2024-12-15,Refunded,Net Banking,124.43,15
+2281,426,2023-12-16,Completed,Cash on Delivery,57.85,10
+2282,292,2024-03-07,Returned,UPI,96.9,15
+2283,408,2024-08-14,Pending,UPI,104.95,10
+2284,47683,2024-07-04,Completed,Cash on Delivery,116.01,0
+2285,112,2025-08-15,Cancelled,Credit Card,138.29,10
+2286,338,2024-01-17,Returned,Debit Card,70.09,0
+2287,191,2026-02-28,Returned,Wallet,88.26,0
+2288,166,2023-08-03,Cancelled,Credit Card,23.81,5
+2289,172,2024-11-20,Completed,Debit Card,136.97,0
+2290,84,2025-08-14,Refunded,Debit Card,112.81,5
+2291,415,2026-06-16,Returned,Cash on Delivery,86.39,5
+2292,375,2025-03-28,Returned,Debit Card,37.89,0
+2293,308,2024-11-22,Returned,Wallet,60.17,0
+2294,498,2024-04-24,Refunded,Credit Card,63.15,20
+2295,138,2026-03-28,Returned,Cash on Delivery,4.28,10
+2296,86,2024-09-07,Refunded,Wallet,141.43,0
+2297,488,2026-03-09,Pending,Debit Card,99.51,20
+2298,492,2023-04-21,Completed,UPI,118.93,0
+2299,411,2024-12-09,Returned,Net Banking,24.8,0
+2300,338,2023-10-30,Pending,Debit Card,45.19,0
+2301,95,2024-04-28,Pending,Net Banking,13.53,0
+2302,79,2026-02-11,Cancelled,Credit Card,71.6,0
+2303,52,2025-08-22,Refunded,Wallet,59.11,150
+2304,468,2025-08-25,Returned,Net Banking,105.93,20
+2305,470,2023-07-16,Returned,Debit Card,47.75,0
+2306,205,2024-10-31,Cancelled,Wallet,109.56,5
+2307,306,2025-03-17,Refunded,Credit Card,52.03,15
+2308,380,2026-04-16,Completed,Debit Card,132.84,0
+2309,394,2024-04-26,Cancelled,UPI,50.98,20
+2310,1,2026-06-04,Refunded,Net Banking,137.19,15
+2311,118,2023-10-10,Returned,,6.64,0
+2312,223,2023-07-10,Cancelled,Net Banking,98.11,5
+2313,78,2024-08-06,Cancelled,Net Banking,101.29,5
+2314,18,2024-06-18,Returned,Debit Card,24.53,15
+2315,265,2023-08-06,Returned,Credit Card,51.94,15
+2316,52,2025-04-08,Completed,Debit Card,47.85,10
+2317,260,2025-02-25,Returned,Credit Card,72.92,15
+2318,206,2025-05-15,Completed,UPI,63.75,15
+2319,325,2023-08-26,Refunded,Net Banking,75.31,20
+2320,243,2024-11-17,Refunded,UPI,16.75,0
+2321,503,2025-05-18,REFUNDED,Net Banking,130.55,0
+2322,77,2023-01-15,Cancelled,Wallet,88.52,0
+2323,264,2026-06-12,Returned,Net Banking,7.28,0
+2324,21,2023-09-06,Returned,Net Banking,55.07,10
+2325,352,2025-01-26,Cancelled,Net Banking,50.62,0
+2326,393,2023-02-18,Refunded,UPI,26.81,0
+2327,214,2023-02-05,Returned,UPI,44.65,0
+2328,306,2023-08-17,Cancelled,Wallet,5.49,15
+2329,203,2024-05-24,Pending,Credit Card,80.25,0
+2330,373,2023-10-24,Returned,Net Banking,133.91,0
+2331,498,2025-07-27,Refunded,Debit Card,137.82,20
+2332,478,2025-12-08,Refunded,Net Banking,6.1,0
+2333,191,2023-03-20,Pending,Cash on Delivery,146.53,15
+2334,416,2023-07-27,Returned,Cash on Delivery,147.04,0
+2335,173,2024-09-10,Returned,Net Banking,3.36,15
+2336,132,2023-06-12,Returned,Credit Card,119.05,10
+2337,134,2024-09-12,Refunded,Cash on Delivery,80.87,20
+2338,125,2023-04-11,Cancelled,Cash on Delivery,70.94,20
+2339,479,2025-06-13,Cancelled,Wallet,103.33,0
+2340,142,2025-10-24,Completed,Cash on Delivery,59.8,0
+2341,348,2024-08-06,Cancelled,Credit Card,61.08,0
+2342,401,2025-04-28,Pending,UPI,40.06,10
+2343,405,2024-10-13,Completed,Debit Card,33.72,15
+2344,167,2024-03-28,Completed,Cash on Delivery,43.17,15
+2345,312,2025-08-01,Refunded,Net Banking,95.22,0
+2346,278,2025-03-07,Returned,Cash on Delivery,1.89,0
+2347,164,2024-12-10,Returned,Debit Card,69.29,15
+2348,256,2024-03-07,Refunded,Wallet,25.5,5
+2349,131,2025-04-05,Completed,Wallet,127.84,0
+2350,324,2025-09-23,Refunded,UPI,12.46,15
+2351,272,2025-01-26,Cancelled,UPI,112.63,5
+2352,346,2025-08-15,Completed,Debit Card,93.73,0
+2353,320,2024-12-21,Refunded,Net Banking,62.31,20
+2354,12,2024-08-04,Refunded,Wallet,73.61,0
+2355,193,2026-01-05,Pending,Net Banking,91.07,20
+2356,64,2023-07-18,Returned,Debit Card,31.7,0
+2357,293,2024-08-15,Pending,Debit Card,115.03,15
+2358,502,2025-04-01,Refunded,Net Banking,52.8,0
+2359,215,2026-05-12,Cancelled,UPI,115.57,15
+2360,55,2024-10-12,Refunded,Cash on Delivery,79.88,0
+2361,440,2025-04-07,Returned,Net Banking,42.94,5
+2362,81,2023-12-30,Returned,UPI,0.5,20
+2363,172,2025-08-08,Pending,Wallet,136.09,5
+2364,298,2025-05-06,Returned,Net Banking,28.33,0
+2365,317,2024-04-04,Pending,Cash on Delivery,92.99,0
+2366,307,2026-03-14,Returned,Credit Card,48.75,0
+2367,86,2026-03-11,Returned,Wallet,-13.64,0
+2368,12,2026-05-16,Returned,Cash on Delivery,76.7,0
+2369,436,2023-11-27,Returned,UPI,108.46,0
+2370,90,2025-08-25,Pending,UPI,19.9,0
+2371,458,2023-03-05,Pending,Cash on Delivery,69.18,0
+2372,351,2026-05-20,Returned,Debit Card,119.51,5
+2373,257,2023-08-16,Refunded,UPI,130.81,0
+2374,126,2025-08-04,Completed,Credit Card,112.29,15
+2375,347,2025-04-12,Refunded,Net Banking,129.33,0
+2376,401,2025-05-04,Cancelled,Wallet,80.6,15
+2377,398,2026-05-28,Refunded,Wallet,3.56,5
+2378,424,2023-05-03,Cancelled,Net Banking,124.25,15
+2379,394,2023-03-23,Cancelled,Net Banking,107.49,10
+2380,323,2025-06-20,Returned,Credit Card,-15.54,20
+2381,135,2026-04-02,Completed,Wallet,25.34,5
+2382,337,2024-11-26,Pending,Debit Card,119.33,0
+2383,136,2023-07-18,Cancelled,Wallet,104.06,5
+2384,461,2025-10-03,Pending,UPI,51.37,15
+2385,228,2024-11-08,Returned,Wallet,38.69,0
+2386,305,2023-03-15,Pending,Debit Card,78.27,0
+2387,114,2025-01-29,Refunded,UPI,107.07,0
+2388,484,2023-11-21,Refunded,Wallet,45.71,15
+2389,226,2024-08-26,Pending,Wallet,120.78,0
+2390,76,2026-05-29,Cancelled,Net Banking,38.6,0
+2391,15,2024-03-09,Refunded,UPI,22.25,0
+2392,133,2025-01-15,Refunded,Wallet,130.53,10
+2393,208,2025-09-03,Refunded,Debit Card,145.86,15
+2394,80,2026-04-17,Refunded,UPI,78.5,5
+2395,444,2025-09-20,Pending,Cash on Delivery,72.31,5
+2396,460,2025-02-16,Completed,Wallet,142.04,0
+2397,116,2024-09-25,Pending,Debit Card,22.51,10
+2398,399,2023-09-02,Pending,UPI,74.82,10
+2399,468,2023-01-25,Refunded,Debit Card,111.21,0
+2400,96406,2023-03-09,Returned,Wallet,14.83,0
+2401,260,2023-05-18,Cancelled,Cash on Delivery,144.25,20
+2402,380,2026-01-06,Completed,Credit Card,66.99,10
+2403,127,2024-05-16,Cancelled,Wallet,27.4,15
+2404,440,2024-05-16,Pending,Wallet,107.61,0
+2405,21,2026-06-01,Cancelled,Cash on Delivery,41.62,15
+2406,98,2023-05-11,Pending,Cash on Delivery,45.41,0
+2407,117,2024-05-14,Refunded,Cash on Delivery,71.59,0
+2408,275,2023-04-15,Cancelled,Wallet,10.96,5
+2409,60,2025-06-24,Completed,Net Banking,-29.61,10
+2410,302,2024-03-16,Refunded,Net Banking,44.99,0
+2411,298,2025-05-30,Completed,Wallet,132.98,20
+2412,51112,2024-02-03,Refunded,Wallet,92.16,5
+2413,1,2024-05-30,Returned,Cash on Delivery,40.61,15
+2414,91,2024-11-04,Refunded,Net Banking,77.13,15
+2415,154,2024-06-25,Refunded,Debit Card,51.17,15
+2416,288,2025-10-27,Cancelled,Wallet,66.01,20
+2417,485,2024-01-09,Returned,Credit Card,47.88,10
+2418,241,2025-10-12,Pending,Debit Card,9.83,5
+2419,345,2024-09-15,Completed,Net Banking,51.36,15
+2420,276,2024-01-10,Pending,Credit Card,114.43,0
+2421,158,2025-10-24,Cancelled,UPI,114.96,5
+2422,53,2024-09-06,Refunded,Debit Card,85.65,0
+2423,166,2023-11-17,Pending,Net Banking,117.87,20
+2424,81,2026-06-03,Pending,UPI,143.51,5
+2425,335,2026-05-04,Returned,Wallet,40.41,0
+2426,242,2024-09-13,Cancelled,Debit Card,45.93,15
+2427,182,2024-10-07,Returned,UPI,63.79,5
+2428,391,2025-05-04,Completed,Net Banking,8.3,5
+2429,182,2023-10-14,Returned,UPI,2.92,15
+2430,104,2024-03-03,Cancelled,UPI,124.88,0
+2431,165,2025-05-25,Returned,UPI,83.71,15
+2432,103,2024-03-16,Refunded,Cash on Delivery,66.02,0
+2433,55,2023-06-02,Completd,Debit Card,48.82,5
+2434,483,2026-04-29,Returned,Credit Card,117.18,5
+2435,353,2025-09-24,Pending,UPI,148.04,10
+2436,193,2023-05-02,Completed,Credit Card,95.94,0
+2437,276,2025-01-26,Returned,UPI,16.65,0
+2438,451,2023-06-01,Cancelled,Wallet,62.07,0
+2439,448,2023-11-05,Refunded,UPI,86.11,10
+2440,46,2025-06-16,Pending,UPI,85.91,20
+2441,339,2024-06-17,Refunded,Cash on Delivery,122.6,15
+2442,12,2023-10-15,Completed,Wallet,106.71,0
+2443,491,2025-01-09,Returned,Wallet,132.69,0
+2444,165,2025-08-17,Pending,Net Banking,54.33,0
+2445,347,2024-06-14,Cancelled,Cash on Delivery,112.15,0
+2446,72,2023-09-02,Returned,Net Banking,59.45,5
+2447,409,2023-04-09,Refunded,Credit Card,136.95,10
+2448,192,2023-02-03,Refunded,Net Banking,149.35,10
+2449,448,2024-10-31,Refunded,Net Banking,42.4,0
+2450,325,2023-05-18,Completed,Cash on Delivery,13.82,10
+2451,400,2023-08-19,Refunded,Debit Card,119.79,20
+2452,436,2023-06-29,Refunded,Net Banking,91.5,0
+2453,385,2023-05-30,Returned,UPI,69.86,15
+2454,78,2024-11-07,Completed,Debit Card,97.18,0
+2455,233,2025-12-16,Returned,Credit Card,60.22,0
+2456,4,2025-03-09,Completed,Credit Card,33.78,5
+2457,78,2024-06-14,Pending,Cash on Delivery,101.18,0
+2458,273,2025-07-26,Pending,Cash on Delivery,138.8,15
+2459,445,2026-03-27,Pending,Debit Card,115.95,0
+2460,158,2024-01-07,compelte,Credit Card,80.01,20
+2461,21,2023-09-18,Refunded,UPI,143.2,0
+2462,446,2024-10-07,Pending,Wallet,31.32,0
+2463,84,2025-05-18,Cancelled,Debit Card,140.45,0
+2464,396,2024-12-28,Completed,Debit Card,131.65,5
+2465,64,2025-02-07,Completed,Net Banking,130.13,20
+2466,379,2024-03-03,Returned,Credit Card,67.02,5
+2467,102,2024-02-26,Returned,Cash on Delivery,122.17,0
+2468,497,2023-12-25,Refunded,Cash on Delivery,108.68,0
+2469,84,2024-03-05,Completed,Net Banking,111.1,0
+2470,384,2024-10-10,Returned,Debit Card,31.55,0
+2471,410,2025-11-04,Cancelled,Net Banking,38.29,0
+2472,484,2025-07-24,Completed,Credit Card,57.0,5
+2473,205,2023-07-24,Cancelled,UPI,141.86,20
+2474,34,2025-06-08,Cancelled,Debit Card,149.96,0
+2475,334,2025-03-09,Returned,Credit Card,142.7,0
+2476,374,2024-10-24,Completed,Debit Card,127.11,0
+2477,290,2023-01-19,Pending,Cash on Delivery,23.36,15
+2478,241,2023-03-21,Completed,Cash on Delivery,120.36,20
+2479,379,2024-08-23,Cancelled,Cash on Delivery,62.23,0
+2480,215,2023-12-20,Pending,Cash on Delivery,-144.8,15
+2481,415,2024-01-07,Cancelled,Credit Card,117.98,0
+2482,255,2024-02-22,Cancelled,Net Banking,93.8,20
+2483,136,2026-06-27,Cancelled,Credit Card,117.49,0
+2484,15,2025-08-21,Completed,Wallet,130.8,5
+2485,24,2026-01-09,Returned,Cash on Delivery,108.38,0
+2486,81,2023-07-25,Completed,UPI,134.58,0
+2487,215,2023-05-16,Completed,Net Banking,69.66,5
+2488,439,2026-01-04,shiped,Debit Card,128.54,20
+2489,327,2023-01-02,Cancelled,Net Banking,70.42,0
+2490,66,2024-10-23,Refunded,UPI,143.54,15
+2491,367,2023-07-17,Returned,Net Banking,112.31,20
+2492,293,2024-02-06,Pending,Debit Card,77.21,20
+2493,483,2023-10-20,Pending,Wallet,12.33,0
+2494,368,2025-04-07,Cancelled,Cash on Delivery,15.78,0
+2495,129,14-Jan-2024,Cancelled,UPI,106.57,5
+2496,343,2026-04-24,Refunded,Cash on Delivery,86.58,0
+2497,390,2023-09-27,Cancelled,Net Banking,-56.22,0
+2498,297,2023-03-12,Returned,Wallet,7.2,0
+2499,502,2024-01-09,Completed,Debit Card,95.19,20
+2500,407,2024-05-02,Pending,Net Banking,48.38,10
+2501,247,2025-09-17,Cancelled,Debit Card,94.31,20
+2502,498,2026-03-28,Returned,Net Banking,148.9,5
+2503,319,2024-06-22,Refunded,Net Banking,17.67,0
+2504,336,2025-11-19,Cancelled,UPI,149.5,0
+2505,131,2024-11-29,Returned,Cash on Delivery,68.45,0
+2506,343,2024-12-02,Refunded,UPI,9.47,0
+2507,219,2023-02-22,Refunded,Debit Card,14.19,5
+2508,425,2023-08-16,Completed,Cash on Delivery,106.9,0
+2509,448,2024-12-12,Cancelled,Net Banking,65.42,0
+2510,495,2025-10-30,Pending,Net Banking,123.0,10
+2511,100,2023-10-18,Pending,Credit Card,29.8,15
+2512,182,2025-12-12,Refunded,Debit Card,84.43,10
+2513,269,2023-04-07,Refunded,UPI,80.92,15
+2514,485,2025-12-23,Pending,UPI,23.81,15
+2515,85,2026-06-20,Pending,Wallet,22.81,10
+2516,218,2024-02-19,Cancelled,Credit Card,143.86,5
+2517,152,2025-03-09,Refunded,Net Banking,134.06,5
+2518,165,2023-10-06,Cancelled,Credit Card,11.23,15
+2519,285,2024-09-30,Pending,Wallet,91.97,0
+2520,31,2025-04-20,Pending,Debit Card,72.14,0
+2521,392,2024-05-11,Returned,Debit Card,96.91,5
+2522,303,2024/02/01,Pending,UPI,10.58,0
+2523,72,2025-04-02,Completed,Wallet,110.95,15
+2524,78,2024-02-26,Returned,Debit Card,100.84,20
+2525,168,2023-01-23,Completed,Cash on Delivery,46.67,0
+2526,396,2026-05-10,Returned,Debit Card,99.06,0
+2527,421,2023-09-13,Refunded,Wallet,91.51,0
+2528,37,2024-11-30,Cancelled,Credit Card,57.23,0
+2529,58,2025-08-13,Returned,Cash on Delivery,25.27,15
+2530,355,2025-09-24,Cancelled,Debit Card,78.43,0
+2531,375,2026-05-20,Refunded,UPI,36.19,20
+2532,341,2025-10-09,Returned,Net Banking,8.5,0
+2533,443,2024-07-27,Cancelled,UPI,96.04,0
+2534,215,2024-05-29,Cancelled,Credit Card,1.94,15
+2535,413,2025-09-21,Pending,Cash on Delivery,74.25,10
+2536,223,2024-06-28,Completed,Wallet,73.18,10
+2537,429,2026-03-04,Returned,Cash on Delivery,77.85,15
+2538,196,2023-03-28,Refunded,Credit Card,88.55,20
+2539,330,2023-07-21,Refunded,Credit Card,17.62,20
+2540,123,2025-01-08,Refunded,Wallet,106.4,10
+2541,216,2025-03-17,Completed,UPI,97.06,5
+2542,437,2025-08-01,Refunded,Cash on Delivery,5.59,5
+2543,417,2025-06-03,Completed,Debit Card,85.04,0
+2544,323,2024-11-04,compelte,UPI,138.1,20
+2545,15,2025-07-24,Cancelled,UPI,122.76,0
+2546,181,2024-05-24,Cancelled,Net Banking,117.56,0
+2547,235,2024-06-22,Pending,Debit Card,83.77,20
+2548,281,2024-10-21,Returned,UPI,117.15,0
+2549,433,2025-10-20,Completed,UPI,52.77,10
+2550,379,2024-04-11,Cancelled,UPI,15.19,15
+2551,47,2025-04-11,Cancelled,Cash on Delivery,74.58,0
+2552,388,2025-02-22,Pending,UPI,128.4,5
+2553,180,2024-11-21,Returned,UPI,113.22,0
+2554,166,2023-02-02,Completed,Debit Card,87.28,10
+2555,359,2026-02-21,Cancelled,Cash on Delivery,-80.74,5
+2556,317,2023-06-05,Pending,Credit Card,13.58,10
+2557,469,2025-04-08,Cancelled,Debit Card,107.38,10
+2558,182,2025-03-23,Pending,Net Banking,15.54,15
+2559,418,2024-08-24,Refunded,Cash on Delivery,145.61,0
+2560,116,2025-06-25,Completed,Debit Card,82.2,15
+2561,141,2023-02-23,Returned,Debit Card,124.99,0
+2562,126,2024-04-07,Returned,Wallet,121.73,0
+2563,7,2024-08-30,Pending,Credit Card,128.63,5
+2564,430,2025-06-17,Returned,Cash on Delivery,82.68,10
+2565,99,2025-04-24,Pending,Cash on Delivery,87.13,15
+2566,295,2025-03-03,Cancelled,Wallet,119.52,0
+2567,412,2024-06-23,Returned,UPI,54.68,0
+2568,164,2026-01-11,Cancelled,Credit Card,143.71,0
+2569,165,2024-05-20,Refunded,Cash on Delivery,19.31,20
+2570,260,2025-09-01,Refunded,UPI,15.72,20
+2571,310,2024-04-11,Cancelled,Wallet,105.32,10
+2572,421,2024-04-03,Returned,UPI,86.14,0
+2573,236,2026-06-21,Returned,Net Banking,88.66,0
+2574,489,2023-12-17,Completed,Cash on Delivery,67.27,15
+2575,30,2024-12-12,Returned,Wallet,22.18,15
+2576,182,2023-05-14,Cancelled,Cash on Delivery,37.8,15
+2577,15,2026-05-09,Returned,Net Banking,105.63,0
+2578,203,2024-03-16,Returned,UPI,80.76,15
+2579,156,2024-11-07,Pending,Cash on Delivery,119.76,10
+2580,485,2025-04-13,Pending,Cash on Delivery,147.03,10
+2581,162,2023-01-14,Refunded,Credit Card,106.82,0
+2582,301,2023-09-03,Completed,Cash on Delivery,9.54,5
+2583,374,2023-11-27,Pending,Debit Card,146.97,20
+2584,389,2024-01-03,Pending,Credit Card,97.41,5
+2585,374,2023-09-02,Cancelled,Credit Card,14.12,5
+2586,294,2025-03-04,Returned,Net Banking,104.46,0
+2587,434,2024-12-04,Pending,Credit Card,46.68,0
+2588,363,2025-05-31,Cancelled,Net Banking,13.61,0
+2589,206,2024-02-15,Pending,UPI,147.85,15
+2590,42,2024-11-26,Returned,Credit Card,78.58,0
+2591,451,2026-05-26,Completed,Cash on Delivery,8.87,0
+2592,49,2023-12-12,Completed,Cash on Delivery,1.89,0
+2593,197,2024-09-19,Completed,Cash on Delivery,84.5,20
+2594,36,2023-12-20,Pending,Wallet,93.13,0
+2595,275,2024-03-23,Cancelled,Credit Card,130.81,0
+2596,308,2025-02-05,Refunded,Debit Card,133.72,15
+2597,434,2023-12-30,Refunded,Debit Card,122.15,5
+2598,16,2023-03-21,Refunded,Credit Card,121.08,0
+2599,479,2024-08-19,Completed,UPI,102.45,10
+2600,266,2023-12-09,Completed,Net Banking,28.97,0
+2601,314,2024-11-21,Returned,Wallet,82.2,5
+2602,402,2025-07-06,Completed,Wallet,83.17,0
+2603,127,2025-01-18,Pending,Debit Card,144.06,5
+2604,97,2025-04-07,Completed,UPI,8.79,5
+2605,416,2026-04-25,Completed,Cash on Delivery,13.64,15
+2606,165,2025-12-15,Refunded,Cash on Delivery,105.33,10
+2607,202,2026-01-23,Pending,UPI,48.05,5
+2608,391,2024-02-10,Cancelled,Wallet,63.95,5
+2609,194,2023-06-18,Returned,Credit Card,73.69,0
+2610,288,2025-09-18,Refunded,Net Banking,45.88,20
+2611,395,2024-08-11,Completed,Cash on Delivery,124.69,0
+2612,485,2023-07-02,Cancelled,Cash on Delivery,112.18,10
+2613,278,2023-12-22,Cancelled,Wallet,7.19,0
+2614,25,2024-09-12,Returned,Debit Card,52.76,10
+2615,27,2025-06-07,Refunded,Cash on Delivery,127.38,10
+2616,190,2023-04-02,Pending,Credit Card,68.59,0
+2617,457,2024-03-29,Cancelled,Credit Card,107.11,5
+2618,106,2026-03-15,Refunded,Credit Card,6.79,5
+2619,106,2023-08-27,Cancelled,Credit Card,135.66,15
+2620,417,2024-11-08,Pending,Net Banking,123.99,0
+2621,470,2025-04-03,Completed,Debit Card,21.25,0
+2622,319,2024-06-12,Returned,Wallet,85.58,20
+2623,462,2024-09-26,Pending,Wallet,110.5,0
+2624,210,2023-01-21,Returned,Net Banking,56.57,20
+2625,462,2024-01-24,Returned,UPI,90.02,15
+2626,355,2025-03-20,Completed,Wallet,115.07,0
+2627,340,2024-04-01,Completed,Wallet,17.16,0
+2628,462,2025-09-27,Completed,Debit Card,80.54,0
+2629,484,2024-06-09,Returned,UPI,80.44,0
+2630,439,2026-03-13,Cancelled,Credit Card,114.15,5
+2631,102775,2024-02-18,Completed,Cash on Delivery,126.97,0
+2632,66,2025-11-27,Completed,Net Banking,71.82,0
+2633,118,2023-03-19,Returned,Debit Card,12.54,15
+2634,413,2023-05-19,Pending,Net Banking,92.3,5
+2635,379,2023-10-20,Returned,Cash on Delivery,-115.37,15
+2636,479,2025-10-28,Pending,Debit Card,108.74,0
+2637,292,2023-01-30,Pending,UPI,128.92,0
+2638,472,2023-12-26,Cancelled,Net Banking,30.1,15
+2639,29,2025-03-12,Returned,Debit Card,142.02,10
+2640,33,2024-04-06,pending,Wallet,29.15,15
+2641,370,2025-06-17,Completed,Net Banking,10.41,0
+2642,309,2025-12-18,Cancelled,Cash on Delivery,24.16,10
+2643,494,2024-10-12,Completed,Credit Card,102.71,5
+2644,266,2025-12-30,Completed,Cash on Delivery,108.07,15
+2645,478,2024-10-20,Cancelled,Credit Card,21.52,0
+2646,351,2024-04-23,Completed,Net Banking,0.51,0
+2647,417,2025-03-04,Refunded,,128.55,20
+2648,322,2023-03-14,Refunded,Cash on Delivery,11.09,15
+2649,422,2025-09-02,Refunded,Wallet,57.91,15
+2650,316,2025-03-03,Returned,Wallet,35.65,5
+2651,314,2024-05-27,Cancelled,Wallet,68.25,0
+2652,233,2026-01-03,Cancelled,Debit Card,21.66,15
+2653,375,2023-12-24,Returned,UPI,132.29,0
+2654,379,2023-02-12,Returned,UPI,21.6,5
+2655,211,2026-01-13,Pending,Net Banking,18.75,15
+2656,181,2024-03-02,Returned,Net Banking,132.54,5
+2657,376,2025-07-15,Returned,Net Banking,69.53,0
+2658,167,2025-03-27,Pending,Wallet,79.49,0
+2659,112,2024-01-27,Refunded,Debit Card,142.2,15
+2660,338,2026-06-21,Cancelled,Net Banking,82.23,20
+2661,406,2025-04-16,Cancelled,Wallet,46.03,5
+2662,73,2025-08-21,Completed,Cash on Delivery,97.84,0
+2663,464,2025-04-24,Completed,Debit Card,32.58,10
+2664,456,2023-11-17,Returned,Cash on Delivery,64.77,5
+2665,13,2024-02-27,Returned,Cash on Delivery,100.05,0
+2666,504,2026-02-27,Pending,Wallet,60.28,20
+2667,411,2024-02-10,Pending,Net Banking,47.47,0
+2668,445,2023-09-25,Returned,UPI,91.55,20
+2669,314,2025-12-22,Completed,Wallet,14.56,0
+2670,44,2023-02-13,Completed,Credit Card,49.73,0
+2671,161,2024-12-31,Pending,Wallet,22.59,0
+2672,158,2023-05-16,Cancelled,Cash on Delivery,136.39,10
+2673,464,2025-07-03,Returned,UPI,105.54,0
+2674,156,2023-07-27,Refunded,Debit Card,135.12,0
+2675,84,2025-04-30,Completed,Cash on Delivery,136.53,5
+2676,82,2026-02-24,Refunded,Wallet,70.44,0
+2677,354,2024-05-25,Completed,Wallet,141.81,5
+2678,50,2023-03-22,Pending,Net Banking,70.92,5
+2679,88,2023-02-10,Refunded,Wallet,148.17,0
+2680,477,2025-06-22,Refunded,Cash on Delivery,27.28,0
+2681,497,2025-10-04,Refunded,UPI,132.84,0
+2682,454,2025-01-27,Completed,Debit Card,20.24,0
+2683,347,2025-03-17,Pending,Credit Card,148.93,20
+2684,492,2024-02-08,Cancelled,UPI,106.71,20
+2685,43,2024-12-27,Refunded,Net Banking,2.39,150
+2686,214,2023-12-13,Cancelled,UPI,28.8,999
+2687,503,2025-12-01,compelte,Net Banking,47.79,0
+2688,27,2024-05-04,Cancelled,UPI,67.34,5
+2689,173,2023-03-24,Cancelled,Wallet,149.26,15
+2690,235,2023-06-14,Cancelled,Cash on Delivery,4.71,20
+2691,501,2023-01-22,Refunded,Credit Card,45.41,0
+2692,464,2025-08-20,Returned,Net Banking,5.4,15
+2693,139,2025-02-07,Cancelled,UPI,120.47,20
+2694,402,2025-05-19,Returned,Wallet,51.32,0
+2695,369,2024-06-19,Refunded,Debit Card,73.32,0
+2696,43,2025-07-10,Completed,Wallet,137.0,20
+2697,261,2023-08-21,Completed,Debit Card,120.93,0
+2698,125,2023-06-02,Pending,UPI,9.74,10
+2699,411,2024-04-30,Completed,Credit Card,1.45,0
+2700,378,2024-11-29,Refunded,Credit Card,23.44,15
+2701,495,2025-08-01,Cancelled,Wallet,15.87,0
+2702,29,2023-10-12,Pending,Wallet,138.98,0
+2703,47,2023-07-07,Completed,Net Banking,118.74,0
+2704,108,2023-04-13,Completed,Net Banking,48.06,10
+2705,99,2025-09-01,Pending,Wallet,148.19,10
+2706,362,2024-01-17,Returned,UPI,109.73,10
+2707,443,2023-05-06,Returned,Debit Card,76.14,0
+2708,91,2024-02-09,Cancelled,Debit Card,131.73,10
+2709,499,2024-01-23,Completed,Wallet,114.25,0
+2710,96,2024-10-20,Pending,Debit Card,59.2,20
+2711,304,2024-08-30,Refunded,Net Banking,76.0,0
+2712,112,2025-05-23,Cancelled,UPI,110.32,10
+2713,4,2024-05-30,Cancelled,Debit Card,9.7,0
+2714,253,2024-12-05,Completed,Cash on Delivery,113.35,5
+2715,41,2025-07-02,Completed,Wallet,-101.18,0
+2716,302,2025-01-10,Refunded,Wallet,143.89,10
+2717,135,2024-10-15,Returned,UPI,111.33,5
+2718,190,2025-10-20,Cancelled,Net Banking,47.02,15
+2719,98,2024-04-12,Refunded,Debit Card,6.4,0
+2720,210,2025-08-10,Returned,UPI,138.52,20
+2721,484,2025/04/05,Returned,Net Banking,67.83,0
+2722,378,2025-02-28,Returned,Credit Card,131.0,20
+2723,163,2025-02-20,Pending,Net Banking,54.86,5
+2724,406,2023-12-20,Pending,Cash on Delivery,141.91,0
+2725,49,2023-02-03,Returned,Net Banking,22.48,0
+2726,102,2023-02-14,Returned,Net Banking,23.75,20
+2727,490,2026-01-30,Cancelled,Debit Card,28.49,10
+2728,371,2025-10-19,Returned,Net Banking,142.1,0
+2729,250,2023-05-03,Cancelled,Credit Card,10.04,0
+2730,362,2025-09-03,Refunded,UPI,21.22,10
+2731,483,2025-10-09,Pending,Net Banking,73.58,0
+2732,324,2023-11-21,Cancelled,Wallet,46.59,10
+2733,220,2026-06-06,Completed,Cash on Delivery,19.41,0
+2734,175,2025-02-03,Pending,UPI,84.8,5
+2735,33,2023-02-06,Returned,UPI,62.55,0
+2736,484,2024-10-30,Pending,UPI,95.08,5
+2737,403,2024-07-28,Refunded,UPI,86.58,0
+2738,358,2024-02-03,Pending,UPI,117.24,10
+2739,498,2024-04-13,Refunded,Cash on Delivery,35.55,20
+2740,128,2025-09-27,Refunded,Net Banking,133.58,0
+2741,262,2023-07-15,Returned,Debit Card,93.54,0
+2742,271,2025-10-02,Returned,Cash on Delivery,135.06,15
+2743,137,2023-05-18,Returned,Net Banking,116.61,20
+2744,395,2024-07-19,Pending,UPI,127.17,0
+2745,243,2024-05-20,Pending,Wallet,0.46,0
+2746,423,2026-06-25,Returned,Cash on Delivery,21.92,0
+2747,490,2024-10-17,Returned,UPI,90.72,10
+2748,103,2024-01-21,Refunded,Cash on Delivery,18.05,15
+2749,32,2024-02-04,Refunded,Cash on Delivery,42.37,20
+2750,193,2025-05-16,Completed,UPI,39.15,0
+2751,152,2023-02-21,Completed,,96.6,5
+2752,41,2025-01-24,Returned,Debit Card,67.0,5
+2753,285,2023-11-18,Refunded,Net Banking,113.77,0
+2754,480,2024-07-14,Returned,UPI,29.67,10
+2755,233,2024-08-06,Pending,Cash on Delivery,19.28,0
+2756,64,2023-04-18,Cancelled,Cash on Delivery,71.57,0
+2757,162,2025-02-07,Refunded,Credit Card,94.33,15
+2758,166,2025-03-21,Pending,UPI,91.96,20
+2759,18,2024-08-02,Cancelled,Cash on Delivery,113.47,0
+2760,453,2025-11-13,Completed,Wallet,107.59,0
+2761,255,2023-05-11,Completed,Debit Card,22.74,10
+2762,84,2024-04-26,Completed,UPI,145.85,0
+2763,42,2025-04-25,Cancelled,Credit Card,73.87,10
+2764,32,2025-12-10,Returned,Wallet,118.46,15
+2765,80,2026-01-27,Completed,Debit Card,67.27,0
+2766,391,2024-06-18,Pending,Debit Card,8.48,15
+2767,286,2023-02-19,Completed,Wallet,126.43,0
+2768,246,2023-03-28,Completed,Debit Card,113.78,0
+2769,489,2023-10-09,Refunded,UPI,48.44,20
+2770,325,2025-03-21,Completed,Cash on Delivery,114.83,5
+2771,13,2025-04-29,Refunded,Credit Card,6.02,10
+2772,19,2024-03-03,Pending,Cash on Delivery,73.72,0
+2773,360,2023-06-15,Refunded,UPI,76.37,20
+2774,85,2025-03-24,Pending,Debit Card,80.43,15
+2775,382,2024-07-30,Cancelled,Cash on Delivery,56.15,5
+2776,82,2024-02-17,Refunded,UPI,50.17,0
+2777,460,2024-06-17,Returned,Credit Card,97.57,5
+2778,73506,2025-07-01,Refunded,Wallet,100.78,20
+2779,208,2024-02-24,Pending,Credit Card,6.25,20
+2780,55,2024-02-26,Pending,Cash on Delivery,110.36,0
+2781,427,2024-03-14,Refunded,UPI,54.14,0
+2782,332,2024-04-15,Refunded,UPI,32.52,0
+2783,159,2023-01-26,Pending,Debit Card,129.05,0
+2784,256,2025-03-06,Cancelled,Net Banking,147.63,10
+2785,386,2023-12-05,Returned,Net Banking,84.12,0
+2786,408,2024-05-23,Completed,Cash on Delivery,16.09,0
+2787,437,2023-03-05,Refunded,Credit Card,128.57,0
+2788,477,2023-01-01,Cancelled,,57.21,10
+2789,493,2023-11-23,Completed,Credit Card,55.21,15
+2790,98,2025-05-16,Cancelled,Credit Card,42.0,15
+2791,12,2024-09-01,Completed,Credit Card,45.31,0
+2792,234,2024-02-24,Completed,Wallet,111.64,15
+2793,406,2023-03-04,Returned,Debit Card,2.15,0
+2794,372,2024-04-25,Returned,Cash on Delivery,104.24,0
+2795,139,2023-02-16,Refunded,Net Banking,9.49,15
+2796,79,2024-03-17,Completed,Net Banking,101.7,0
+2797,20,2025-10-15,Returned,Net Banking,61.86,0
+2798,296,2023-04-01,Completed,UPI,106.49,15
+2799,246,2024-02-20,Cancelled,Credit Card,100.69,20
+2800,97,2024-04-25,Returned,Credit Card,149.38,0
+2801,448,2026-02-27,Returned,Cash on Delivery,142.82,5
+2802,406,2024-04-19,Completed,UPI,54.61,10
+2803,189,2025-07-23,Returned,Cash on Delivery,24.58,15
+2804,462,2025-01-30,Refunded,Cash on Delivery,21.85,15
+2805,328,2024-12-11,Returned,Debit Card,87.03,0
+2806,240,2024-12-12,Cancelled,Debit Card,122.13,20
+2807,456,2025-10-09,Refunded,Net Banking,54.05,5
+2808,45,2026-05-18,Cancelled,Debit Card,49.92,0
+2809,331,2025-08-13,Returned,Cash on Delivery,129.27,0
+2810,456,2023-03-29,Cancelled,Cash on Delivery,137.74,15
+2811,75,2026-05-11,Cancelled,Cash on Delivery,94.9,15
+2812,82,2026-03-20,Pending,Debit Card,123.7,5
+2813,42,2025-05-08,Completed,Cash on Delivery,81.6,10
+2814,54,2026-03-24,Completed,UPI,140.18,15
+2815,483,2023-12-04,Pending,Wallet,106.46,0
+2816,251,2023-08-28,Cancelled,Wallet,125.47,0
+2817,281,2025-03-19,Refunded,Wallet,122.9,0
+2818,296,2024-12-20,Returned,Wallet,112.73,0
+2819,116,2025-07-18,Pending,Wallet,134.29,0
+2820,367,2023-01-02,Refunded,Credit Card,74.28,0
+2821,356,2024-09-19,Pending,Net Banking,45.43,0
+2822,278,2023-07-17,Pending,Credit Card,2.43,0
+2823,62,2024-02-29,Pending,Wallet,10.7,0
+2824,232,2023-09-01,Returned,UPI,99.24,0
+2825,358,2026-05-08,Cancelled,UPI,58.16,0
+2826,156,2025-05-27,Refunded,Cash on Delivery,137.93,15
+2827,315,2026-04-30,Completed,Wallet,73.7,0
+2828,256,2024-10-16,Cancelled,Credit Card,38.37,5
+2829,441,2025-02-24,Refunded,Credit Card,63.41,10
+2830,318,2024-12-19,Returned,Credit Card,57.0,5
+2831,389,2023-06-27,Returned,UPI,81.56,0
+2832,126,2023-07-12,Returned,Net Banking,112.36,0
+2833,310,2025-08-19,Completed,UPI,46.47,20
+2834,361,2025-07-13,Pending,Cash on Delivery,61.59,0
+2835,351,2023-09-20,Refunded,Wallet,117.13,10
+2836,228,2023-05-22,Refunded,Debit Card,69.48,15
+2837,290,2025-03-05,Refunded,Wallet,108.65,0
+2838,300,2023-08-29,Refunded,Net Banking,26.09,5
+2839,151,2023-11-30,Completed,UPI,90.17,5
+2840,57,2023-11-14,Completed,Debit Card,72.32,0
+2841,3,2025-03-04,Pending,Net Banking,6.58,0
+2842,115,2024-11-27,Refunded,Net Banking,34.31,5
+2843,414,2023-08-26,Completed,Debit Card,20.88,15
+2844,66900,2026-05-24,Refunded,Credit Card,65.71,0
+2845,407,2025-05-30,Completed,Wallet,78.78,15
+2846,189,2026-01-18,Completed,Net Banking,71.05,0
+2847,224,2026-02-15,Returned,Credit Card,9.78,0
+2848,450,2025-01-02,Returned,Net Banking,76.07,0
+2849,465,2023-10-09,Completed,Credit Card,24.3,10
+2850,96,2024-02-07,Returned,Wallet,149.48,0
+2851,286,2024-06-22,Returned,Credit Card,145.63,15
+2852,95,2026-04-07,Returned,Credit Card,83.95,0
+2853,104,2023-10-29,Cancelled,Debit Card,112.0,5
+2854,6,2025-01-31,Completed,Cash on Delivery,118.21,0
+2855,269,2024-06-28,Refunded,Cash on Delivery,1.33,20
+2856,71,2024-10-16,Pending,Net Banking,120.18,0
+2857,340,2025-08-30,Returned,,32.12,0
+2858,199,2026-02-06,Refunded,Credit Card,21.92,0
+2859,440,2025-11-10,Pending,Credit Card,71.65,0
+2860,290,2023-12-04,Pending,Wallet,113.01,20
+2861,321,2025-01-10,Pending,UPI,60.96,20
+2862,222,2023-03-29,Cancelled,Net Banking,4.15,15
+2863,372,2025-02-04,Returned,Net Banking,90.97,20
+2864,116,2023-09-18,Returned,Cash on Delivery,142.41,10
+2865,456,2025-04-12,Pending,Debit Card,89.85,0
+2866,255,2023-06-03,Returned,Cash on Delivery,4.64,0
+2867,288,2023-06-23,Pending,Wallet,5.99,0
+2868,202,2024-07-29,Returned,Wallet,121.02,0
+2869,156,2026-01-01,Refunded,UPI,137.9,20
+2870,486,2025-08-20,Refunded,Net Banking,57.91,20
+2871,430,2026-04-22,Refunded,Wallet,90.78,15
+2872,403,2026-03-21,Pending,Net Banking,50.56,15
+2873,251,2024-12-02,Refunded,Cash on Delivery,92.45,0
+2874,129,2024-07-03,Cancelled,UPI,89.17,0
+2875,161,2024-10-25,Pending,Cash on Delivery,28.69,0
+2876,99,2024-11-17,Refunded,Wallet,61.73,0
+2877,307,2025-05-18,Pending,Cash on Delivery,133.58,0
+2878,411,2024-08-27,Pending,Wallet,102.9,15
+2879,278,2026-02-06,Cancelled,Debit Card,119.7,10
+2880,267,2023-12-22,Completed,Wallet,108.41,0
+2881,327,2024-05-20,Pending,Cash on Delivery,118.49,20
+2882,173,2024-01-10,Returned,UPI,36.85,5
+2883,368,2024-07-08,Refunded,Net Banking,80.61,0
+2884,131,2026-05-26,Completed,UPI,18.66,5
+2885,417,2026-02-01,Returned,Credit Card,9.98,20
+2886,479,2024-06-05,Returned,Net Banking,140.21,10
+2887,299,2024-07-21,Refunded,Cash on Delivery,63.07,0
+2888,27,2025-05-25,Returned,Cash on Delivery,16.21,5
+2889,199,2024-10-03,Completed,Debit Card,27.17,0
+2890,390,2023-04-22,Completed,Credit Card,41.6,10
+2891,275,2024-07-03,Pending,Credit Card,138.86,15
+2892,217,2024-02-24,Completed,Wallet,84.99,0
+2893,58,2024-11-22,Refunded,Wallet,41.58,5
+2894,124,2024-04-17,Pending,Cash on Delivery,90.55,20
+2895,137,2026-02-05,Cancelled,Debit Card,22.76,10
+2896,300,2024-10-10,Pending,Debit Card,120.86,20
+2897,197,2024-02-21,Refunded,Cash on Delivery,2.62,0
+2898,47,2026-03-15,Refunded,UPI,121.43,0
+2899,49,2024-05-19,Returned,Debit Card,36.3,10
+2900,85,2023-12-22,Pending,UPI,16.11,0
+2901,344,2024-09-23,Returned,Cash on Delivery,129.13,20
+2902,198,2025-07-02,Pending,Debit Card,15.05,0
+2903,210,2025-06-28,Returned,Debit Card,110.87,5
+2904,436,2026-06-13,Returned,Credit Card,81.19,0
+2905,106,2025-10-03,Returned,Cash on Delivery,51.34,0
+2906,256,2025-11-05,Refunded,Net Banking,125.73,10
+2907,106,2025-02-02,Pending,Wallet,11.6,20
+2908,358,2025-02-12,Pending,Net Banking,31.07,0
+2909,181,2025-04-09,Cancelled,Debit Card,107.24,0
+2910,195,2026-05-14,Returned,Credit Card,102.97,10
+2911,125,2023-05-13,Returned,Wallet,120.02,5
+2912,293,2024-12-07,Cancelled,Net Banking,3.07,5
+2913,371,2025-07-01,Returned,Credit Card,65.6,0
+2914,118,2024-07-05,Cancelled,UPI,71.78,0
+2915,113,2026-04-14,Refunded,Cash on Delivery,79.64,0
+2916,434,2023-03-16,Returned,UPI,7.2,0
+2917,98757,2023-11-22,Completed,Cash on Delivery,104.3,0
+2918,129,2023-06-12,Refunded,UPI,67.97,0
+2919,73,2025-06-11,Cancelled,Debit Card,34.36,0
+2920,86,2025-12-02,Completed,Debit Card,130.77,10
+2921,27,2026-03-18,Pending,UPI,82.19,5
+2922,459,2023-12-10,Pending,Credit Card,121.16,0
+2923,309,2023-06-07,Completed,Credit Card,40.36,20
+2924,92,2025-12-29,Completed,Net Banking,83.02,0
+2925,371,2024-01-02,Pending,Cash on Delivery,139.82,0
+2926,403,2023-01-18,Cancelled,Debit Card,114.95,10
+2927,417,2023-02-12,Refunded,Cash on Delivery,134.23,5
+2928,70,2023-12-09,Completed,Net Banking,23.39,0
+2929,124,2026-06-01,Cancelled,Cash on Delivery,117.47,5
+2930,126,2025-07-20,Pending,Wallet,16.48,0
+2931,83,2026-05-26,Completed,Credit Card,147.43,0
+2932,1,2024-08-11,Returned,Cash on Delivery,119.83,15
+2933,387,2025-03-19,Refunded,Cash on Delivery,108.94,10
+2934,239,2025-11-30,Cancelled,Cash on Delivery,86.62,20
+2935,384,2025-04-09,Cancelled,Cash on Delivery,140.53,0
+2936,258,2025-10-20,Pending,Credit Card,31.03,10
+2937,189,2024-09-03,Completed,Cash on Delivery,135.62,5
+2938,193,2024-09-05,Cancelled,Credit Card,47.18,0
+2939,385,2023-02-02,Pending,Net Banking,116.26,20
+2940,76,2025-07-10,Refunded,Wallet,20.98,20
+2941,155,2025-03-22,Pending,Debit Card,2.46,0
+2942,463,2025-06-18,Cancelled,Net Banking,59.89,15
+2943,239,2025-01-30,Pending,Net Banking,19.56,0
+2944,126,2023-10-26,Completed,UPI,56.11,0
+2945,239,2025-03-02,Returned,Credit Card,89.74,0
+2946,421,2025-11-15,Refunded,Net Banking,6.08,20
+2947,434,2025-09-08,Completed,UPI,49.72,0
+2948,473,2025-11-03,Pending,Credit Card,148.81,0
+2949,382,2026-02-24,Cancelled,Credit Card,3.7,0
+2950,323,2025-12-03,Cancelled,Credit Card,67.25,0
+2951,409,2026-06-09,Returned,UPI,93.27,0
+2952,189,2023-04-15,Refunded,Cash on Delivery,18.49,5
+2953,389,2025-09-25,Returned,Cash on Delivery,5.42,20
+2954,281,2026-03-05,Refunded,Credit Card,149.8,0
+2955,478,2025-02-12,Cancelled,Wallet,107.14,15
+2956,370,2024-07-01,Pending,Debit Card,114.32,0
+2957,48,2026-06-17,Returned,UPI,59.16,0
+2958,23,12/09/2024,Completed,Debit Card,29.17,10
+2959,100,2025-05-05,Pending,Net Banking,82.06,0
+2960,470,2024-03-07,Completed,Credit Card,24.51,0
+2961,136,2025-09-15,Completed,Debit Card,70.25,0
+2962,474,2025-10-07,Completed,Credit Card,100.41,20
+2963,461,2024-12-02,Refunded,Wallet,146.92,20
+2964,241,2024-06-12,Refunded,Cash on Delivery,82.19,20
+2965,380,2024-11-08,Cancelled,Cash on Delivery,23.34,15
+2966,428,2026-04-22,Refunded,Wallet,41.84,10
+2967,399,2024-05-17,Pending,Credit Card,65.08,0
+2968,169,2025-11-08,Cancelled,Net Banking,145.91,5
+2969,27,2026-04-26,Cancelled,UPI,15.97,0
+2970,285,2024-04-02,Pending,Debit Card,69.65,0
+2971,475,2023-07-21,Refunded,Cash on Delivery,54.45,15
+2972,205,2025-05-08,Refunded,UPI,44.86,0
+2973,84,2025-09-12,Completed,UPI,138.92,0
+2974,224,2025-04-11,Returned,Debit Card,62.13,0
+2975,171,2025-01-28,Completed,UPI,35.35,5
+2976,476,2025-03-22,Refunded,Debit Card,60.8,20
+2977,121,2024-08-09,Pending,Cash on Delivery,120.68,0
+2978,82,2026-05-09,Cancelled,Cash on Delivery,56.53,0
+2979,52,2023-06-18,Completed,Wallet,1.27,10
+2980,220,2025-10-05,Completed,Wallet,97.2,0
+2981,2,2025-08-23,Pending,Credit Card,20.02,20
+2982,188,2025-01-01,Refunded,Credit Card,6.06,0
+2983,170,2023-07-24,Completed,Cash on Delivery,12.35,0
+2984,315,2023-01-01,Pending,Debit Card,134.56,20
+2985,252,2023-08-09,Cancelled,Cash on Delivery,43.71,20
+2986,270,2023-05-27,Refunded,UPI,20.79,5
+2987,311,2024-06-16,Pending,Wallet,116.41,10
+2988,50,2025-10-13,Refunded,Debit Card,103.35,0
+2989,202,2024-11-24,Pending,Wallet,70.9,5
+2990,184,2025-11-08,Cancelled,UPI,98.02,20
+2991,206,2025-05-06,Pending,UPI,99.94,0
+2992,124,2025-08-02,Pending,Wallet,23.28,0
+2993,31,2026-04-18,Completed,Debit Card,16.15,5
+2994,65,2023-11-02,Completed,UPI,115.56,15
+2995,164,2026-04-01,Pending,Wallet,72.24,5
+2996,63,2026-02-04,Refunded,UPI,140.62,0
+2997,459,2025-08-27,Completed,UPI,23.48,0
+2998,177,2023-05-16,Completed,Credit Card,126.17,20
+2999,130,2025-03-08,Pending,Net Banking,69.53,5
+3000,402,2024-10-24,Returned,Debit Card,122.37,15
+3001,495,2025-05-14,Cancelled,Cash on Delivery,130.22,0
+3002,4,2023-12-03,Cancelled,Net Banking,13.98,0
+3003,76,2023-03-28,Pending,Debit Card,76.92,5
+3004,491,2024-07-23,Pending,Wallet,27.08,0
+3005,395,2023-01-19,Cancelled,Wallet,-51.44,10
+3006,191,2024-11-21,Completed,Credit Card,72.42,20
+3007,497,2025-10-23,Pending,Debit Card,22.17,15
+3008,338,2025-10-31,Cancelled,Cash on Delivery,58.6,10
+3009,303,2026-06-08,Refunded,Debit Card,65.24,15
+3010,410,2023-03-22,Returned,Wallet,88.65,0
+3011,276,2025-07-23,Completed,UPI,49.89,5
+3012,302,2023-05-09,Returned,Net Banking,139.36,10
+3013,293,2024-04-17,Cancelled,Cash on Delivery,33.43,0
+3014,154,2023-03-21,Pending,Wallet,135.66,150
+3015,203,2024-06-27,Completed,Cash on Delivery,34.38,0
+3016,488,2025-07-09,Pending,Net Banking,0.34,0
+3017,491,2023-06-05,Cancelled,Cash on Delivery,122.16,10
+3018,482,2025-05-03,Completed,Cash on Delivery,130.28,15
+3019,407,2024-09-19,Refunded,Wallet,7.68,10
+3020,110,2025-12-29,Refunded,UPI,116.95,20
+3021,78726,2025-03-07,Refunded,Wallet,49.29,10
+3022,336,2024-02-15,Completed,Wallet,64.43,0
+3023,332,2024-05-17,Returned,Credit Card,14.92,15
+3024,375,2024-06-12,Pending,Wallet,43.85,0
+3025,213,2023-11-28,Returned,Debit Card,109.37,0
+3026,50,2024-08-14,Cancelled,Cash on Delivery,103.73,15
+3027,36,2023-06-06,Pending,Credit Card,127.95,0
+3028,489,2024-05-05,Completed,UPI,144.77,0
+3029,392,2025-07-13,Cancelled,Credit Card,75.07,20
+3030,400,2025-12-30,Returned,Cash on Delivery,18.31,15
+3031,315,2024-07-23,Completed,UPI,118.35,0
+3032,91,2025-03-05,Pending,Cash on Delivery,141.74,15
+3033,10,2026-06-24,Completed,Credit Card,24.34,0
+3034,83,2025-12-05,Refunded,Debit Card,71.8,20
+3035,324,2024-12-20,Completed,UPI,128.03,20
+3036,388,2025-06-04,Completed,Cash on Delivery,116.38,5
+3037,109,2023-12-10,Pending,Cash on Delivery,95.62,20
+3038,301,2023-05-18,Pending,Wallet,140.07,20
+3039,254,2026-02-15,Returned,Net Banking,48.33,0
+3040,102,2023-03-27,Completed,Net Banking,28.21,10
+3041,182,2023-02-05,Cancelled,Wallet,50.81,15
+3042,429,2023-01-16,Cancelled,Net Banking,12.78,20
+3043,50,2026-05-02,Refunded,Cash on Delivery,114.92,10
+3044,70,2025-08-27,Returned,Cash on Delivery,149.42,15
+3045,390,2024-11-28,Completed,Cash on Delivery,121.62,20
+3046,428,2024-10-11,Pending,UPI,80.56,5
+3047,151,2023-03-21,Completed,Credit Card,140.86,15
+3048,494,2023-10-08,Cancelled,Net Banking,149.89,0
+3049,175,2025-04-23,Completed,Cash on Delivery,54.57,5
+3050,158,2024-09-06,Returned,Credit Card,3.92,0
+3051,168,2024-01-14,Completed,Debit Card,139.71,10
+3052,307,2023-07-25,Cancelled,Credit Card,14.27,0
+3053,394,2024-11-14,Cancelled,Credit Card,27.39,0
+3054,299,2023-06-11,Pending,Credit Card,41.48,20
+3055,390,2026-01-31,Refunded,Credit Card,121.74,10
+3056,479,2026-03-28,Refunded,UPI,135.95,15
+3057,153,2023-07-25,Returned,Credit Card,46.78,5
+3058,48,2024-11-13,Cancelled,Wallet,7.81,0
+3059,49,2026-04-19,Completed,Credit Card,133.71,0
+3060,241,2025-01-09,Returned,Cash on Delivery,16.03,0
+3061,303,2026-02-23,Pending,,50.11,0
+3062,333,2026-03-11,Completed,Wallet,121.84,5
+3063,112,2023-09-17,Pending,Wallet,143.59,20
+3064,350,2025-11-09,Pending,Net Banking,0.79,10
+3065,449,2024-07-13,Refunded,Wallet,116.44,0
+3066,253,2026-01-26,Pending,Credit Card,64.46,10
+3067,342,2025-03-06,Pending,Cash on Delivery,43.91,0
+3068,208,2026-04-24,Returned,Cash on Delivery,43.15,0
+3069,316,2023-09-13,Returned,UPI,97.25,5
+3070,1,2023-08-23,Returned,Cash on Delivery,28.67,0
+3071,354,2023-09-20,Refunded,Debit Card,122.17,10
+3072,62,2024-05-24,Pending,Wallet,6.03,0
+3073,382,2023-04-06,Completed,Wallet,59.21,0
+3074,142,2023-08-19,Refunded,Credit Card,97.78,15
+3075,57,2023-01-29,Returned,Credit Card,51.2,5
+3076,74,2023-10-29,Completed,UPI,48.77,5
+3077,194,2025-11-28,Cancelled,Net Banking,99.47,20
+3078,326,2023-10-26,Pending,Net Banking,52.98,20
+3079,341,2024-05-12,Returned,Net Banking,142.37,5
+3080,26,2024-05-31,Completed,Net Banking,69.54,0
+3081,401,2023-05-03,Returned,Cash on Delivery,43.36,5
+3082,57,2024-08-11,Pending,UPI,41.9,5
+3083,394,2023-01-29,compelte,Cash on Delivery,9.79,5
+3084,179,2024-09-12,Pending,Net Banking,30.14,20
+3085,142,2025-09-03,Returned,UPI,24.07,0
+3086,225,2023-10-01,Completed,Debit Card,96.78,5
+3087,113,2026-02-03,Refunded,Wallet,140.1,0
+3088,138,2025-01-29,Refunded,,103.49,0
+3089,442,2025-11-23,Cancelled,Wallet,60.56,0
+3090,291,2023-08-08,Pending,UPI,37.81,0
+3091,388,2026-02-12,Refunded,Cash on Delivery,119.85,10
+3092,472,2024-01-10,Returned,Cash on Delivery,0.51,0
+3093,168,2026-02-08,Returned,Cash on Delivery,51.19,5
+3094,100,2024-01-19,Completed,Wallet,45.95,20
+3095,218,2024-05-29,Cancelled,Cash on Delivery,29.92,5
+3096,343,2026-05-17,Refunded,Cash on Delivery,53.53,5
+3097,242,2024-02-06,Pending,UPI,6.87,0
+3098,183,2025-08-23,Pending,Cash on Delivery,50.01,0
+3099,221,2026-02-25,Completed,Wallet,11.44,10
+3100,459,2023-10-08,Pending,Net Banking,129.98,0
+3101,240,2025-04-24,Refunded,Wallet,10.89,15
+3102,500,2026-01-28,Returned,Wallet,-20.36,15
+3103,110,2024-03-23,Cancelled,Credit Card,5.49,0
+3104,471,2026-04-18,Returned,Credit Card,148.7,15
+3105,302,2025-07-10,Pending,Credit Card,51.12,0
+3106,314,2023-09-01,Completed,UPI,118.66,10
+3107,383,2024-05-08,Completed,Net Banking,103.35,10
+3108,86,2023-01-14,Returned,Debit Card,119.36,0
+3109,52,2023-07-01,Refunded,Cash on Delivery,34.4,10
+3110,143,2023-01-01,Returned,Wallet,52.34,0
+3111,386,2025-07-15,Refunded,Wallet,24.64,15
+3112,50,2026-03-16,Completed,Wallet,41.29,0
+3113,422,2023-11-18,Pending,Wallet,6.78,0
+3114,101,2024-03-04,Pending,Debit Card,44.25,0
+3115,339,2025-07-09,Pending,Cash on Delivery,20.18,0
+3116,372,2024-02-23,Cancelled,Wallet,113.49,20
+3117,154,2025-06-03,Pending,Wallet,9.49,0
+3118,243,2025-02-13,Completed,Debit Card,56.18,10
+3119,90,2025-05-10,Completed,Credit Card,114.66,0
+3120,38,2023-11-11,Returned,Credit Card,65.19,15
+3121,417,2023-12-07,Cancelled,Wallet,78.04,10
+3122,453,2025-12-23,Refunded,Cash on Delivery,147.66,5
+3123,81,2026-05-02,Refunded,Wallet,85.09,5
+3124,218,2023-12-19,Refunded,Net Banking,41.88,0
+3125,311,2024-03-14,compelte,Debit Card,60.87,5
+3126,396,2026-01-01,Returned,Credit Card,131.21,0
+3127,408,2023-09-17,Completed,Debit Card,110.55,10
+3128,487,2023-08-20,Refunded,Net Banking,59.19,15
+3129,298,2023-10-04,Completed,Cash on Delivery,26.97,0
+3130,410,2023-09-16,Pending,Credit Card,76.26,10
+3131,279,2023-06-01,Pending,Cash on Delivery,82.84,0
+3132,61193,2026-01-05,Completed,UPI,39.17,10
+3133,70,2024-01-01,Completed,Net Banking,73.58,20
+3134,106,2023-10-14,Pending,Wallet,95.44,10
+3135,76,2025-06-24,Completed,Net Banking,108.14,10
+3136,42,21/10/2024,Returned,Debit Card,102.2,20
+3137,173,2023-03-03,Completed,Credit Card,117.01,20
+3138,341,2023-02-19,Completed,Credit Card,48.37,20
+3139,381,2026-04-14,Completed,Credit Card,103.19,5
+3140,488,2023-07-21,Returned,Cash on Delivery,97.13,0
+3141,404,2026-05-23,Completed,Wallet,22.47,0
+3142,161,2025-02-15,Completed,Cash on Delivery,96.84,20
+3143,150,2024-06-18,Pending,Credit Card,81.87,0
+3144,308,2026-03-26,Refunded,Net Banking,43.08,10
+3145,467,2023-06-06,Pending,Debit Card,123.65,0
+3146,257,2026-06-27,Completed,UPI,56.92,0
+3147,260,2025-06-09,Returned,Credit Card,6.62,0
+3148,2,2024-06-19,Pending,Net Banking,51.8,0
+3149,46,2025-01-10,shiped,UPI,79.51,5
+3150,194,2026-02-27,Completed,Debit Card,61.95,20
+3151,138,2025-11-13,Pending,UPI,55.43,0
+3152,188,2024-09-27,Pending,Cash on Delivery,56.3,0
+3153,283,2023-03-22,Returned,Credit Card,61.01,0
+3154,211,2026-05-18,Refunded,Cash on Delivery,69.0,0
+3155,403,2023-02-04,Refunded,Wallet,142.97,20
+3156,474,2025-12-12,Pending,Debit Card,9.68,0
+3157,411,2023-04-07,Completed,Net Banking,37.92,10
+3158,64,2026-02-12,Refunded,Wallet,0.75,15
+3159,376,2024-06-13,Pending,Cash on Delivery,142.27,5
+3160,451,2024-05-24,Refunded,Debit Card,56.71,20
+3161,97,2025-12-18,Completed,Net Banking,40.17,0
+3162,345,2023-05-15,compelte,Wallet,60.01,15
+3163,152,2023-12-16,Refunded,Cash on Delivery,96.78,15
+3164,375,2024-09-21,Returned,UPI,23.79,0
+3165,451,2025-05-09,Pending,UPI,108.34,20
+3166,271,2025-06-01,Pending,Credit Card,46.44,20
+3167,129,2023-06-18,Returned,Credit Card,123.31,0
+3168,485,2025-03-09,Pending,UPI,141.92,0
+3169,388,2024-08-18,Completed,Debit Card,60.49,0
+3170,370,2025-01-25,Cancelled,Cash on Delivery,102.48,0
+3171,99,2023-02-17,Completed,Net Banking,56.59,5
+3172,406,2024-07-27,Cancelled,Cash on Delivery,86.36,20
+3173,272,2025-10-31,Completed,Debit Card,109.62,0
+3174,124,2026-02-12,Refunded,Cash on Delivery,26.77,0
+3175,170,2023-10-02,compelte,Cash on Delivery,124.76,0
+3176,345,2024-11-27,Completed,UPI,103.02,0
+3177,437,2024-08-19,Pending,Debit Card,137.47,0
+3178,497,2024-12-28,Pending,Cash on Delivery,38.66,0
+3179,453,2023-09-08,Returned,Wallet,33.28,0
+3180,413,2023-07-29,Completed,Credit Card,106.7,5
+3181,270,2025-08-13,Completed,Cash on Delivery,7.25,0
+3182,124,2026-04-30,Completed,Wallet,101.82,5
+3183,111,2023-10-03,Returned,Wallet,48.45,0
+3184,21,2025-04-12,Completed,Wallet,11.53,0
+3185,471,2026-06-07,Refunded,Net Banking,113.76,0
+3186,200,2023-07-15,Returned,Cash on Delivery,128.76,20
+3187,283,2025-12-10,Completed,Credit Card,136.73,0
+3188,421,2023-02-24,Completed,Cash on Delivery,16.01,20
+3189,213,2023-08-18,Refunded,Debit Card,125.64,10
+3190,474,2023-01-27,Pending,Wallet,56.59,5
+3191,327,2025-10-15,Cancelled,Wallet,42.55,10
+3192,62,2025-04-30,Completed,Cash on Delivery,102.02,5
+3193,189,2026-06-02,Cancelled,Debit Card,132.88,0
+3194,160,2026-05-21,Completed,Credit Card,130.63,15
+3195,396,2026-03-23,Cancelled,Credit Card,80.88,0
+3196,119,2025-03-24,Refunded,Net Banking,51.44,0
+3197,301,2023-10-13,Returned,Debit Card,25.59,15
+3198,81,2024-03-17,Refunded,Cash on Delivery,75.88,0
+3199,123,2025-07-13,shiped,UPI,50.65,0
+3200,48,2024-06-06,Completed,Wallet,111.9,15
+3201,151,2023-09-24,Refunded,Cash on Delivery,61.09,15
+3202,22,2025-01-21,Completed,UPI,35.65,5
+3203,220,2025-06-10,Completed,Cash on Delivery,104.05,0
+3204,383,2023-09-21,Returned,Credit Card,140.83,0
+3205,448,2023-04-24,Refunded,Debit Card,54.2,5
+3206,453,2026-05-29,Completed,Credit Card,57.94,15
+3207,234,2023-05-29,Cancelled,Wallet,31.93,0
+3208,394,2024-03-23,Cancelled,UPI,53.37,20
+3209,221,2025-11-08,Refunded,Debit Card,65.44,0
+3210,249,2025-09-20,Returned,Cash on Delivery,96.62,0
+3211,319,2024-03-07,Refunded,UPI,43.56,0
+3212,60,2024-05-10,Cancelled,Cash on Delivery,0.74,10
+3213,230,2024-02-02,Cancelled,UPI,35.61,20
+3214,342,2026-01-31,Refunded,Debit Card,61.12,0
+3215,46117,2025-02-05,Refunded,Wallet,18.62,0
+3216,342,2025-01-28,Returned,Wallet,104.1,10
+3217,421,2023-04-08,Refunded,UPI,148.98,10
+3218,363,2023-05-13,Cancelled,UPI,86.11,0
+3219,366,2025-07-16,Cancelled,Cash on Delivery,121.1,5
+3220,388,2026-05-09,Refunded,Cash on Delivery,141.39,5
+3221,393,2026-03-18,Returned,Wallet,44.46,10
+3222,329,2026-05-23,Refunded,Wallet,109.46,15
+3223,390,2025-07-23,Completed,Cash on Delivery,44.33,10
+3224,402,2025-01-19,compelte,Net Banking,95.52,10
+3225,128,2023-10-28,Cancelled,Cash on Delivery,15.44,0
+3226,396,2025-10-21,Cancelled,Cash on Delivery,92.82,20
+3227,100,2023-12-25,Pending,Credit Card,27.74,20
+3228,414,2024-04-01,Cancelled,Debit Card,116.44,5
+3229,207,2026-02-28,Refunded,Credit Card,61.17,15
+3230,12,2026-02-16,Returned,Debit Card,59.7,0
+3231,235,2025-05-05,Completed,Wallet,66.3,15
+3232,111,2024-09-25,Refunded,Wallet,34.22,10
+3233,113,2024-10-29,Refunded,UPI,97.53,10
+3234,71,2026-02-23,Completed,UPI,124.2,0
+3235,492,2025-04-14,Completed,Debit Card,135.34,10
+3236,313,2025-06-08,Cancelled,Credit Card,82.39,20
+3237,402,2023-10-29,Returned,Cash on Delivery,114.47,10
+3238,347,2023-10-28,Completd,Wallet,39.91,20
+3239,282,2025-02-22,Refunded,Net Banking,51.71,15
+3240,38,2024-03-19,Completed,Cash on Delivery,72.29,5
+3241,51,2023-10-26,Pending,Cash on Delivery,47.05,0
+3242,503,2023-09-04,Cancelled,Debit Card,116.58,5
+3243,278,2023-11-02,Pending,Cash on Delivery,119.44,0
+3244,436,2025-11-08,Cancelled,Wallet,134.85,20
+3245,16,2023-12-03,Returned,,0.15,15
+3246,437,2025-11-18,Returned,Cash on Delivery,58.6,5
+3247,33,2023-04-23,Completed,Net Banking,75.58,0
+3248,42,2024-01-31,Refunded,UPI,123.53,20
+3249,438,2023-02-22,Completed,Credit Card,56.28,0
+3250,314,2024-07-25,Completed,UPI,94.48,0
+3251,440,2024-10-20,Completed,Net Banking,61.17,0
+3252,442,2025/12/04,Pending,Cash on Delivery,142.41,15
+3253,211,2023-10-22,Completed,Wallet,55.25,15
+3254,144,2024-07-07,Completed,Net Banking,66.1,10
+3255,145,2025-03-11,Pending,Credit Card,107.15,5
+3256,454,2023-10-14,Returned,Net Banking,100.71,10
+3257,71,2024-12-06,Completed,Cash on Delivery,119.8,15
+3258,447,2025-10-04,Returned,Net Banking,138.46,0
+3259,290,2026-05-17,Completed,UPI,3.41,10
+3260,346,2025-12-28,Cancelled,Credit Card,145.54,0
+3261,104,2025-07-18,Pending,Credit Card,140.59,0
+3262,184,2023-12-17,Pending,UPI,137.37,5
+3263,56,2025-08-14,Refunded,Credit Card,69.64,0
+3264,435,2023-12-03,Completed,Credit Card,90.44,0
+3265,195,2023-08-19,Pending,Net Banking,35.7,10
+3266,502,2024-10-12,Pending,Net Banking,74.36,10
+3267,500,2024-12-07,Returned,Credit Card,28.56,5
+3268,39,2026-01-21,Cancelled,UPI,39.69,0
+3269,372,2023-12-12,Refunded,UPI,7.17,20
+3270,203,2024-08-25,Refunded,Credit Card,145.96,0
+3271,221,2024-07-18,Cancelled,Credit Card,35.48,0
+3272,350,2024-05-27,Completed,Net Banking,70.56,0
+3273,475,2023-10-18,Returned,Wallet,118.64,15
+3274,263,2023-12-15,Pending,Credit Card,2.1,0
+3275,328,2023-07-08,Returned,Cash on Delivery,80.44,0
+3276,53,2024-02-01,Cancelled,Cash on Delivery,139.59,5
+3277,88,2026-03-18,Refunded,UPI,110.18,5
+3278,402,2026-05-27,Returned,Debit Card,113.68,20
+3279,424,2024-04-19,Refunded,Debit Card,131.5,20
+3280,264,2023-12-29,Refunded,Wallet,149.39,5
+3281,15,2024-11-24,Pending,Cash on Delivery,112.54,15
+3282,12,2025-10-06,Refunded,Cash on Delivery,107.88,5
+3283,207,2023-09-01,Returned,Net Banking,105.02,5
+3284,441,2025-10-13,Pending,Net Banking,77.74,20
+3285,76,2023-02-01,Cancelled,Credit Card,56.42,0
+3286,44,2023-12-17,Pending,Debit Card,94.38,0
+3287,346,2023-11-23,Completed,Net Banking,101.81,15
+3288,188,2023-01-31,Cancelled,Cash on Delivery,148.33,0
+3289,352,2024-06-26,Returned,Cash on Delivery,22.55,0
+3290,268,2023-12-23,Completed,Cash on Delivery,20.81,10
+3291,204,2025-07-24,Refunded,Credit Card,83.63,10
+3292,396,2024-07-03,Pending,Net Banking,93.52,10
+3293,148,2026-01-24,Completed,Debit Card,19.03,0
+3294,436,2024-11-08,Completed,Cash on Delivery,103.77,0
+3295,340,2026-01-15,Returned,Wallet,89.73,15
+3296,129,2025-11-05,Cancelled,Wallet,19.5,10
+3297,173,2026-06-02,Refunded,Cash on Delivery,94.43,15
+3298,44,2024-08-03,Cancelled,Net Banking,93.91,10
+3299,235,2023-03-15,Returned,Credit Card,53.54,0
+3300,121,2026-01-19,Returned,Net Banking,58.57,0
+3301,277,2024-01-18,Completed,Cash on Delivery,67.8,5
+3302,400,2023-06-09,Refunded,Credit Card,107.91,15
+3303,499,2025-08-02,Returned,Cash on Delivery,79.83,5
+3304,278,2023-11-04,Refunded,Cash on Delivery,137.3,10
+3305,255,2023-11-12,Pending,UPI,77.42,0
+3306,253,2023-03-20,Refunded,UPI,102.23,0
+3307,205,2024-01-17,Pending,UPI,7.78,0
+3308,453,2023-03-03,Cancelled,Net Banking,57.14,10
+3309,170,2025-07-24,Refunded,Credit Card,4.6,0
+3310,86,2024-07-26,Refunded,Debit Card,116.76,0
+3311,437,2025/02/06,Cancelled,UPI,27.38,10
+3312,202,2025-08-01,Refunded,,29.42,0
+3313,424,2026-06-06,Cancelled,Debit Card,95.75,15
+3314,488,2023-09-30,Refunded,Wallet,86.41,0
+3315,405,2025-03-12,Pending,Debit Card,81.93,10
+3316,479,2023-07-31,Cancelled,Net Banking,24.66,0
+3317,351,2024-11-02,Pending,Cash on Delivery,114.22,15
+3318,478,2025-09-16,Pending,UPI,58.36,10
+3319,88,2025-04-06,Refunded,Debit Card,130.25,0
+3320,176,2025-12-20,Refunded,Wallet,55.51,0
+3321,441,2025-10-30,Completed,Cash on Delivery,106.59,0
+3322,188,2023-02-22,Returned,Cash on Delivery,39.43,5
+3323,487,2026-02-18,Cancelled,Credit Card,91.48,20
+3324,250,2024-08-11,Cancelled,Debit Card,1.14,0
+3325,322,2023-09-03,Refunded,Cash on Delivery,11.18,20
+3326,58,2025-09-12,Refunded,Net Banking,24.72,0
+3327,268,2024-11-14,Refunded,Debit Card,40.37,0
+3328,45,2025-01-15,Pending,Net Banking,46.14,0
+3329,151,2025-07-18,Completed,UPI,124.14,0
+3330,55,2024-03-19,Pending,UPI,92.91,0
+3331,419,2025-05-09,Returned,Wallet,126.88,10
+3332,50,2024-05-02,Returned,Net Banking,127.73,0
+3333,9,2026-06-25,Cancelled,Debit Card,104.57,15
+3334,411,2023-08-12,Cancelled,Credit Card,5.28,0
+3335,91,2025-07-24,Returned,Cash on Delivery,79.38,0
+3336,357,2026-04-26,Refunded,Net Banking,84.22,10
+3337,376,2023-09-27,Completd,Credit Card,40.75,0
+3338,121,2025-11-19,Refunded,Cash on Delivery,128.47,0
+3339,206,2023-11-30,Pending,UPI,83.61,20
+3340,398,2025-05-26,Returned,Credit Card,143.33,20
+3341,396,2026-04-10,Completd,Net Banking,118.84,5
+3342,276,2025-06-24,Cancelled,UPI,129.39,0
+3343,253,2024-11-22,Refunded,UPI,147.47,15
+3344,144,2026-01-13,Cancelled,Wallet,88.25,0
+3345,408,2024-10-11,Refunded,UPI,26.67,0
+3346,156,2026-06-12,Completed,Credit Card,121.86,5
+3347,171,2023-02-22,Pending,Credit Card,132.37,0
+3348,80,2024-09-20,Cancelled,Wallet,34.44,15
+3349,450,2024-04-20,Completed,,19.67,20
+3350,453,2023-08-26,Cancelled,UPI,-10.39,0
+3351,166,2024-11-27,Returned,Credit Card,78.27,15
+3352,325,2025-05-21,Refunded,Wallet,27.32,0
+3353,146,2024-09-13,Cancelled,Cash on Delivery,78.72,5
+3354,198,2026-04-16,Refunded,Wallet,73.59,5
+3355,494,2024-03-30,Returned,Net Banking,134.83,20
+3356,226,2024-08-22,Returned,Debit Card,112.04,0
+3357,188,2025-11-21,Pending,UPI,43.19,0
+3358,270,2024-03-23,Pending,Wallet,81.5,20
+3359,55,2023-10-01,Pending,Credit Card,18.94,10
+3360,74,2023-01-15,Cancelled,Cash on Delivery,13.89,5
+3361,379,2023-01-17,Completed,Cash on Delivery,36.71,0
+3362,251,2023-11-24,Pending,Wallet,82.91,0
+3363,13,2025-12-26,Pending,Net Banking,60.6,15
+3364,45,2025-07-22,Pending,Debit Card,134.98,5
+3365,238,2024-10-19,Cancelled,Wallet,145.99,10
+3366,322,2024-06-28,Returned,Debit Card,56.84,20
+3367,293,2023-03-08,Cancelled,Debit Card,92.79,10
+3368,419,2025-07-17,Returned,Wallet,83.07,15
+3369,53,2025-03-14,Completed,Cash on Delivery,130.35,15
+3370,226,2023-09-05,Returned,Debit Card,9.5,15
+3371,111,2024-02-11,Returned,Wallet,109.25,10
+3372,336,2026-04-08,Pending,Credit Card,48.87,0
+3373,80,2026-03-26,Refunded,Cash on Delivery,32.11,5
+3374,452,2023-12-17,Completed,Wallet,64.07,0
+3375,337,2026-04-13,Completed,Wallet,45.48,10
+3376,282,2023-10-22,Pending,Debit Card,48.77,0
+3377,360,2024-05-15,Refunded,Cash on Delivery,30.48,10
+3378,482,2024-09-22,Cancelled,Net Banking,18.32,15
+3379,331,2025-08-06,Returned,Debit Card,24.23,5
+3380,149,2024-05-21,Completed,Cash on Delivery,49.89,20
+3381,130,2026-03-28,Returned,Cash on Delivery,107.32,0
+3382,93,2025-07-04,Refunded,Cash on Delivery,65.82,0
+3383,293,2023-12-24,Returned,Credit Card,24.31,-10
+3384,127,2026-05-05,Returned,Cash on Delivery,136.6,15
+3385,58,2024-03-14,Returned,Wallet,134.31,0
+3386,71,2026-04-01,Refunded,Cash on Delivery,36.45,0
+3387,15,2023-07-21,Pending,UPI,59.57,20
+3388,372,2023-04-22,Refunded,Debit Card,25.99,0
+3389,136,2026-02-09,Returned,Cash on Delivery,121.62,15
+3390,454,2025-08-11,Refunded,Cash on Delivery,75.89,10
+3391,225,2024-12-16,Pending,Wallet,111.0,15
+3392,450,2025-02-01,Refunded,UPI,27.7,15
+3393,274,2025-03-18,Completed,Credit Card,30.3,0
+3394,501,2024-09-10,Pending,Net Banking,96.81,20
+3395,294,2026-03-21,Cancelled,Credit Card,69.03,0
+3396,428,2023-11-30,Pending,Wallet,85.58,20
+3397,48,2023-02-16,PENDING,Wallet,86.58,20
+3398,475,2026-04-16,Cancelled,Wallet,-3.6,0
+3399,102,2025-09-05,Cancelled,Wallet,130.18,10
+3400,99,2023-04-27,Refunded,Debit Card,136.75,10
+3401,213,2025-08-20,Completed,Debit Card,103.02,5
+3402,48,2026-05-31,Completed,Debit Card,59.67,15
+3403,78,2023-11-07,Completed,Debit Card,23.61,20
+3404,352,2025-07-31,Returned,Net Banking,112.9,0
+3405,28,2023-08-24,Refunded,Wallet,101.02,0
+3406,58,2025-02-22,Returned,Credit Card,19.43,0
+3407,22,2023-09-05,Refunded,Wallet,4.79,0
+3408,371,2024-12-03,Refunded,Net Banking,139.86,0
+3409,474,2024-03-14,Completed,UPI,85.78,5
+3410,195,2024-11-21,Pending,Cash on Delivery,2.01,0
+3411,234,2024-09-09,Refunded,Credit Card,22.44,20
+3412,145,2023-12-27,Completed,Credit Card,42.67,20
+3413,286,2025-03-19,Refunded,Debit Card,138.29,20
+3414,5,2026-03-26,Cancelled,Debit Card,22.52,0
+3415,193,2023-09-21,Completed,Cash on Delivery,29.05,20
+3416,188,2024-12-17,Returned,Credit Card,121.57,15
+3417,336,2023-01-03,Pending,Wallet,100.04,10
+3418,177,2023-09-20,Refunded,Net Banking,123.52,20
+3419,50,2024-04-13,Returned,Credit Card,21.28,0
+3420,218,2025-01-05,Refunded,UPI,80.95,5
+3421,158,2023-09-24,Pending,Credit Card,38.9,0
+3422,455,2023-11-16,Completed,Debit Card,148.51,0
+3423,217,2023-09-10,Cancelled,Cash on Delivery,24.29,0
+3424,286,2025-10-10,Cancelled,Credit Card,24.95,10
+3425,32,2025-06-26,Completed,Net Banking,63.93,10
+3426,12,2025-04-24,Pending,Debit Card,18.97,0
+3427,272,2023-08-08,Cancelled,UPI,39.16,20
+3428,82,2023-01-16,Pending,Wallet,106.55,0
+3429,17,2024-05-26,Completed,Credit Card,2.53,0
+3430,465,2025-04-10,Returned,Cash on Delivery,137.13,15
+3431,232,2025-01-24,Returned,UPI,93.44,0
+3432,227,2026-04-23,Cancelled,UPI,42.76,20
+3433,89,2024-05-19,Cancelled,Net Banking,126.24,0
+3434,429,2024-05-29,Returned,Net Banking,0.41,0
+3435,285,2023-05-02,Completed,Cash on Delivery,18.4,0
+3436,14,2025-04-24,Refunded,Debit Card,15.06,5
+3437,142,2023-07-04,Returned,Debit Card,63.57,0
+3438,279,2023-01-27,Refunded,Credit Card,121.85,15
+3439,188,2025-07-06,Completed,Debit Card,88.91,20
+3440,369,2023-08-10,Cancelled,Wallet,9.12,0
+3441,101,2025-11-07,Completed,Net Banking,67.94,0
+3442,28,2025-08-04,Pending,UPI,11.96,0
+3443,417,2024-08-12,Cancelled,Cash on Delivery,143.08,5
+3444,154,2024-02-13,Returned,Debit Card,17.13,0
+3445,13,2023-02-05,Completd,Net Banking,27.26,10
+3446,441,2025-12-17,Cancelled,Net Banking,63.89,5
+3447,306,2024-06-03,Returned,Credit Card,30.68,10
+3448,3,2024-11-14,Pending,Wallet,120.55,20
+3449,103,2026-05-28,Returned,Debit Card,123.39,5
+3450,473,2024-06-04,Returned,Net Banking,65.52,0
+3451,41,2024-12-24,Refunded,Credit Card,78.69,20
+3452,71,2025-08-30,Completed,Credit Card,8.64,0
+3453,207,2025-04-29,Returned,Credit Card,46.59,0
+3454,321,2026-04-21,Completed,Credit Card,119.27,0
+3455,229,2026-04-20,Returned,Wallet,70.1,0
+3456,20,2023-02-10,Cancelled,Cash on Delivery,35.39,20
+3457,483,2026-02-04,Completed,Wallet,84.44,15
+3458,440,2024-07-06,Refunded,Credit Card,47.26,15
+3459,363,2023-05-15,Cancelled,Debit Card,6.34,10
+3460,312,2025-10-24,Completed,Cash on Delivery,44.64,20
+3461,307,2025-10-14,Returned,Cash on Delivery,79.38,5
+3462,328,2024-04-03,Completed,Debit Card,69.49,5
+3463,351,2023-09-04,Returned,Net Banking,90.45,15
+3464,150,2023-07-29,Returned,Net Banking,143.32,0
+3465,111,2025-09-20,Cancelled,Credit Card,72.75,10
+3466,137,2024-05-23,Pending,Debit Card,114.33,5
+3467,94,2024-03-07,Refunded,Wallet,88.65,0
+3468,299,2026-03-10,Completed,Cash on Delivery,66.91,0
+3469,35,2024-06-24,Pending,Net Banking,127.22,15
+3470,72,2023-02-23,Pending,Net Banking,7.65,5
+3471,420,2026-01-12,Pending,Credit Card,13.35,0
+3472,431,2023-11-21,Completed,Wallet,120.49,15
+3473,133,2023-07-14,Refunded,Credit Card,35.28,15
+3474,360,2026-06-13,Refunded,Cash on Delivery,89.32,20
+3475,300,2025-07-07,Pending,Credit Card,12.53,5
+3476,493,2023-02-15,Refunded,Cash on Delivery,93.89,0
+3477,476,2025-11-06,Completed,Credit Card,145.58,5
+3478,458,2024-06-16,Cancelled,Cash on Delivery,20.74,20
+3479,62,2025-07-13,Cancelled,Cash on Delivery,76.97,0
+3480,293,2025-06-20,Refunded,UPI,65.65,0
+3481,277,2023-12-20,Completed,Credit Card,38.93,0
+3482,215,2025-08-29,Cancelled,Net Banking,99.99,20
+3483,432,2024-01-04,Pending,Net Banking,84.51,0
+3484,305,2025-04-05,Completed,Wallet,100.2,0
+3485,262,2025-10-20,Refunded,UPI,118.72,10
+3486,344,2025-05-17,Refunded,Cash on Delivery,22.57,15
+3487,386,2025-03-14,Refunded,Wallet,139.53,5
+3488,341,2023-04-13,Cancelled,Credit Card,88.33,0
+3489,366,2023-08-30,Cancelled,Credit Card,118.52,5
+3490,58,2024-12-27,Returned,Credit Card,74.15,10
+3491,329,2024-05-23,Pending,Net Banking,42.62,20
+3492,354,2026-02-06,Refunded,Debit Card,50.0,5
+3493,182,2023-08-08,Returned,Cash on Delivery,119.68,20
+3494,338,2025-03-26,Pending,UPI,96.0,10
+3495,475,2025-05-13,Cancelled,Cash on Delivery,56.45,10
+3496,128,2024-06-26,Refunded,Net Banking,3.84,5
+3497,262,2024-10-01,Pending,Credit Card,66.59,0
+3498,288,2024-11-23,Completed,Net Banking,21.35,0
+3499,297,2024-05-12,Returned,UPI,81.39,0
+3500,1,2025-10-26,Refunded,Debit Card,39.89,5
+3501,273,2025-10-24,Pending,Cash on Delivery,6.16,5
+3502,71,2024-06-13,Returned,Net Banking,22.7,20
+3503,15962,2025-06-30,Refunded,Cash on Delivery,10.22,0
+3504,320,2023-05-10,Completed,UPI,11.08,20
+3505,58,2026-04-16,Pending,UPI,-99.18,10
+3506,328,2023-12-01,Pending,Wallet,61.11,0
+3507,110,2025-08-31,Returned,,51.26,0
+3508,23,2024-06-05,Cancelled,Cash on Delivery,76.66,5
+3509,171,2023-02-14,Pending,UPI,135.96,0
+3510,385,2024-09-10,Returned,Debit Card,39.33,10
+3511,50,2025-05-28,Cancelled,Wallet,4.73,0
+3512,40372,2024-08-15,Cancelled,Credit Card,118.15,5
+3513,206,2023-05-10,Returned,Wallet,72.64,15
+3514,34,2025-11-22,Pending,Wallet,38.8,10
+3515,294,2026-01-24,Completed,Cash on Delivery,81.16,15
+3516,2,2025-03-31,Returned,Cash on Delivery,21.82,0
+3517,41,2025-06-25,Cancelled,Net Banking,-77.55,0
+3518,404,2024-04-08,Cancelled,Cash on Delivery,27.71,5
+3519,321,2025-02-10,Cancelled,Cash on Delivery,63.33,15
+3520,276,2026-06-18,Pending,Wallet,146.29,5
+3521,357,2026-06-20,Refunded,Net Banking,46.74,10
+3522,196,2026-03-07,Cancelled,Wallet,133.88,0
+3523,168,2024-11-27,Refunded,UPI,146.83,20
+3524,338,2023-04-11,Completed,Credit Card,92.05,15
+3525,307,2024-01-05,Completed,Wallet,117.16,0
+3526,127,2025-02-20,Completed,UPI,17.01,5
+3527,41,2025-05-15,Completed,Debit Card,124.88,10
+3528,55155,2026-02-11,Returned,Debit Card,63.19,0
+3529,211,2023-09-15,Completed,Cash on Delivery,86.89,0
+3530,191,2026-05-12,Completed,Net Banking,72.83,0
+3531,13,2026-05-01,Refunded,UPI,121.05,0
+3532,272,2026-04-03,Cancelled,Debit Card,7.04,5
+3533,193,2024-07-15,Refunded,Cash on Delivery,65.24,5
+3534,211,2023-04-13,Cancelled,Net Banking,39.32,0
+3535,420,2024-09-28,Cancelled,Net Banking,129.78,5
+3536,388,2025-06-26,Cancelled,Cash on Delivery,133.87,10
+3537,231,2024-09-23,Cancelled,Debit Card,28.84,10
+3538,413,2026-05-31,Completed,Net Banking,19.63,20
+3539,401,2025-01-26,Cancelled,Net Banking,131.38,20
+3540,67,2024-01-13,Returned,UPI,105.09,0
+3541,56,2025-03-23,Cancelled,Cash on Delivery,91.24,0
+3542,474,2023-04-20,Completed,Wallet,139.79,5
+3543,83,2024-01-18,Completed,Debit Card,22.82,0
+3544,494,2025-07-14,Returned,Net Banking,104.09,5
+3545,160,2025-04-01,Pending,UPI,91.99,5
+3546,15,2023-08-01,Completed,Debit Card,42.14,0
+3547,48,2025-02-01,Refunded,UPI,80.01,10
+3548,328,2025-03-06,Completed,Credit Card,114.07,10
+3549,8,2023-08-10,Returned,Cash on Delivery,77.44,5
+3550,247,2025-10-09,Refunded,Debit Card,29.38,0
+3551,89,2026-03-29,Refunded,UPI,66.61,20
+3552,460,2023-01-28,Cancelled,Net Banking,20.24,15
+3553,210,2024-06-22,Pending,Wallet,121.8,0
+3554,76,2023-08-16,Pending,Credit Card,30.58,0
+3555,118,2025-09-07,Cancelled,Debit Card,64.51,15
+3556,302,2025-03-01,Refunded,Credit Card,69.18,0
+3557,499,2023-12-12,Cancelled,UPI,142.2,0
+3558,159,2023-09-19,Completed,Wallet,83.62,20
+3559,120,2025-10-28,Cancelled,UPI,54.3,20
+3560,502,2024-07-03,Completed,Credit Card,101.37,5
+3561,131,2024-09-17,Cancelled,UPI,97.83,0
+3562,379,2023-10-26,Pending,Credit Card,16.71,0
+3563,79,2025-07-05,Cancelled,Cash on Delivery,92.22,15
+3564,375,2025-10-03,Refunded,Wallet,122.34,0
+3565,231,2025-06-16,Returned,Debit Card,36.43,0
+3566,331,2023-12-07,Returned,Debit Card,4.61,20
+3567,427,2026-02-10,Refunded,Net Banking,102.76,20
+3568,38,2025-08-30,Cancelled,Wallet,1.89,10
+3569,32,2023-05-18,Refunded,Net Banking,144.35,20
+3570,22,2024-06-06,Cancelled,Wallet,95.3,0
+3571,198,2026-05-31,Pending,UPI,107.88,10
+3572,425,2023-10-24,Cancelled,Cash on Delivery,134.07,0
+3573,435,2024-04-15,Cancelled,Credit Card,5.36,20
+3574,359,2023-08-01,Refunded,Credit Card,107.27,5
+3575,226,2025-08-29,Refunded,UPI,77.13,0
+3576,432,2025-05-20,Cancelled,Debit Card,41.83,0
+3577,470,2025-01-06,Cancelled,UPI,64.12,20
+3578,273,2024-03-06,Refunded,UPI,103.27,5
+3579,309,2026-06-22,Pending,Net Banking,105.69,10
+3580,55,2023-02-01,Cancelled,Debit Card,96.55,0
+3581,76,2026-01-04,Returned,Cash on Delivery,76.87,0
+3582,448,2026-01-08,Returned,Cash on Delivery,85.18,5
+3583,301,2025-12-16,Refunded,Debit Card,132.72,20
+3584,354,2026-05-11,Completed,UPI,148.98,0
+3585,247,2026-03-31,Pending,Net Banking,15.7,20
+3586,231,2023-10-09,Cancelled,Net Banking,34.88,20
+3587,46,2026-05-10,Refunded,Wallet,144.53,15
+3588,130,2023-12-25,Cancelled,Debit Card,135.68,20
+3589,286,2024-04-08,Refunded,Net Banking,24.41,0
+3590,122,2026-03-09,Completed,Debit Card,146.37,15
+3591,338,2026-01-30,Returned,Credit Card,58.78,20
+3592,81,2026-03-06,Pending,Debit Card,77.56,10
+3593,474,2023-04-12,Refunded,Cash on Delivery,138.62,0
+3594,75,2023-09-06,Completed,Credit Card,2.24,0
+3595,90,2023/01/05,Completed,Credit Card,103.75,5
+3596,237,2025-06-07,Returned,Credit Card,6.8,0
+3597,261,2026-05-07,Refunded,Wallet,72.13,5
+3598,63,2023-01-23,Refunded,Credit Card,122.67,0
+3599,191,2025-02-24,Completed,UPI,9.26,15
+3600,121,2026-02-06,Cancelled,UPI,97.48,15
+3601,484,2023-06-24,Refunded,Cash on Delivery,113.27,20
+3602,248,2024-07-19,Returned,Cash on Delivery,96.23,0
+3603,162,2024-09-25,Returned,Cash on Delivery,47.46,15
+3604,405,2023-07-20,Completed,Credit Card,29.78,20
+3605,9,2025-07-25,Returned,Debit Card,0.53,20
+3606,418,2024-07-25,Cancelled,Wallet,88.25,5
+3607,428,2023-06-02,Cancelled,Credit Card,135.44,0
+3608,224,2025-06-05,Returned,Net Banking,40.3,0
+3609,7,2025-03-15,Cancelled,UPI,130.13,15
+3610,47,2024-04-05,Cancelled,Credit Card,121.16,150
+3611,166,2023-07-25,Returned,Cash on Delivery,122.69,10
+3612,138,2026-06-20,Returned,Credit Card,78.42,0
+3613,189,2026-02-24,Pending,Net Banking,62.95,0
+3614,151,2026-02-08,Pending,Net Banking,80.14,10
+3615,290,2026-06-27,Returned,Debit Card,58.26,5
+3616,402,2023-02-01,Refunded,Debit Card,80.99,10
+3617,285,2025-12-01,Refunded,Credit Card,70.87,150
+3618,339,2025-09-20,Refunded,Credit Card,54.61,0
+3619,412,2026-04-26,Returned,Debit Card,54.45,20
+3620,40,2026-03-12,Returned,Net Banking,3.51,10
+3621,122,2023-09-17,Completed,Credit Card,19.91,15
+3622,392,2025-01-04,Returned,Wallet,-78.3,10
+3623,426,2024-01-18,Returned,Credit Card,45.41,0
+3624,284,2023-01-12,Refunded,UPI,140.18,0
+3625,402,2025-08-02,Cancelled,UPI,76.57,0
+3626,236,2025-09-23,Returned,UPI,105.91,15
+3627,57842,2023-10-10,Returned,UPI,57.76,0
+3628,402,2023-06-02,Completed,Cash on Delivery,100.95,20
+3629,331,2026-02-03,Pending,UPI,13.79,15
+3630,304,2025-04-04,Pending,Net Banking,39.94,0
+3631,73,2026-05-20,Returned,UPI,76.83,0
+3632,231,2023-04-20,Cancelled,Wallet,109.71,0
+3633,470,2023-09-28,Completed,Cash on Delivery,51.99,0
+3634,191,2025-09-22,Completed,UPI,65.27,10
+3635,65,2023-01-06,Refunded,Debit Card,18.95,20
+3636,188,2025-10-14,Completed,Wallet,86.18,15
+3637,26,2023-05-10,Returned,Debit Card,138.8,0
+3638,210,2024-07-17,Completed,Net Banking,25.75,20
+3639,70,2024-07-24,Returned,Debit Card,75.46,10
+3640,313,2024-11-02,Cancelled,Credit Card,8.76,5
+3641,267,2025-11-24,Pending,Debit Card,103.33,15
+3642,232,2024-05-07,Completed,Debit Card,149.05,0
+3643,200,2026-01-15,Cancelled,Credit Card,72.22,0
+3644,403,2024-12-20,Refunded,Wallet,104.7,0
+3645,47,2023-08-26,Refunded,UPI,146.21,10
+3646,92,2025-08-07,Completed,Wallet,12.93,0
+3647,219,2023-06-15,Completed,Wallet,54.41,20
+3648,442,2025-06-21,Completed,Cash on Delivery,20.42,0
+3649,17,2025-08-04,Completed,Net Banking,89.05,15
+3650,8,2023-01-10,compelte,UPI,135.91,20
+3651,335,2023-06-27,Refunded,Cash on Delivery,117.78,10
+3652,365,2024-11-01,Cancelled,Debit Card,121.61,0
+3653,409,2026-03-08,Refunded,Net Banking,61.98,10
+3654,294,2024-03-12,Returned,UPI,19.73,0
+3655,143,2025-08-25,Completed,Net Banking,125.45,0
+3656,492,2025-11-20,Pending,Net Banking,30.33,0
+3657,416,2026-01-07,Completed,Debit Card,135.25,15
+3658,397,2023-05-25,Completed,UPI,49.84,0
+3659,181,2026-02-23,Refunded,Net Banking,33.27,0
+3660,36,2025-08-17,Cancelled,Debit Card,145.62,20
+3661,405,2025-01-07,Returned,UPI,78.6,20
+3662,124,2024-11-21,Pending,Net Banking,79.49,5
+3663,442,2024-07-13,Refunded,Net Banking,5.84,5
+3664,230,2024-02-01,Refunded,Cash on Delivery,32.85,15
+3665,129,2024-09-05,Refunded,Cash on Delivery,29.28,0
+3666,496,2023-12-29,Cancelled,Debit Card,57.39,20
+3667,465,2024-09-02,Returned,Debit Card,81.03,0
+3668,172,2023-04-19,Returned,Net Banking,139.05,15
+3669,26,2025-03-16,Cancelled,Net Banking,92.98,0
+3670,41,2025-01-15,Returned,Debit Card,30.9,0
+3671,374,2023-01-20,Refunded,Credit Card,81.13,0
+3672,462,2024-10-26,Completed,Credit Card,74.01,15
+3673,159,2023-02-26,Refunded,Credit Card,133.42,0
+3674,487,2023-06-20,Completed,Net Banking,116.84,5
+3675,49,2026-05-15,Completed,Debit Card,-49.28,0
+3676,361,2025-06-30,Returned,Credit Card,103.01,0
+3677,87,2023-02-18,Returned,Wallet,93.15,0
+3678,162,2024-07-02,Completed,Wallet,26.57,0
+3679,458,2023-06-19,Pending,Debit Card,65.66,0
+3680,402,2026-03-04,Cancelled,Credit Card,1.59,20
+3681,214,2023-04-14,Completed,UPI,16.65,0
+3682,442,2024-01-10,Cancelled,Wallet,102.96,10
+3683,133,2025-06-20,Refunded,UPI,4.8,0
+3684,23,2025-10-05,Completed,Net Banking,105.63,20
+3685,67,2025-08-07,Refunded,Cash on Delivery,7.43,0
+3686,363,2026-04-23,Cancelled,Wallet,4.21,0
+3687,342,2023-05-15,Completed,Credit Card,147.39,0
+3688,491,2026-06-27,Pending,,115.93,0
+3689,105,2026-03-31,Completed,Credit Card,41.62,0
+3690,481,2023-03-06,Pending,Net Banking,6.84,10
+3691,358,2024-08-05,Completed,Credit Card,81.41,15
+3692,315,12/07/2023,Pending,Wallet,50.52,10
+3693,316,2023-12-23,Refunded,UPI,51.92,20
+3694,125,2025-02-04,Refunded,UPI,21.98,0
+3695,199,2023-05-25,Completed,Credit Card,61.13,5
+3696,292,2026-03-28,Completed,Wallet,2.88,10
+3697,220,2026-01-26,Completed,,82.01,15
+3698,225,2025-09-04,Cancelled,Credit Card,116.74,0
+3699,246,2025-10-22,Cancelled,Wallet,102.03,15
+3700,456,2024-03-22,Pending,Cash on Delivery,127.24,0
+3701,298,2025-02-06,Pending,Credit Card,0.42,5
+3702,235,2025-02-11,Pending,UPI,49.21,0
+3703,83,2024-12-13,Completed,Credit Card,73.98,5
+3704,161,2024-06-06,Pending,Net Banking,27.55,0
+3705,236,2026-01-05,Cancelled,Debit Card,87.32,15
+3706,96,2026-03-18,Pending,Debit Card,118.39,0
+3707,170,2023-07-15,Completed,Credit Card,110.58,0
+3708,293,2023-03-23,Returned,Wallet,6.96,0
+3709,3,2026-01-12,Refunded,Net Banking,76.57,0
+3710,8,2023-11-07,Completed,Credit Card,57.6,5
+3711,113,2023-10-06,Refunded,Credit Card,42.24,15
+3712,172,2025-07-23,Cancelled,Cash on Delivery,83.47,10
+3713,231,2024-10-24,Refunded,Debit Card,13.16,10
+3714,378,2026-04-30,Returned,UPI,25.12,0
+3715,119,2024-05-07,Returned,Wallet,-120.62,0
+3716,409,2023-01-18,Pending,Net Banking,55.51,10
+3717,96,2023-06-09,Cancelled,Net Banking,147.5,0
+3718,356,2026-05-05,Pending,Credit Card,136.1,0
+3719,47,2024-12-06,Pending,Debit Card,107.05,10
+3720,4,2024-01-06,Pending,Net Banking,105.06,0
+3721,51,2026-05-30,Pending,Credit Card,52.89,10
+3722,403,2023-09-12,Refunded,Cash on Delivery,136.48,15
+3723,3,2025-01-19,Refunded,Credit Card,65.06,20
+3724,54063,2025-10-27,Returned,Debit Card,80.33,0
+3725,282,2026-02-01,Completed,Wallet,88.28,0
+3726,292,2025-08-07,Returned,Debit Card,105.6,0
+3727,196,2026-02-12,Refunded,Credit Card,106.32,20
+3728,396,2024-11-26,Pending,Net Banking,80.25,20
+3729,359,2026-05-21,Pending,Credit Card,82.12,5
+3730,312,2023-11-13,Refunded,Cash on Delivery,71.94,0
+3731,412,2025-11-08,Cancelled,UPI,144.22,0
+3732,444,2023-04-20,Completed,Cash on Delivery,20.72,15
+3733,387,2025-09-03,Pending,Credit Card,8.1,10
+3734,110,2026-06-13,Cancelled,Cash on Delivery,19.12,20
+3735,502,2024-04-13,Pending,Wallet,141.83,0
+3736,130,2023-07-01,Cancelled,UPI,73.09,0
+3737,336,2024-03-08,Pending,Wallet,129.04,15
+3738,57,2023-05-16,Returned,UPI,86.59,15
+3739,101,2023-01-21,Pending,Wallet,94.1,0
+3740,66,2023-03-15,Pending,Credit Card,41.55,15
+3741,357,2023-11-02,Pending,Debit Card,19.59,5
+3742,255,2025-01-05,Pending,Wallet,131.37,0
+3743,191,2024-02-02,Completed,Debit Card,75.5,5
+3744,172,2023-04-07,Returned,UPI,59.38,0
+3745,350,2023-04-28,Cancelled,Wallet,118.96,0
+3746,479,2025-06-20,Returned,Net Banking,53.38,10
+3747,50,2026-06-05,Refunded,Debit Card,19.8,0
+3748,351,2023-02-16,Pending,Cash on Delivery,13.45,15
+3749,453,2023-06-01,Returned,UPI,56.72,10
+3750,21,2023-11-22,Refunded,Wallet,143.37,0
+3751,62,2023-03-01,Cancelled,Debit Card,126.32,15
+3752,278,2024-07-19,Completed,Cash on Delivery,58.06,0
+3753,78,2026-03-08,Completed,Debit Card,140.83,5
+3754,250,2023-01-29,Refunded,Credit Card,55.03,10
+3755,454,2025-01-24,Returned,Net Banking,69.08,20
+3756,450,2023-03-25,Returned,Debit Card,105.06,0
+3757,44,2026-03-14,Refunded,Net Banking,54.31,0
+3758,156,2026-04-05,Cancelled,UPI,45.08,0
+3759,226,2025-06-02,Returned,Debit Card,102.73,10
+3760,395,2024-01-22,Pending,Cash on Delivery,62.52,0
+3761,155,2026-05-23,Returned,Debit Card,68.04,0
+3762,434,2023-12-12,Returned,Debit Card,65.08,20
+3763,61,2023-07-01,Cancelled,Debit Card,38.36,20
+3764,211,2023-10-09,Cancelled,Wallet,83.22,0
+3765,137,2023-11-06,Completed,Wallet,77.2,10
+3766,326,2023-03-22,Refunded,Wallet,73.95,10
+3767,487,2026-06-19,Completed,Wallet,93.42,5
+3768,76,2024-05-06,Cancelled,Wallet,12.7,10
+3769,293,2025-02-17,Cancelled,Debit Card,30.15,0
+3770,413,2024-05-05,Pending,Wallet,144.85,0
+3771,485,2025-08-01,Pending,UPI,100.01,0
+3772,273,2024-04-28,Pending,Debit Card,39.11,0
+3773,487,2023-03-13,Pending,Credit Card,11.8,20
+3774,188,2025-12-19,compelte,Net Banking,4.2,15
+3775,137,2025-01-27,Returned,Wallet,58.56,15
+3776,289,2024-07-04,Returned,UPI,119.41,5
+3777,301,2024-07-03,Cancelled,Debit Card,54.07,0
+3778,224,2025-01-29,Refunded,Net Banking,148.67,0
+3779,202,2025-03-02,Refunded,Cash on Delivery,57.35,20
+3780,33,2025-06-01,Pending,UPI,18.97,0
+3781,176,2024-08-07,Cancelled,Credit Card,80.32,0
+3782,294,2024-11-11,Refunded,UPI,76.21,20
+3783,175,2024-01-15,Returned,Cash on Delivery,21.39,20
+3784,482,2025-01-30,Refunded,Net Banking,59.56,20
+3785,229,2024-01-08,Completd,Debit Card,2.03,20
+3786,503,2024-07-19,Pending,Debit Card,55.19,15
+3787,302,2023-09-01,Completd,Debit Card,57.72,20
+3788,147,2023-04-18,Cancelled,Wallet,81.67,0
+3789,127,2023-11-19,Returned,Credit Card,45.15,0
+3790,454,2024-09-24,Pending,Wallet,121.44,5
+3791,291,2025-04-25,Pending,Wallet,115.55,0
+3792,54,2023-02-07,Completed,Cash on Delivery,96.84,15
+3793,63,2025-10-12,Refunded,UPI,137.96,0
+3794,478,2023-09-04,Completed,UPI,109.48,5
+3795,48,2026-02-14,Cancelled,UPI,23.46,0
+3796,418,2024-07-26,Pending,Net Banking,133.38,10
+3797,409,2025-08-01,Cancelled,UPI,126.62,15
+3798,456,2025-10-17,Completed,Credit Card,74.58,15
+3799,495,2023-12-02,Completed,Wallet,79.36,20
+3800,83678,2023-10-30,Pending,Net Banking,69.42,0
+3801,296,2025-05-30,Returned,Wallet,48.59,0
+3802,100,2025-08-16,Completed,Credit Card,41.8,0
+3803,331,2023-04-06,Cancelled,Debit Card,122.05,10
+3804,33,2023-02-20,Cancelled,UPI,97.36,15
+3805,504,2023-04-04,Completed,Credit Card,138.12,5
+3806,439,2023-12-31,Pending,Credit Card,46.38,0
+3807,238,2024-02-04,Completed,Net Banking,3.97,0
+3808,117,2026-03-20,Completed,Debit Card,114.46,10
+3809,413,2023-06-27,Returned,Debit Card,136.26,0
+3810,63,2024/02/10,Returned,Cash on Delivery,51.88,15
+3811,79,2025-11-27,Returned,Debit Card,-135.97,0
+3812,308,2024-01-17,Refunded,Wallet,94.68,-10
+3813,402,2024-05-19,Cancelled,Debit Card,107.87,10
+3814,181,2024-03-12,Pending,Debit Card,25.35,15
+3815,355,2025-06-25,Pending,Wallet,-92.39,10
+3816,309,2026-05-30,PENDING,Credit Card,43.1,20
+3817,243,2024-03-30,Cancelled,Debit Card,19.38,5
+3818,219,2023-06-28,Refunded,UPI,145.8,5
+3819,204,2023-07-07,Completed,Cash on Delivery,146.42,0
+3820,262,2024-01-19,Returned,Cash on Delivery,74.68,0
+3821,392,2025-11-01,Pending,Debit Card,57.17,0
+3822,8,2025-10-03,Completed,Debit Card,59.46,0
+3823,331,2026-02-07,Pending,Cash on Delivery,101.67,15
+3824,493,2024-01-10,Completed,Net Banking,99.93,20
+3825,323,2025-06-09,Cancelled,Cash on Delivery,128.93,20
+3826,207,2025-09-06,Pending,UPI,66.39,0
+3827,68,2023-10-25,Pending,Debit Card,147.32,0
+3828,73,2023-11-27,Refunded,Credit Card,95.21,20
+3829,312,2024-08-21,Cancelled,Debit Card,51.92,15
+3830,440,2026-03-05,Pending,Wallet,122.35,15
+3831,324,2024-01-13,Pending,Wallet,143.75,5
+3832,30,2025-02-11,Pending,Cash on Delivery,148.94,0
+3833,109,2025-01-31,Completed,Net Banking,36.34,15
+3834,405,2025-09-07,Pending,Credit Card,128.26,0
+3835,273,2023-04-24,Cancelled,Net Banking,102.55,5
+3836,142,2023-08-03,Pending,Credit Card,72.84,0
+3837,118,2026-02-18,Cancelled,Credit Card,97.98,0
+3838,77,2023-01-28,Completed,Debit Card,116.22,0
+3839,206,2023-04-28,Refunded,UPI,99.6,0
+3840,293,2025-08-27,Cancelled,Net Banking,9.49,15
+3841,142,2025-09-02,Completed,UPI,47.76,10
+3842,38,2023-12-23,Completed,UPI,12.97,15
+3843,138,2023-05-28,Completed,Cash on Delivery,114.96,15
+3844,176,2024-11-06,Returned,UPI,2.54,15
+3845,47,2026-03-26,Returned,Cash on Delivery,147.71,10
+3846,165,2025-07-12,Refunded,Net Banking,53.66,0
+3847,31,2025-09-04,Completed,Debit Card,2.72,0
+3848,223,2023-11-21,Completed,Credit Card,93.41,15
+3849,255,2023-07-16,Pending,Wallet,99.24,0
+3850,158,2023-05-31,Pending,Cash on Delivery,36.55,15
+3851,221,2026-06-24,Returned,Net Banking,79.8,15
+3852,233,2025-04-11,Completed,Cash on Delivery,143.23,5
+3853,111,2023-06-01,Pending,Net Banking,73.58,5
+3854,119,2023-06-13,Refunded,Debit Card,19.78,15
+3855,200,2023-02-27,Returned,UPI,104.32,10
+3856,274,2026-06-27,Returned,Wallet,81.7,0
+3857,122,2024-03-01,Refunded,Wallet,103.95,0
+3858,60,19/05/2026,Completed,Wallet,115.49,0
+3859,159,2024-01-21,Completed,Cash on Delivery,100.82,20
+3860,297,2024-11-16,Pending,Debit Card,18.7,0
+3861,82,2023-09-05,Refunded,Credit Card,52.8,0
+3862,397,2024-12-15,Returned,Net Banking,40.84,0
+3863,289,2025-07-23,Cancelled,Net Banking,1.03,0
+3864,1,2023-10-15,Returned,Cash on Delivery,69.64,0
+3865,159,2026-01-20,Returned,Net Banking,60.14,10
+3866,230,2026-04-29,Returned,UPI,132.72,0
+3867,215,2024-02-17,Returned,UPI,63.99,0
+3868,132,2024-11-08,Completed,Credit Card,61.01,0
+3869,162,2024-03-27,Returned,Debit Card,5.65,15
+3870,198,2024-07-11,Refunded,Net Banking,92.47,5
+3871,33962,2023-06-11,Completed,Wallet,84.81,0
+3872,71,2026-03-11,Returned,Debit Card,48.16,0
+3873,356,29-Jan-2025,Refunded,Net Banking,107.85,0
+3874,189,2024-12-17,Completed,Debit Card,79.35,5
+3875,212,2024-02-27,Returned,UPI,35.22,0
+3876,437,2024-10-05,Refunded,UPI,137.42,10
+3877,436,2026-02-20,Refunded,UPI,91.76,0
+3878,473,2024-07-30,Returned,Wallet,65.19,0
+3879,498,2024-11-07,Cancelled,UPI,111.8,0
+3880,364,2024-06-11,Completed,UPI,91.8,5
+3881,292,2026-05-20,Refunded,Debit Card,112.95,0
+3882,427,2024-06-13,Cancelled,Cash on Delivery,67.63,0
+3883,295,2024-07-06,Returned,UPI,2.58,20
+3884,347,2026-02-23,Pending,Debit Card,33.68,10
+3885,169,2025-10-22,Returned,Debit Card,90.82,5
+3886,371,2024-03-23,Refunded,Wallet,122.64,15
+3887,395,2025-12-05,Refunded,UPI,14.96,0
+3888,54,2023-01-17,Refunded,Net Banking,19.36,15
+3889,89,2023-08-24,Returned,Credit Card,71.84,0
+3890,461,2025-11-28,Cancelled,Debit Card,43.06,15
+3891,402,2025-04-25,Cancelled,UPI,70.89,10
+3892,68,2023-09-15,Completed,Debit Card,1.52,0
+3893,143,2026-03-06,Returned,UPI,57.23,0
+3894,76,2026-06-05,Pending,Cash on Delivery,8.19,0
+3895,73,2024-12-29,Completed,Debit Card,116.82,0
+3896,376,2025-08-03,Cancelled,Net Banking,129.65,10
+3897,41989,2026-05-03,Returned,Debit Card,49.62,0
+3898,322,2025-08-23,Completed,Cash on Delivery,140.99,20
+3899,41,2026-03-20,Refunded,Debit Card,141.66,0
+3900,362,2025-01-08,Refunded,UPI,28.37,15
+3901,168,2025-03-23,Returned,Debit Card,12.7,0
+3902,479,2026-01-15,Refunded,UPI,7.21,0
+3903,152,2024-01-11,Pending,Net Banking,23.64,15
+3904,380,2023-10-05,Completed,Debit Card,29.24,5
+3905,150,2024-01-11,Cancelled,Net Banking,31.19,0
+3906,10,2024-09-08,Pending,Wallet,67.61,10
+3907,213,2025-10-30,Returned,Cash on Delivery,124.68,0
+3908,283,2024-10-04,Pending,Cash on Delivery,129.05,5
+3909,386,2026-04-08,Completed,Debit Card,132.92,15
+3910,46,2025-09-24,Returned,UPI,9.66,0
+3911,97,2023-03-18,Cancelled,Debit Card,126.22,0
+3912,27532,2024-04-12,Refunded,UPI,142.09,0
+3913,83,2026-02-19,Refunded,UPI,63.32,0
+3914,93,2025-07-07,Cancelled,Wallet,130.82,20
+3915,82,2024-02-12,Pending,Debit Card,78.05,0
+3916,320,2024-04-23,Completed,Debit Card,2.44,0
+3917,206,2026-03-20,Completed,Debit Card,30.66,0
+3918,118,2023-02-14,Pending,Debit Card,38.05,5
+3919,226,2023-05-19,Completed,Wallet,135.14,20
+3920,234,2025-01-17,Completed,Net Banking,128.39,0
+3921,398,2025-09-06,Refunded,Cash on Delivery,52.11,20
+3922,162,2024-05-25,Completed,Debit Card,41.7,0
+3923,108,2023-04-25,Completed,Debit Card,136.54,15
+3924,298,2026-02-12,Cancelled,Net Banking,25.59,0
+3925,111,2024-07-08,Pending,Credit Card,19.06,0
+3926,235,2023-05-20,Refunded,Wallet,119.57,20
+3927,9,2023-07-06,Returned,Wallet,24.46,0
+3928,339,2023-09-29,Cancelled,Credit Card,132.16,0
+3929,225,2025-04-27,Cancelled,Wallet,132.46,5
+3930,374,2023-07-28,Returned,Wallet,95.41,5
+3931,165,2024-06-17,Returned,Credit Card,93.34,20
+3932,308,2024-01-10,Cancelled,Credit Card,57.95,15
+3933,278,2024-04-10,Refunded,Net Banking,23.11,15
+3934,241,2023-10-31,Cancelled,Cash on Delivery,130.83,0
+3935,93,2023-11-15,Cancelled,Cash on Delivery,6.02,10
+3936,401,2024-12-03,Returned,Net Banking,113.74,0
+3937,365,2024-06-05,Refunded,Wallet,110.92,0
+3938,249,2024-05-25,Pending,Net Banking,86.01,0
+3939,407,2024-01-17,Completed,Debit Card,12.68,0
+3940,62,2025-12-23,Returned,Cash on Delivery,6.29,15
+3941,178,2026-02-06,Returned,Wallet,92.13,15
+3942,470,30/09/2024,Returned,Credit Card,129.44,5
+3943,150,2023-03-15,Pending,Cash on Delivery,22.66,0
+3944,301,2026-06-22,Refunded,UPI,104.17,0
+3945,307,2024-10-13,Completed,Net Banking,15.3,0
+3946,73,2025-10-05,Returned,Wallet,38.18,0
+3947,286,2025-07-19,Pending,Debit Card,-3.22,20
+3948,149,2023-11-03,Pending,Credit Card,56.35,5
+3949,348,2024-10-18,Cancelled,Cash on Delivery,131.86,5
+3950,436,2024-01-29,Pending,Wallet,110.39,15
+3951,277,2024-02-05,Pending,UPI,44.16,5
+3952,450,2023-02-07,Cancelled,Cash on Delivery,126.09,5
+3953,261,2026-05-12,Refunded,UPI,1.76,5
+3954,11,2023-12-07,Completed,UPI,92.08,5
+3955,393,2025-11-05,Cancelled,Credit Card,91.81,20
+3956,161,2024-01-24,Returned,Net Banking,38.61,15
+3957,463,2024-01-08,Returned,Net Banking,95.2,0
+3958,82,2026-05-09,Cancelled,Net Banking,34.98,0
+3959,232,2025-10-16,Returned,UPI,119.22,0
+3960,467,2025-01-04,Refunded,Debit Card,2.63,0
+3961,454,2025-03-28,Cancelled,Cash on Delivery,12.56,20
+3962,310,2023-10-02,Completed,Wallet,55.33,15
+3963,475,2023-11-19,Pending,Cash on Delivery,42.88,0
+3964,166,2025-04-20,Pending,Credit Card,22.75,0
+3965,162,2026-04-06,Returned,Debit Card,65.38,5
+3966,343,2023-11-12,Returned,Debit Card,124.0,15
+3967,152,2024-01-04,Completed,Net Banking,56.55,0
+3968,340,2024-06-14,shiped,Cash on Delivery,4.06,15
+3969,283,2024-11-26,Completed,Debit Card,30.71,0
+3970,115,2026-01-07,Completed,Credit Card,40.89,10
+3971,437,2024-04-04,Pending,Credit Card,122.84,0
+3972,91,2023-11-07,Completed,Debit Card,117.32,0
+3973,384,2024-08-29,Refunded,Wallet,136.75,0
+3974,365,2025-02-01,Refunded,Debit Card,130.46,10
+3975,214,2026-01-02,Returned,Net Banking,44.69,0
+3976,54,2026-04-08,Completed,Cash on Delivery,49.01,10
+3977,276,2023-04-30,Returned,UPI,148.32,20
+3978,69,2023-01-02,Completed,Net Banking,26.65,10
+3979,469,2025-10-16,Returned,Wallet,78.66,0
+3980,426,2024-10-04,Refunded,UPI,116.39,5
+3981,327,2025-04-02,Cancelled,Net Banking,112.34,20
+3982,382,2023-09-01,Refunded,Net Banking,108.63,0
+3983,152,2024-01-05,Completed,Cash on Delivery,21.14,5
+3984,415,2023-10-24,Pending,Credit Card,29.0,0
+3985,157,2023-05-11,Completed,UPI,24.46,0
+3986,273,2024-03-20,Completed,UPI,109.91,10
+3987,470,2026-03-09,Completed,Credit Card,70.66,10
+3988,229,2023-11-11,Returned,Cash on Delivery,91.41,10
+3989,143,2026-03-24,Refunded,Credit Card,97.75,10
+3990,358,2024-02-12,compelte,Wallet,82.43,0
+3991,113,2025-06-03,Returned,Net Banking,3.14,15
+3992,382,2023-12-11,Completed,Credit Card,0.81,0
+3993,383,2023-11-27,Refunded,UPI,29.01,5
+3994,97,2023-07-17,Completed,UPI,94.77,0
+3995,415,2024-01-03,Cancelled,Debit Card,132.94,0
+3996,282,2023-01-04,Cancelled,Cash on Delivery,103.37,5
+3997,432,2026-06-15,PENDING,Wallet,116.75,20
+3998,314,2023-05-08,Completed,Net Banking,59.72,15
+3999,222,2023-12-02,Returned,Net Banking,140.03,20
+4000,117,2023-12-30,Refunded,Debit Card,132.3,10
